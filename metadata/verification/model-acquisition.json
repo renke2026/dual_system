@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "runtime": "Windows x64, CPython 3.11.2, clean environment installed from the release wheel lock",
+  "requirements": "model-requirements.json",
+  "models": {
+    "Qwen2.5-7B-Instruct": {
+      "method": "reconstruction from pinned public BF16 checkpoint",
+      "repository": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "bytes": 4683074144,
+      "obtained_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "archived_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "checkpoint_files": 12,
+      "checkpoint_bytes": 15242794408,
+      "checkpoint_verification": "All four large shards were reused from the local source cache after matching their full publisher Git LFS SHA-256. Direct requests checked 4,096 bytes at their start, middle and end. Smaller inputs were downloaded from the pinned commit.",
+      "source_shards": [
+        "model-00001-of-00004.safetensors",
+        "model-00002-of-00004.safetensors",
+        "model-00003-of-00004.safetensors",
+        "model-00004-of-00004.safetensors"
+      ],
+      "converter_tag": "b12556",
+      "intermediate_bf16_sha256": "2a13431589462c96e6e6c6ca0c43ecec9fa1d3d77eb5f73aa88d216e90492805",
+      "native_cpu_backend": "ggml-cpu-x64.dll",
+      "threads": 8,
+      "quantization": "Q4_K_M",
+      "original_automatic_native_backend_also_matched": true
+    },
+    "Qwen2.5-3B-Instruct": {
+      "method": "complete download of pinned public GGUF",
+      "repository": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+      "bytes": 2104932768,
+      "obtained_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+      "archived_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf",
+      "publisher_lfs_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+    },
+    "Llama-3.1-8B-Instruct": {
+      "method": "complete download of pinned public GGUF",
+      "repository": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+      "revision": "bf5b95e96dac0462e2a09145ec66cae9a3f12067",
+      "bytes": 4920739232,
+      "obtained_sha256": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c",
+      "archived_sha256": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c",
+      "url": "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/resolve/bf5b95e96dac0462e2a09145ec66cae9a3f12067/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+      "publisher_lfs_sha256": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c"
+    }
+  },
+  "offline_setup": {
+    "all_three_file_hashes_match": true,
+    "blocked_network_events": 0,
+    "denied_files": 0
+  },
+  "repository_packaging": {
+    "external_inference_weight_bytes": 11708746144,
+    "removed_weight_parts": 16,
+    "current_lfs_objects": 65,
+    "current_lfs_bytes": 7520932811
+  }
+}

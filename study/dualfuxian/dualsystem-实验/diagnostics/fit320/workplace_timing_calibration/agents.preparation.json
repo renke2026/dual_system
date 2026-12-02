@@ -1,0 +1,944 @@
+{
+  "seed": 42,
+  "base_agents_sha256": "336de3eb99e417187f4b7a4a1ef93075feb89883c305cebdc585a63bee5ba048",
+  "agents_sha256": "6d196494810692909ccb729d9931b486ba3c55eca05700549e05cb0cb7ba9b4f",
+  "battery_source": "https://doi.org/10.5281/zenodo.13852045",
+  "battery_scope": "Nanjing vehicle-type boxplot, interpolation between the published whiskers",
+  "battery_csv_sha256": "ee9a03c921d7b38c70835991dd602f3c38968a2f5e85ddf06f4b87be5152cd08",
+  "effective_rate_source": "https://doi.org/10.5281/zenodo.13852045",
+  "effective_rate_scope": "Seven-city passenger-car histogram conditional on high-power service and connector rating",
+  "effective_rate_power_range_kw": [
+    20.0,
+    120.0
+  ],
+  "power_csv_sha256": "3d81f1a2417ce114425436abcf6d6ccbba8b3b3fdbb57545a57143e3c2f9f950",
+  "commuter_recharge_scope": "Original planned-mileage and role charging-frequency estimate in kWh",
+  "residential_access": {
+    "source": "https://www.nanjing.gov.cn/xxgkn/jytabljggk/2025njytabl/shizxta/202512/t20251203_5704812.html",
+    "scope": "Nanjing citywide inventory through 2024; used as a scenario prior, not household access measurements",
+    "private_charge_points": 173700,
+    "nevs_promoted": 439980,
+    "private_points_per_nev": 0.3947906723032865,
+    "station_file_sha256": "f5668d9f5508f7666d995d215d3486ba9ce21b4bcd0e3dcad22338c05a885a61",
+    "commuters": 954,
+    "commuters_with_a_mapped_home_connector": 954,
+    "commuters_assigned_home_access": 377,
+    "assignment": "Fixed sample of commuters with an SCS on their residential directed edge; access permits charging when energy is needed"
+  },
+  "residential_start_prior": null,
+  "workplace_access": {
+    "station_file_sha256": "f5668d9f5508f7666d995d215d3486ba9ce21b4bcd0e3dcad22338c05a885a61",
+    "requested_share_of_eligible_commuters": 0.3,
+    "commuters_with_matching_workplace_destinations": 954,
+    "commuters_with_workplace_access": 286,
+    "workplace_stations_with_matching_destinations": 34,
+    "assignment": "Seeded selection across commuter trait groups with a mapped workplace connector"
+  },
+  "destination_start_prior": {
+    "reference": {
+      "source": "https://doi.org/10.46830/wrirpt.19.00061",
+      "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+      "figure": "Figure 11 on printed page 35",
+      "observed_year": 2018,
+      "scope": "Nanjing private PEV charging starts, all charging modes combined, daily-average shares",
+      "method": "The Nanjing legend color and 24 line vertices were checked against Figure 11. The vertical axes at 0% and 9% give the percent scale.",
+      "percent_by_hour": [
+        2.712,
+        1.583,
+        0.798,
+        0.503,
+        0.454,
+        0.65,
+        0.994,
+        2.957,
+        4.724,
+        6.295,
+        6.639,
+        6.295,
+        5.902,
+        6.442,
+        5.951,
+        6.786,
+        6.737,
+        7.08,
+        5.461,
+        5.068,
+        4.773,
+        5.362,
+        3.448,
+        2.614
+      ],
+      "peak_hour": 17
+    },
+    "sha256": "7408b13be8471e5af20321109ee2a0c72c00c7a65b031ae60b3fbebd1f01ddfe",
+    "vehicles": 561,
+    "scope": "Historical private-EV timing prior conditional on dwell, charge need and available slots; price-sensitive profiles prefer minimum-cost feasible windows"
+  },
+  "destination_target_prior": {
+    "reference": {
+      "source": "https://doi.org/10.46830/wrirpt.19.00061",
+      "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+      "figure": "Figure 14, printed page 37",
+      "observed_year": 2018,
+      "scope": "Nanjing private plug-in electric vehicles, all charging modes, distribution of state of charge at charging termination",
+      "bins_soc": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.1,
+          0.2
+        ],
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.3,
+          0.4
+        ],
+        [
+          0.4,
+          0.5
+        ],
+        [
+          0.5,
+          0.6
+        ],
+        [
+          0.6,
+          0.7
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0.8,
+          0.9
+        ],
+        [
+          0.9,
+          1.0
+        ]
+      ],
+      "percent_by_bin": [
+        0.354949,
+        1.161779,
+        2.97709,
+        5.192235,
+        8.022541,
+        10.268292,
+        11.191251,
+        14.08342,
+        16.021374,
+        30.727069
+      ],
+      "vector_readout_percent_by_bin": [
+        0.354615,
+        1.160686,
+        2.974291,
+        5.187353,
+        8.014998,
+        10.258636,
+        11.180728,
+        14.070177,
+        16.006309,
+        30.698177
+      ],
+      "method": "Visually identified Nanjing yellow from the legend. Extracted ten vector vertices. Calibrated vertical coordinates on the 0% and 45% horizontal lines and normalized total mass to 100%."
+    },
+    "sha256": "bb109a4be11bb836d6829454a977249500328ec7120cd98a695b94781f31a7ad",
+    "vehicles": 561,
+    "seed": 42,
+    "event_to_vehicle_weighting": "Charge span above the cycling reserve",
+    "scope": "Historical end-SoC prior for the desired target of eligible destination sessions"
+  },
+  "validation_reference": "The private start time, end SoC and operating fast-charge duration distributions are calibration targets when their preparation fields are present.",
+  "quartiles_by_role": {
+    "COMMUTER": {
+      "battery_kwh": [
+        38.51729559748428,
+        54.99842767295597,
+        69.98427672955975
+      ],
+      "dc_kw": [
+        30.970589705503528,
+        38.75657196746434,
+        44.8300096704198
+      ],
+      "recharge_span_kwh": [
+        5.932972432188063,
+        8.018573342224233,
+        12.321697497796109
+      ],
+      "initial_soc": [
+        0.23529096768335145,
+        0.2759317950840632,
+        0.33172895282450593
+      ]
+    },
+    "GIG_WORKER": {
+      "battery_kwh": [
+        50.810828025477704,
+        52.5,
+        60.44904458598726
+      ],
+      "dc_kw": [
+        31.010248391269464,
+        38.75657196746434,
+        44.78262647761364
+      ],
+      "recharge_span_kwh": [
+        24.244554526173857,
+        30.17989388334611,
+        35.32111360651485
+      ],
+      "initial_soc": [
+        0.30550316552247214,
+        0.4557590763712996,
+        0.6323975277034759
+      ]
+    }
+  },
+  "operating_reserve_calibration": {
+    "reference": {
+      "source": "https://doi.org/10.1007/978-981-99-6411-6_5",
+      "figure": "Fig. 5.43",
+      "observations_year": 2021,
+      "scope": "National distribution of each BEV taxi's mean fast-charge initial SoC. Used for calibration of operating reserves.",
+      "extraction": "Blue bar heights measured at the center of each bin in the publisher figure, expressed as percentages of summed heights.",
+      "bin_edges_soc": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "fast_charge_percent_by_bin": [
+        0.405,
+        2.703,
+        13.784,
+        32.297,
+        31.081,
+        15.0,
+        4.189,
+        0.541,
+        0.0,
+        0.0
+      ],
+      "figure_sha256": "60ca6fccadb601ccd5650cfa97ded81fed51f77a2992445d3426b0a6768d2d0a"
+    },
+    "reference_sha256": "c25caa952c7f521802c0d2da6af76e3aabe43e5556313be120d301651f7883b4",
+    "method": "Use the published national vehicle-level fast-charge SoC distribution as a prior for heterogeneous operating reserves. The controller forecasts depletion to the next charging opportunity and must find a feasible itinerary window.",
+    "vehicle_count": 157,
+    "reserve_soc_q25_q50_q75": [
+      0.3255975343492888,
+      0.40260931115472476,
+      0.48253197880122967
+    ]
+  },
+  "private_public_target_prior": {
+    "reference": {
+      "source": "https://doi.org/10.46830/wrirpt.19.00061",
+      "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+      "figure": "Figure 14, printed page 37",
+      "observed_year": 2018,
+      "scope": "Nanjing private plug-in electric vehicles, all charging modes, distribution of state of charge at charging termination",
+      "bins_soc": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.1,
+          0.2
+        ],
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.3,
+          0.4
+        ],
+        [
+          0.4,
+          0.5
+        ],
+        [
+          0.5,
+          0.6
+        ],
+        [
+          0.6,
+          0.7
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0.8,
+          0.9
+        ],
+        [
+          0.9,
+          1.0
+        ]
+      ],
+      "percent_by_bin": [
+        0.354949,
+        1.161779,
+        2.97709,
+        5.192235,
+        8.022541,
+        10.268292,
+        11.191251,
+        14.08342,
+        16.021374,
+        30.727069
+      ],
+      "vector_readout_percent_by_bin": [
+        0.354615,
+        1.160686,
+        2.974291,
+        5.187353,
+        8.014998,
+        10.258636,
+        11.180728,
+        14.070177,
+        16.006309,
+        30.698177
+      ],
+      "method": "Visually identified Nanjing yellow from the legend. Extracted ten vector vertices. Calibrated vertical coordinates on the 0% and 45% horizontal lines and normalized total mass to 100%."
+    },
+    "sha256": "bb109a4be11bb836d6829454a977249500328ec7120cd98a695b94781f31a7ad",
+    "vehicles": 954,
+    "seed": 42,
+    "event_to_vehicle_weighting": "Charge span above the cycling reserve",
+    "scope": "Use the local all-mode private charging end-SoC distribution as a prior for public recharge goals. The route and deadline still determine feasible routine stops."
+  },
+  "initial_soc_calibration": {
+    "method": "Preset stratified phases between each vehicle's calibrated reserve and recharge target, fixed across repeated days and matched policies.",
+    "seed": 42,
+    "cohorts": {
+      "COMMUTER:public": {
+        "vehicles": 393,
+        "initial_soc_q25_q50_q75": [
+          0.40058750743458627,
+          0.5264556248468126,
+          0.6837992637805457
+        ]
+      },
+      "COMMUTER:destination": {
+        "vehicles": 561,
+        "initial_soc_q25_q50_q75": [
+          0.3804880295609346,
+          0.530518195625003,
+          0.6711355477354057
+        ]
+      },
+      "GIG_WORKER:public": {
+        "vehicles": 157,
+        "initial_soc_q25_q50_q75": [
+          0.5258416080433421,
+          0.6508850530225943,
+          0.7892700490857665
+        ]
+      }
+    },
+    "first_commute_soc_floor": {
+      "method": "From the normal starting location, cover the first scheduled trip, access to the next compatible charger, and the cycling reserve.",
+      "vehicles": 954,
+      "network_sha256": "8c0fbec8aecc53a1d042ca5c0627e8c8e95a9897e1e50187a255c28df33a03c7",
+      "stations_sha256": "f5668d9f5508f7666d995d215d3486ba9ce21b4bcd0e3dcad22338c05a885a61",
+      "min_median_max": [
+        0.20313931675932434,
+        0.2546636441510781,
+        0.5296837263161998
+      ]
+    }
+  },
+  "taxi_time_preparation": "taxi_time_preparation.json",
+  "private_public_start_prior": {
+    "reference": {
+      "source": "https://doi.org/10.46830/wrirpt.19.00061",
+      "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+      "figure": "Figure 11 on printed page 35",
+      "observed_year": 2018,
+      "scope": "Nanjing private PEV charging starts, all charging modes combined, daily-average shares",
+      "method": "The Nanjing legend color and 24 line vertices were checked against Figure 11. The vertical axes at 0% and 9% give the percent scale.",
+      "percent_by_hour": [
+        2.712,
+        1.583,
+        0.798,
+        0.503,
+        0.454,
+        0.65,
+        0.994,
+        2.957,
+        4.724,
+        6.295,
+        6.639,
+        6.295,
+        5.902,
+        6.442,
+        5.951,
+        6.786,
+        6.737,
+        7.08,
+        5.461,
+        5.068,
+        4.773,
+        5.362,
+        3.448,
+        2.614
+      ],
+      "peak_hour": 17
+    },
+    "sha256": "7408b13be8471e5af20321109ee2a0c72c00c7a65b031ae60b3fbebd1f01ddfe",
+    "vehicles": 954,
+    "scope": "Local all-mode start-time prior applied to feasible optional public recharge windows. Physical need and parking access determine eligibility."
+  },
+  "source_calibration_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\fixed_daily_validation\\nanjing_local_session\\nanjing_session_workday_42\\attempt_1\\results\\20261123_154725_897399\\run_manifest.json",
+  "private_start_calibration": {
+    "reference": {
+      "source": "https://doi.org/10.46830/wrirpt.19.00061",
+      "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+      "figure": "Figure 11 on printed page 35",
+      "observed_year": 2018,
+      "scope": "Nanjing private PEV charging starts, all charging modes combined, daily-average shares",
+      "method": "The Nanjing legend color and 24 line vertices were checked against Figure 11. The vertical axes at 0% and 9% give the percent scale.",
+      "percent_by_hour": [
+        2.712,
+        1.583,
+        0.798,
+        0.503,
+        0.454,
+        0.65,
+        0.994,
+        2.957,
+        4.724,
+        6.295,
+        6.639,
+        6.295,
+        5.902,
+        6.442,
+        5.951,
+        6.786,
+        6.737,
+        7.08,
+        5.461,
+        5.068,
+        4.773,
+        5.362,
+        3.448,
+        2.614
+      ],
+      "peak_hour": 17
+    },
+    "source_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\fixed_daily_validation\\charging_revision\\overnight_windows\\runs\\nanjing_charge_window_42\\attempt_1\\results\\20261123_181351_523926\\run_manifest.json",
+    "source_counts": [
+      9,
+      8,
+      4,
+      0,
+      3,
+      2,
+      2,
+      4,
+      9,
+      11,
+      13,
+      11,
+      13,
+      11,
+      27,
+      14,
+      10,
+      12,
+      15,
+      11,
+      12,
+      21,
+      4,
+      9
+    ],
+    "damped_ratio_by_hour": [
+      1.1648057214340455,
+      1.089053146008563,
+      0.9879145241423495,
+      1.0113502048006116,
+      0.9459099726286581,
+      0.9755000761616803,
+      1.1444648895540281,
+      1.2294248963965293,
+      1.1504310944354594,
+      1.032149538742631,
+      0.9600582035134843,
+      0.9262315833120505,
+      0.918477918510936,
+      0.8282959292079407,
+      0.7423941787171128,
+      0.8152056190182198,
+      0.9939849867077964,
+      1.0845739250791564,
+      1.0650452117377687,
+      1.0446641725769725,
+      1.0137328284630203,
+      0.9974398236498109,
+      1.0682116155224772,
+      1.1303811483110222
+    ],
+    "charging_energy_reference": {
+      "source": "https://doi.org/10.1038/s44333-024-00023-3",
+      "dataset": "https://doi.org/10.5281/zenodo.13852045",
+      "reference_sha256": "f2267edd010ca54a2683c3955860b4df82de1b180c805a45d0af0bc8c25ee52d",
+      "scope": "Published 2020\u20132021 workday charging power by EV type, pooled seven-city sample (Fig. 3). The temporal profile is a transfer benchmark; no Nanjing feeder observations are implied.",
+      "by_role_hourly_kw": {
+        "COMMUTER": [
+          21465.533841946188,
+          17579.75483919041,
+          13641.637658427802,
+          10300.382531466872,
+          7728.091648628462,
+          6398.719841508471,
+          5995.754307685373,
+          6518.483310973028,
+          11481.027616584193,
+          13672.496586299378,
+          12436.242240597981,
+          12160.53348983641,
+          13142.369663104328,
+          12290.335837806886,
+          11115.986292470785,
+          12588.501573579497,
+          13007.330254506887,
+          12463.981694226757,
+          14596.955266910112,
+          18514.215952145314,
+          21406.55587372233,
+          23316.952776838672,
+          22785.15595567987,
+          23101.386449040787
+        ],
+        "GIG_WORKER": [
+          3878.6428925460496,
+          3402.524765369793,
+          2820.564662289928,
+          2169.309800844527,
+          1629.4542947449918,
+          1389.0265517952766,
+          1130.555851958692,
+          756.7816666300699,
+          768.2460974274824,
+          867.0496184409343,
+          912.5139207817011,
+          1244.8504863260598,
+          1565.4784275022419,
+          1624.7838871679971,
+          1546.478340951632,
+          2173.149561423018,
+          2108.67442441345,
+          1736.1135444397275,
+          1439.963665674243,
+          1771.0968939728582,
+          2349.709538559909,
+          2966.173721061286,
+          3251.384708430053,
+          3805.2826552524257
+        ]
+      }
+    },
+    "method": "Update the feasible-window timing prior with the geometric mean of the damped private start and private electricity ratios, each smoothed over adjacent hours. Plot values remain unsmoothed."
+  },
+  "operating_charge_rate_calibration": {
+    "reference": "https://doi.org/10.3390/su16114842",
+    "reference_table": 8,
+    "method": "Fit a common battery-normalized fast-charge acceptance rate to the published duration bands, with a penalty for sessions beyond the reference screen.",
+    "charge_rate_per_hour": 0.5929786861313869,
+    "calibration_sessions": 57,
+    "predicted_counts_including_over_120_minutes": [
+      1,
+      48,
+      8,
+      0
+    ]
+  },
+  "charging_calibration_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\fixed_daily_validation\\charging_revision\\runs\\nanjing_charging_revision_42\\attempt_1\\results\\20261123_173952_114520\\run_manifest.json",
+  "home_charge_forecast": "Forecast the next round trip for commuters with a connector at home. Allow advance charging only for a projected deficit in an available parking window.",
+  "operating_public_charge_timing": {
+    "reference": {
+      "source": "https://doi.org/10.1038/s44333-024-00023-3",
+      "dataset": "https://doi.org/10.5281/zenodo.13852045",
+      "reference_sha256": "f2267edd010ca54a2683c3955860b4df82de1b180c805a45d0af0bc8c25ee52d",
+      "scope": "Published 2020\u20132021 workday charging power by EV type, pooled seven-city sample (Fig. 3). The temporal profile is a transfer benchmark; no Nanjing feeder observations are implied.",
+      "by_role_hourly_kw": {
+        "COMMUTER": [
+          4329.335309921901,
+          3022.4927806487726,
+          1961.730864845429,
+          1310.9685512872097,
+          1030.2110928848858,
+          1516.3140136431005,
+          2491.753574109258,
+          2849.244286989988,
+          5147.984501265651,
+          5747.595147874031,
+          4470.507573667256,
+          4457.403795490972,
+          5596.838807822012,
+          5179.163125744209,
+          4692.542552772379,
+          6689.329414306107,
+          7247.574110820272,
+          5847.389059753547,
+          4704.304461695275,
+          4942.350305482879,
+          4742.937770326938,
+          4756.407325826959,
+          3896.929296396833,
+          4767.8059007335805
+        ],
+        "GIG_WORKER": [
+          1045.9559632882929,
+          775.1677680187154,
+          591.0159045915411,
+          416.17575367472386,
+          334.7664135387449,
+          446.54260946674776,
+          517.3867620771581,
+          365.3625548057484,
+          479.87309402949876,
+          623.5854691709534,
+          654.8567283084295,
+          831.9649306129327,
+          945.1247819824653,
+          991.4385598807622,
+          1008.4584898862876,
+          1706.1985253059502,
+          1637.0576751873348,
+          1139.8498627046747,
+          647.0495458456377,
+          685.4910546879877,
+          698.9381802271713,
+          797.1712821162108,
+          739.2545683690995,
+          1046.8946225209668
+        ]
+      },
+      "power_levels": [
+        "P3"
+      ]
+    },
+    "charge_slot_weights": [
+      0.0546888462004427,
+      0.040530416511456266,
+      0.030901853464851393,
+      0.021760162553609345,
+      0.01750359436312909,
+      0.02334792376372759,
+      0.02705208063294326,
+      0.019103343991992743,
+      0.025090641247079333,
+      0.03260478549126207,
+      0.034239834328391984,
+      0.04350011255866982,
+      0.04941678775803248,
+      0.05183834962616182,
+      0.05272825356770847,
+      0.08921028419258657,
+      0.08559518618557553,
+      0.05959818197037226,
+      0.03383162804060132,
+      0.03584158050378431,
+      0.03654467681592586,
+      0.04168089209607276,
+      0.0386526592050884,
+      0.05473792493053469
+    ],
+    "method": "Weight feasible public recharge windows by the published taxi P3 workday energy profile (>20 kW) and the applicable tariff.",
+    "source_agents_sha256": "a83150772607273025a28f4cbe8c09ae9279225c39affdada2144df0a257ad16"
+  },
+  "operating_recharge_target": {
+    "reference": {
+      "source": "https://link.springer.com/chapter/10.1007/978-981-99-6411-6_6",
+      "figure": "Fig. 6.21, printed p. 246, PDF p. 259",
+      "observations_year": 2021,
+      "scope": "Taxi category, end-of-charging rather than end-of-swapping. The figure reports an average monthly value for rechargeable BEVs and does not separate fast and slow charging.",
+      "statistic": "average monthly end-of-charge SoC",
+      "mean_end_soc": 0.927,
+      "source_book_pdf_sha256": "54556796a31775e9a6810f51374c684b0529fbcc7259b9b8d518519815388004"
+    },
+    "energy_reference": "https://doi.org/10.3390/su16114842",
+    "energy_reference_table": 9,
+    "method": "Project revised targets only for sessions that reached their previous target. Retain measured departures for interrupted sessions. Set the target level using the published mean and choose the response by the sum of energy and duration share errors on published bins.",
+    "top_soc": 0.9579291250542692,
+    "reference_soc": 0.40540699999999996,
+    "drawdown_gain": 0.30000000000000004,
+    "minimum_refill_kwh": 10,
+    "calibration_sessions": 50,
+    "maximum_session_headroom_kwh": 51.27105092356687,
+    "support_upper_kwh": 60,
+    "predicted_counts": [
+      3,
+      12,
+      29,
+      6,
+      0,
+      0
+    ],
+    "predicted_support_mae_pp": 6.102189454116818,
+    "projected_mean_exit_soc": 0.9269999981923673,
+    "interrupted_sessions": 6,
+    "predicted_duration_counts_including_over_120_minutes": [
+      3,
+      40,
+      7,
+      0
+    ],
+    "source_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\v4\\home_recovery\\attempt_1\\results\\20261123_224502_560961\\run_manifest.json",
+    "source_agents_sha256": "02935bd4aec6458f9207e3b707bc5bb046881f0daba29cfeee2a70b4d81c9f50"
+  },
+  "shared_residential_access": {
+    "additional_commuters_with_connector_access": 381,
+    "commuters_eligible_for_shared_access": 577,
+    "share_of_eligible_commuters": 0.66,
+    "method": "Allow use of existing shared residential connectors on the home edge, subject to actual slot capacity.",
+    "comparison": {
+      "source": "https://doi.org/10.46830/wrirpt.19.00061",
+      "figure": 16,
+      "year": 2018,
+      "nanjing_private_slow_session_share": 0.819
+    }
+  },
+  "overnight_charging_calibration": {
+    "reference": "https://doi.org/10.5281/zenodo.13852045",
+    "figures": [
+      "3-1",
+      "3-2",
+      "SI4"
+    ],
+    "source_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\fixed_daily_validation\\charging_revision\\joint_timing\\runs\\nanjing_joint_timing_42\\attempt_1\\results\\20261123_182046_981140\\run_manifest.json",
+    "opening_occupancy_scale": 0.4,
+    "operator_connector_access_share": null,
+    "csv_sha256": {
+      "Fig3-1.Number of vehicles being charged by level by time of day.csv": "ae8a6983a529007c24eac9c029bb32f7c0575d70756618a5f3aa5a927bbf9ede",
+      "Fig3-2.Daily charging load from electric vehicles across different vehicle types and power level.csv": "f2267edd010ca54a2683c3955860b4df82de1b180c805a45d0af0bc8c25ee52d",
+      "charging_duration.csv": "19a5a9a5be9f6cf6d7e53b58722a9042992668ef44e122c28bbeac2517048792"
+    },
+    "method": "Infer hourly starts and residual durations from five-minute occupancy and empirical duration bands. Initialize matched slots from prescribed SoC and a feasible overnight dwell. Count power from 00:00 and exclude continuing sessions from new-start counts.",
+    "by_role": {
+      "COMMUTER": {
+        "low_and_medium_energy_share_in_reference": 0.6997435717409644,
+        "fitted_low_and_medium_start_share": 0.7298109648756251,
+        "bands": [
+          {
+            "level": 1,
+            "effective_kw": 2.993168645660459,
+            "eligible_vehicles": 224,
+            "scaled_opening_target": 7,
+            "initial_charging_vehicles": 6
+          },
+          {
+            "level": 2,
+            "effective_kw": 5.920040859879864,
+            "eligible_vehicles": 534,
+            "scaled_opening_target": 13,
+            "initial_charging_vehicles": 13
+          }
+        ]
+      },
+      "GIG_WORKER": {
+        "low_and_medium_energy_share_in_reference": 0.5957204294768582,
+        "fitted_low_and_medium_start_share": 0.5415227746925622,
+        "bands": [
+          {
+            "level": 1,
+            "effective_kw": 2.9873008631781977,
+            "eligible_vehicles": 9,
+            "scaled_opening_target": 2,
+            "initial_charging_vehicles": 2
+          },
+          {
+            "level": 2,
+            "effective_kw": 6.187786992363481,
+            "eligible_vehicles": 76,
+            "scaled_opening_target": 9,
+            "initial_charging_vehicles": 9
+          }
+        ]
+      }
+    }
+  },
+  "residential_charge_target_refinement": {
+    "source_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\fixed_daily_validation\\charging_revision\\boundary_calibration\\runs\\nanjing_boundary_040\\attempt_1\\results\\20261123_184355_240567\\run_manifest.json",
+    "remaining_soc_gap_factor": 0.65,
+    "predicted_load_r": 0.7815874334005275,
+    "predicted_end_soc_mae_pp": 3.0771165981308406,
+    "method": "Fit the long residential stop separately from short public top-ups. Preserve opening occupancy and residual charge targets, station dwell, and metered power limits."
+  },
+  "operating_reserve_refinement": {
+    "source_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\fixed_daily_validation\\charging_revision\\boundary_calibration\\runs\\nanjing_boundary_040\\attempt_1\\results\\20261123_184355_240567\\run_manifest.json",
+    "reserve_anchor": 0.40875720866599435,
+    "upper_tail_factor": 0.684250075142771,
+    "observed_q90": 0.5648666666666666,
+    "source_simulated_q90": 0.6349,
+    "reserve_response_slope": 1.0332951557321006
+  },
+  "observed_workplace_timing_update": {
+    "scope": "Private timing calibration for the work SCS opportunity only. Use training vehicles outside the fixed 320 IDs and a pooled Nanjing all-mode reference. The validation cohort is separate from simulator training records, while the external hourly profile is shared.",
+    "source_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\baseline\\rule\\attempt_1\\results\\20261124_001514_518565\\run_manifest.json",
+    "source": {
+      "source": "https://doi.org/10.46830/wrirpt.19.00061",
+      "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+      "figure": "Figure 11 on printed page 35",
+      "observed_year": 2018,
+      "scope": "Nanjing private PEV charging starts, all charging modes combined, daily-average shares",
+      "method": "The Nanjing legend color and 24 line vertices were checked against Figure 11. The vertical axes at 0% and 9% give the percent scale.",
+      "percent_by_hour": [
+        2.712,
+        1.583,
+        0.798,
+        0.503,
+        0.454,
+        0.65,
+        0.994,
+        2.957,
+        4.724,
+        6.295,
+        6.639,
+        6.295,
+        5.902,
+        6.442,
+        5.951,
+        6.786,
+        6.737,
+        7.08,
+        5.461,
+        5.068,
+        4.773,
+        5.362,
+        3.448,
+        2.614
+      ],
+      "peak_hour": 17
+    },
+    "source_agents_sha256": "6ab29e5a59eeb4f4fd4394b55038c43fdf615d5d95bc8ba0faf11530932d1554",
+    "calibration_station_type": "Work SCS",
+    "other_nonwork_starts_in_training": [
+      11.0,
+      3.0,
+      4.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      5.0,
+      0.0,
+      6.0,
+      3.0,
+      4.0,
+      3.0,
+      1.0,
+      0.0,
+      0.0,
+      4.0,
+      16.0,
+      15.0,
+      15.0,
+      18.0,
+      17.0,
+      8.0,
+      8.0
+    ],
+    "work_starts_in_training": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      7.0,
+      10.0,
+      14.0,
+      30.0,
+      19.0,
+      16.0,
+      26.0,
+      14.0,
+      13.0,
+      27.0,
+      18.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_before_redistribution": [
+      0.0,
+      2.3225745300714378,
+      0.0,
+      1.6912539410144871,
+      0.5264995809554218,
+      1.185517021191683,
+      3.342159875483897,
+      4.9424212794827795,
+      15.883665243245401,
+      15.165891766771761,
+      19.32253462106398,
+      17.16589176677176,
+      16.844494552420482,
+      20.66015484694896,
+      20.009248912479546,
+      22.81679770124117,
+      18.652043341182107,
+      7.805323861595564,
+      3.3617053118888975,
+      2.040308097537615,
+      0.0,
+      1.028834257892008,
+      3.593327213952188,
+      0.7891407590693227
+    ],
+    "ratio_before_normalizing_by_hour": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.2529352208070308,
+      1.1157483938935262,
+      1.1423649829155853,
+      1.0026179358483562,
+      0.8946662650348393,
+      0.9372272244530002,
+      0.9847061378467087,
+      0.997308927348999,
+      1.1363532336012505,
+      1.1416588113367292,
+      0.9151239193824574,
+      0.7966129073862558,
+      0.9261717087327801,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "commuters_with_updates": 286,
+    "home_weights_copied": 227
+  }
+}

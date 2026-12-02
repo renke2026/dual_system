@@ -1,0 +1,342 @@
+{
+  "seed_count": 5,
+  "sample_variance_denominator": 4,
+  "per_seed": {
+    "42": {
+      "full_day2": {
+        "departure_to_arrival_min": 17.650198412698412,
+        "avg_cost_cny_per_kwh": 1.0725311510539743,
+        "normalized_charging_cost_cny_per_driver": 18.675198170953355,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_42\\runs\\full_day2\\attempt_1\\results\\20261125_202045_572843\\run_manifest.json"
+      },
+      "no_retrieval": {
+        "departure_to_arrival_min": 17.003968253968253,
+        "avg_cost_cny_per_kwh": 1.1155389346646558,
+        "normalized_charging_cost_cny_per_driver": 19.40210977630752,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_42\\runs\\no_retrieval\\attempt_1\\results\\20261125_203402_166962\\run_manifest.json"
+      },
+      "no_negative_bias": {
+        "departure_to_arrival_min": 17.82559523809524,
+        "avg_cost_cny_per_kwh": 1.1189208012956657,
+        "normalized_charging_cost_cny_per_driver": 19.215031386588695,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_42\\runs\\no_negative_bias\\attempt_1\\results\\20261125_204828_051042\\run_manifest.json"
+      },
+      "fixed_personality": {
+        "departure_to_arrival_min": 18.291071428571428,
+        "avg_cost_cny_per_kwh": 1.1073909157785324,
+        "normalized_charging_cost_cny_per_driver": 19.605519778355276,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_42\\runs\\fixed_personality\\attempt_1\\results\\20261125_210117_888276\\run_manifest.json"
+      },
+      "no_distillation": {
+        "departure_to_arrival_min": 17.437698412698413,
+        "avg_cost_cny_per_kwh": 1.1095596046536926,
+        "normalized_charging_cost_cny_per_driver": 19.509813486329744,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_42\\runs\\no_distillation\\attempt_1\\results\\20261125_211522_113901\\run_manifest.json"
+      },
+      "system1_only": {
+        "departure_to_arrival_min": 18.159920634920635,
+        "avg_cost_cny_per_kwh": 1.0550105184386567,
+        "normalized_charging_cost_cny_per_driver": 18.333260597930106,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_42\\runs\\system1_only\\attempt_1\\results\\20261125_212805_443157\\run_manifest.json"
+      }
+    },
+    "123": {
+      "full_day2": {
+        "departure_to_arrival_min": 18.294444444444444,
+        "avg_cost_cny_per_kwh": 1.0859199213257076,
+        "normalized_charging_cost_cny_per_driver": 19.972675273322558,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\full_day2\\attempt_1\\results\\20261125_192057_916281\\run_manifest.json"
+      },
+      "no_retrieval": {
+        "departure_to_arrival_min": 18.494642857142857,
+        "avg_cost_cny_per_kwh": 1.1107414036838814,
+        "normalized_charging_cost_cny_per_driver": 21.408870592013006,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\no_retrieval\\attempt_1\\results\\20261125_192057_944921\\run_manifest.json"
+      },
+      "no_negative_bias": {
+        "departure_to_arrival_min": 19.159523809523808,
+        "avg_cost_cny_per_kwh": 1.138375422713898,
+        "normalized_charging_cost_cny_per_driver": 23.194337619858363,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\no_negative_bias\\attempt_1\\results\\20261125_193412_049465\\run_manifest.json"
+      },
+      "fixed_personality": {
+        "departure_to_arrival_min": 18.695833333333333,
+        "avg_cost_cny_per_kwh": 1.1058165838178458,
+        "normalized_charging_cost_cny_per_driver": 22.041438737358046,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\fixed_personality\\attempt_1\\results\\20261125_193411_995390\\run_manifest.json"
+      },
+      "no_distillation": {
+        "departure_to_arrival_min": 18.698809523809523,
+        "avg_cost_cny_per_kwh": 1.1082122019055287,
+        "normalized_charging_cost_cny_per_driver": 21.502078533135354,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\no_distillation\\attempt_1\\results\\20261125_194606_670026\\run_manifest.json"
+      },
+      "system1_only": {
+        "departure_to_arrival_min": 18.334920634920636,
+        "avg_cost_cny_per_kwh": 1.1029313490621928,
+        "normalized_charging_cost_cny_per_driver": 21.43929320410704,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\system1_only\\attempt_1\\results\\20261125_194600_339697\\run_manifest.json"
+      }
+    },
+    "456": {
+      "full_day2": {
+        "departure_to_arrival_min": 18.2625,
+        "avg_cost_cny_per_kwh": 1.1645871373176258,
+        "normalized_charging_cost_cny_per_driver": 23.369578199161236,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_456\\runs\\full_day2\\attempt_1\\results\\20261125_202045_623467\\run_manifest.json"
+      },
+      "no_retrieval": {
+        "departure_to_arrival_min": 19.00218253968254,
+        "avg_cost_cny_per_kwh": 1.1964255959369623,
+        "normalized_charging_cost_cny_per_driver": 22.98593069534313,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_456\\runs\\no_retrieval\\attempt_1\\results\\20261125_203321_769816\\run_manifest.json"
+      },
+      "no_negative_bias": {
+        "departure_to_arrival_min": 19.05873015873016,
+        "avg_cost_cny_per_kwh": 1.201669671335658,
+        "normalized_charging_cost_cny_per_driver": 22.469041553161887,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_456\\runs\\no_negative_bias\\attempt_1\\results\\20261125_204650_192177\\run_manifest.json"
+      },
+      "fixed_personality": {
+        "departure_to_arrival_min": 19.156944444444445,
+        "avg_cost_cny_per_kwh": 1.1439897173199436,
+        "normalized_charging_cost_cny_per_driver": 21.87015369189408,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_456\\runs\\fixed_personality\\attempt_1\\results\\20261125_210110_297163\\run_manifest.json"
+      },
+      "no_distillation": {
+        "departure_to_arrival_min": 18.918253968253968,
+        "avg_cost_cny_per_kwh": 1.1705262494815798,
+        "normalized_charging_cost_cny_per_driver": 22.962568037079066,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_456\\runs\\no_distillation\\attempt_1\\results\\20261125_211304_852488\\run_manifest.json"
+      },
+      "system1_only": {
+        "departure_to_arrival_min": 18.891468253968252,
+        "avg_cost_cny_per_kwh": 1.110286023053211,
+        "normalized_charging_cost_cny_per_driver": 20.864049603650834,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_456\\runs\\system1_only\\attempt_1\\results\\20261125_212453_768708\\run_manifest.json"
+      }
+    },
+    "789": {
+      "full_day2": {
+        "departure_to_arrival_min": 18.353968253968254,
+        "avg_cost_cny_per_kwh": 1.2035109193372326,
+        "normalized_charging_cost_cny_per_driver": 23.574994685947942,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_789\\runs\\full_day2\\attempt_1\\results\\20261125_214612_958423\\run_manifest.json"
+      },
+      "no_retrieval": {
+        "departure_to_arrival_min": 18.34404761904762,
+        "avg_cost_cny_per_kwh": 1.1569545141822142,
+        "normalized_charging_cost_cny_per_driver": 22.260055498302865,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_789\\runs\\no_retrieval\\attempt_1\\results\\20261125_215810_907548\\run_manifest.json"
+      },
+      "no_negative_bias": {
+        "departure_to_arrival_min": 18.706150793650792,
+        "avg_cost_cny_per_kwh": 1.146776142282901,
+        "normalized_charging_cost_cny_per_driver": 22.771496947610697,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_789\\runs\\no_negative_bias\\attempt_1\\results\\20261125_221106_935762\\run_manifest.json"
+      },
+      "fixed_personality": {
+        "departure_to_arrival_min": 18.042857142857144,
+        "avg_cost_cny_per_kwh": 1.2096489486925792,
+        "normalized_charging_cost_cny_per_driver": 24.107737379522543,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_789\\runs\\fixed_personality\\attempt_1\\results\\20261125_222326_634931\\run_manifest.json"
+      },
+      "no_distillation": {
+        "departure_to_arrival_min": 18.169047619047618,
+        "avg_cost_cny_per_kwh": 1.1475563168921286,
+        "normalized_charging_cost_cny_per_driver": 22.396518602290293,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_789\\runs\\no_distillation\\attempt_1\\results\\20261125_223605_605642\\run_manifest.json"
+      },
+      "system1_only": {
+        "departure_to_arrival_min": 18.56904761904762,
+        "avg_cost_cny_per_kwh": 1.16062594418462,
+        "normalized_charging_cost_cny_per_driver": 22.035139281570387,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_789\\runs\\system1_only\\attempt_1\\results\\20261125_224922_847440\\run_manifest.json"
+      }
+    },
+    "1024": {
+      "full_day2": {
+        "departure_to_arrival_min": 18.021031746031746,
+        "avg_cost_cny_per_kwh": 1.1375695270601245,
+        "normalized_charging_cost_cny_per_driver": 20.758302584439882,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_1024\\runs\\full_day2\\attempt_1\\results\\20261125_214048_149280\\run_manifest.json"
+      },
+      "no_retrieval": {
+        "departure_to_arrival_min": 17.599801587301588,
+        "avg_cost_cny_per_kwh": 1.099977340930632,
+        "normalized_charging_cost_cny_per_driver": 19.578101229192615,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_1024\\runs\\no_retrieval\\attempt_1\\results\\20261125_215317_476983\\run_manifest.json"
+      },
+      "no_negative_bias": {
+        "departure_to_arrival_min": 17.16765873015873,
+        "avg_cost_cny_per_kwh": 1.1760510616389326,
+        "normalized_charging_cost_cny_per_driver": 21.942119920540378,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_1024\\runs\\no_negative_bias\\attempt_1\\results\\20261125_220553_927888\\run_manifest.json"
+      },
+      "fixed_personality": {
+        "departure_to_arrival_min": 17.608333333333334,
+        "avg_cost_cny_per_kwh": 1.1390219656566654,
+        "normalized_charging_cost_cny_per_driver": 20.93132045248601,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_1024\\runs\\fixed_personality\\attempt_1\\results\\20261125_221936_548816\\run_manifest.json"
+      },
+      "no_distillation": {
+        "departure_to_arrival_min": 17.334920634920636,
+        "avg_cost_cny_per_kwh": 1.177090986410212,
+        "normalized_charging_cost_cny_per_driver": 22.09942575782475,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_1024\\runs\\no_distillation\\attempt_1\\results\\20261125_223229_088464\\run_manifest.json"
+      },
+      "system1_only": {
+        "departure_to_arrival_min": 17.824603174603176,
+        "avg_cost_cny_per_kwh": 1.0797792258444432,
+        "normalized_charging_cost_cny_per_driver": 18.562931466095435,
+        "planned_trips": 84,
+        "completed_trips": 84,
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\seed_1024\\runs\\system1_only\\attempt_1\\results\\20261125_224501_026053\\run_manifest.json"
+      }
+    }
+  },
+  "summary": {
+    "full_day2": {
+      "departure_to_arrival_min": {
+        "mean": 18.11642857142857,
+        "sample_variance": 0.08398068231922418
+      },
+      "avg_cost_cny_per_kwh": {
+        "mean": 1.1328237312189329,
+        "sample_variance": 0.0029658194286691056
+      },
+      "normalized_charging_cost_cny_per_driver": {
+        "mean": 21.270149782764996,
+        "sample_variance": 4.599777807007607
+      }
+    },
+    "no_retrieval": {
+      "departure_to_arrival_min": {
+        "mean": 18.08892857142857,
+        "sample_variance": 0.6200266794217689
+      },
+      "avg_cost_cny_per_kwh": {
+        "mean": 1.135927557879669,
+        "sample_variance": 0.001611150479647862
+      },
+      "normalized_charging_cost_cny_per_driver": {
+        "mean": 21.127013558231827,
+        "sample_variance": 2.5483057020111
+      }
+    },
+    "no_negative_bias": {
+      "departure_to_arrival_min": {
+        "mean": 18.383531746031746,
+        "sample_variance": 0.7379449916540678
+      },
+      "avg_cost_cny_per_kwh": {
+        "mean": 1.156358619853411,
+        "sample_variance": 0.0010644232910033923
+      },
+      "normalized_charging_cost_cny_per_driver": {
+        "mean": 21.918405485552004,
+        "sample_variance": 2.4919404565795986
+      }
+    },
+    "fixed_personality": {
+      "departure_to_arrival_min": {
+        "mean": 18.359007936507936,
+        "sample_variance": 0.35455826798311874
+      },
+      "avg_cost_cny_per_kwh": {
+        "mean": 1.1411736262531134,
+        "sample_variance": 0.0017732054430466195
+      },
+      "normalized_charging_cost_cny_per_driver": {
+        "mean": 21.711234007923192,
+        "sample_variance": 2.72995415248527
+      }
+    },
+    "no_distillation": {
+      "departure_to_arrival_min": {
+        "mean": 18.11174603174603,
+        "sample_variance": 0.514044989292012
+      },
+      "avg_cost_cny_per_kwh": {
+        "mean": 1.1425890718686282,
+        "sample_variance": 0.0010670641040245487
+      },
+      "normalized_charging_cost_cny_per_driver": {
+        "mean": 21.694080883331843,
+        "sample_variance": 1.7686679599005632
+      }
+    },
+    "system1_only": {
+      "departure_to_arrival_min": {
+        "mean": 18.355992063492064,
+        "sample_variance": 0.1633473954396566
+      },
+      "avg_cost_cny_per_kwh": {
+        "mean": 1.1017266121166247,
+        "sample_variance": 0.0015519818493635955
+      },
+      "normalized_charging_cost_cny_per_driver": {
+        "mean": 20.24693483067076,
+        "sample_variance": 2.8745601732269113
+      }
+    }
+  }
+}

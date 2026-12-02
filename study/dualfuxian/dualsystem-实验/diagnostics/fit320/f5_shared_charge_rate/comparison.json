@@ -1,0 +1,2438 @@
+{
+  "scope": "One calibrated workday with a common next-morning session follow-up. Energy and starts use the first workday. Session distributions track first-day starts until the common observation cutoff. All policies share inputs and initial conditions.",
+  "policy_cohort_size": 320,
+  "cohort_sha256": "28517714d25bf6167824faa140eebc7f0c3d3155f0ec963dab53211f2097da34",
+  "safety_controls": {
+    "paper_event_gate": true,
+    "event_physical_protocol": true,
+    "enforce_station_occupancy": true,
+    "enforce_action_constraints": true,
+    "case_incremental_charge_delay": true
+  },
+  "policies": {
+    "full": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_shared_charge_rate\\runs\\full\\attempt_1\\results\\20261124_154835_960237\\run_manifest.json",
+      "decision_mode": "full",
+      "compact_replies": false,
+      "wall_s": 979.1864194999798,
+      "inference": {
+        "decision_edges": 5076,
+        "suppressed_edges": 4638,
+        "preempted_by_rule": 278,
+        "attempts": 160,
+        "replies": 160,
+        "decision_replies": 160,
+        "reflection_replies": 0,
+        "tokens": 221784,
+        "survival_overrides": 0
+      },
+      "assigned_trip_outcomes": {
+        "planned": 1015,
+        "arrived": 1015,
+        "on_time": 995,
+        "late_minutes": 1181.9333333333336,
+        "late_by_at_least_hour": 9,
+        "outcome_counts": {
+          "arrived": 1015
+        },
+        "unfinished_reasons": {}
+      },
+      "metrics": {
+        "A_hourly_energy_stratified": {
+          "pearson_r": 0.7329867441894321,
+          "mean_abs_hourly_error_pp": 1.1498717736637942,
+          "root_mean_squared_hourly_error_pp": 1.4753110609233488,
+          "simulated_peak_hour": 23,
+          "observed_peak_hour": 23,
+          "simulated_00_to_06_share_percent": 19.30673898338665,
+          "observed_00_to_06_share_percent": 25.279354916551757
+        },
+        "A_hourly_energy_unweighted": {
+          "pearson_r": 0.7951983911425216,
+          "mean_abs_hourly_error_pp": 1.3048954745937762,
+          "root_mean_squared_hourly_error_pp": 1.7233390403478426,
+          "simulated_peak_hour": 23,
+          "observed_peak_hour": 23,
+          "simulated_00_to_06_share_percent": 28.985495118939003,
+          "observed_00_to_06_share_percent": 25.279354916551757
+        },
+        "B_private_start": {
+          "pearson_r": 0.7823387112265523,
+          "mean_abs_hourly_error_pp": 1.4062570672200716,
+          "root_mean_squared_hourly_error_pp": 1.7230320636778989,
+          "simulated_peak_hour": 10,
+          "observed_peak_hour": 17,
+          "simulated_00_to_06_share_percent": 2.6666666666666665,
+          "observed_00_to_06_share_percent": 6.6847587500498875
+        },
+        "B_private_start_n": 75,
+        "C_operating_duration_mae_pp": 0.47253126913499316,
+        "C_operating_duration_n": 49,
+        "D_operating_energy_mae_pp": 9.964547910492513,
+        "D_operating_energy_common_support": null,
+        "D_operating_energy_censoring": {
+          "completed_sessions_in_reference_screen": 49,
+          "ongoing_with_positive_power": 0,
+          "ongoing_before_first_power": 0,
+          "completed_plus_ongoing_mae_pp": {
+            "lower": 9.964547910492513,
+            "upper": 9.964547910492513
+          }
+        },
+        "D_operating_energy_n": 49,
+        "E_per_vehicle_arrival_soc_mae_pp": 6.4122,
+        "E_per_vehicle_arrival_soc_n": 48,
+        "F_per_vehicle_departure_soc_mean_bias_pp": 2.6395833333333285,
+        "G_private_departure_soc_mae_pp": 6.529904415384616,
+        "G_private_departure_soc_complete_n": 78,
+        "G_private_departure_soc_right_censored_n": 0,
+        "D_operating_energy_taxi_stations_mae_pp": 8.436279717248366,
+        "D_operating_energy_taxi_stations_max_cumulative_error_pp": 25.284140678934
+      },
+      "figure_data": {
+        "evidence": {
+          "charging_reference": {
+            "source": "https://doi.org/10.3390/su16114842",
+            "scope": "Passenger-operating EV fast-charge orders, downtown Nanjing, March to August 2021",
+            "duration_min_bands": [
+              "<20",
+              "20–90",
+              ">90–120"
+            ],
+            "duration_counts": [
+              400127,
+              6647523,
+              1304983
+            ],
+            "energy_kwh_bands": [
+              "<10",
+              "10–20",
+              "20–40",
+              "40–60",
+              "60–90",
+              ">90–200"
+            ],
+            "energy_counts": [
+              35243,
+              1416372,
+              3896355,
+              1707807,
+              1173346,
+              1185219
+            ]
+          },
+          "private_charge_start_reference": {
+            "source": "https://doi.org/10.46830/wrirpt.19.00061",
+            "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+            "figure": "Figure 11 on printed page 35",
+            "observed_year": 2018,
+            "scope": "Nanjing private PEV charging starts, all charging modes combined, daily-average shares",
+            "method": "The Nanjing legend color and 24 line vertices were checked against Figure 11. The vertical axes at 0% and 9% give the percent scale.",
+            "percent_by_hour": [
+              2.712,
+              1.583,
+              0.798,
+              0.503,
+              0.454,
+              0.65,
+              0.994,
+              2.957,
+              4.724,
+              6.295,
+              6.639,
+              6.295,
+              5.902,
+              6.442,
+              5.951,
+              6.786,
+              6.737,
+              7.08,
+              5.461,
+              5.068,
+              4.773,
+              5.362,
+              3.448,
+              2.614
+            ],
+            "peak_hour": 17
+          },
+          "private_charge_end_reference": {
+            "source": "https://doi.org/10.46830/wrirpt.19.00061",
+            "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+            "figure": "Figure 14, printed page 37",
+            "observed_year": 2018,
+            "scope": "Nanjing private plug-in electric vehicles, all charging modes, distribution of state of charge at charging termination",
+            "bins_soc": [
+              [
+                0.0,
+                0.1
+              ],
+              [
+                0.1,
+                0.2
+              ],
+              [
+                0.2,
+                0.3
+              ],
+              [
+                0.3,
+                0.4
+              ],
+              [
+                0.4,
+                0.5
+              ],
+              [
+                0.5,
+                0.6
+              ],
+              [
+                0.6,
+                0.7
+              ],
+              [
+                0.7,
+                0.8
+              ],
+              [
+                0.8,
+                0.9
+              ],
+              [
+                0.9,
+                1.0
+              ]
+            ],
+            "percent_by_bin": [
+              0.354949,
+              1.161779,
+              2.97709,
+              5.192235,
+              8.022541,
+              10.268292,
+              11.191251,
+              14.08342,
+              16.021374,
+              30.727069
+            ],
+            "vector_readout_percent_by_bin": [
+              0.354615,
+              1.160686,
+              2.974291,
+              5.187353,
+              8.014998,
+              10.258636,
+              11.180728,
+              14.070177,
+              16.006309,
+              30.698177
+            ],
+            "method": "Visually identified Nanjing yellow from the legend. Extracted ten vector vertices. Calibrated vertical coordinates on the 0% and 45% horizontal lines and normalized total mass to 100%."
+          },
+          "runs": [
+            {
+              "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_shared_charge_rate\\runs\\full\\attempt_1\\results\\20261124_154835_960237\\run_manifest.json",
+              "private_charge_start_time": {
+                "simulated_counts_by_hour": [
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  3,
+                  3,
+                  7,
+                  4,
+                  3,
+                  3,
+                  4,
+                  5,
+                  4,
+                  6,
+                  6,
+                  3,
+                  3,
+                  7,
+                  3,
+                  4
+                ],
+                "hourly_fit": {
+                  "pearson_r": 0.7823387112265523,
+                  "mean_abs_hourly_error_pp": 1.4062570672200716,
+                  "root_mean_squared_hourly_error_pp": 1.7230320636778989,
+                  "simulated_peak_hour": 10,
+                  "observed_peak_hour": 17,
+                  "simulated_00_to_06_share_percent": 2.6666666666666665,
+                  "observed_00_to_06_share_percent": 6.6847587500498875
+                }
+              },
+              "private_charge_end_soc": {
+                "completion_scope": "Positive-energy private sessions that disconnected within the day or reached their logged charge target while still plugged in at cutoff.",
+                "completed_by_station_type": {
+                  "SCS": 68,
+                  "FCS": 10
+                },
+                "completed_sessions": 78,
+                "open_sessions": 0,
+                "end_soc_counts": [
+                  0,
+                  0,
+                  1,
+                  13,
+                  11,
+                  4,
+                  15,
+                  5,
+                  18,
+                  11
+                ],
+                "near_full_share": 0.14102564102564102,
+                "near_full_share_bounds_including_open": [
+                  0.14102564102564102,
+                  0.14102564102564102
+                ],
+                "distribution_error": {
+                  "mean_abs_share_error_pp": 6.529904415384616,
+                  "max_abs_cumulative_error_pp": 17.242119410256407
+                }
+              },
+              "operating_fast_arrival_soc": {
+                "sessions_started": 49,
+                "vehicle_count": 48,
+                "sites": 10,
+                "arrival_soc_q25_q50_q75": [
+                  0.2371,
+                  0.3035,
+                  0.3763
+                ],
+                "arrival_below_20_percent": 0.20408163265306123,
+                "bin_edges_soc": [
+                  0.0,
+                  0.1,
+                  0.2,
+                  0.3,
+                  0.4,
+                  0.5,
+                  0.6,
+                  0.7,
+                  0.8,
+                  0.9,
+                  1.0
+                ],
+                "arrival_soc_counts": [
+                  2,
+                  8,
+                  12,
+                  18,
+                  6,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          ]
+        },
+        "figure_data": {
+          "simulation_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_shared_charge_rate\\runs\\full\\attempt_1\\results\\20261124_154835_960237\\run_manifest.json",
+          "cohort_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_shared_charge_rate\\runs\\full\\attempt_1\\results\\20261124_154835_960237\\run_manifest.json",
+          "policy_vehicle_counts": {
+            "pure_rule": 791,
+            "full": 320
+          },
+          "policy_cohort_size": 320,
+          "policy_cohort_roles": {
+            "GIG_WORKER": 157,
+            "COMMUTER": 163
+          },
+          "policy_cohort_strategy": "full",
+          "wall_s": 979.1864194999798,
+          "local_calls": 172,
+          "policy_decisions": {
+            "FIND_CHARGER": 13,
+            "STAY_AND_WAIT": 29,
+            "REROUTE_TO_CHARGER": 16,
+            "CONTINUE_CHARGING": 45,
+            "UNPLUG_AND_LEAVE": 35,
+            "KEEP_ROUTE": 20,
+            "ERROR": 2
+          },
+          "vehicles_with_policy_decisions": 84,
+          "policy_decisions_intercepted": 1,
+          "grid_session_energy_error_kwh": 0.15104263331704715,
+          "grid_solver_steps": {
+            "optimal": 1440
+          },
+          "hourly_combined_charging_kwh": [
+            174.5105000000031,
+            217.56116666667614,
+            188.1300000000059,
+            185.8940000000051,
+            168.92566666666903,
+            104.14200000000062,
+            36.62699999999988,
+            28.746833333333353,
+            36.92116666666664,
+            83.5556666666666,
+            91.54716666666663,
+            91.10283333333322,
+            74.48383333333311,
+            62.20249999999982,
+            104.1986666666665,
+            193.5231666666664,
+            146.51983333333314,
+            82.67683333333332,
+            162.04933333333346,
+            133.0108333333332,
+            193.2046666666673,
+            244.93900000000414,
+            315.7015000000067,
+            464.9408333333311
+          ],
+          "hourly_simulated_kwh_by_role": {
+            "GIG_WORKER": [
+              159.68050000000312,
+              200.36316666667616,
+              167.38000000000596,
+              167.65833333333845,
+              154.53750000000238,
+              94.28633333333397,
+              27.760166666666564,
+              13.465666666666676,
+              14.431333333333331,
+              69.08999999999995,
+              20.489333333333335,
+              48.82416666666666,
+              34.35283333333333,
+              21.838499999999996,
+              59.43650000000002,
+              142.4738333333333,
+              97.92916666666652,
+              62.41899999999999,
+              104.62500000000021,
+              71.64233333333334,
+              154.52983333333412,
+              190.41116666667114,
+              247.75866666667352,
+              392.24966666666415
+            ],
+            "COMMUTER": [
+              14.829999999999988,
+              17.197999999999976,
+              20.749999999999957,
+              18.23566666666664,
+              14.388166666666656,
+              9.855666666666647,
+              8.866833333333322,
+              15.281166666666676,
+              22.489833333333312,
+              14.465666666666655,
+              71.05783333333329,
+              42.27866666666655,
+              40.13099999999979,
+              40.36399999999983,
+              44.762166666666474,
+              51.04933333333313,
+              48.59066666666662,
+              20.25783333333333,
+              57.424333333333244,
+              61.36849999999987,
+              38.67483333333316,
+              54.52783333333301,
+              67.94283333333323,
+              72.69116666666696
+            ]
+          },
+          "daily_simulated_kwh_by_role": {
+            "GIG_WORKER": 2717.633000000036,
+            "COMMUTER": 867.4819999999983
+          },
+          "charging_vehicles_by_role": {
+            "GIG_WORKER": 103,
+            "COMMUTER": 70
+          },
+          "hourly_standardized_charging_weight": [
+            166.58909880763605,
+            201.80981058860363,
+            201.27558407384328,
+            188.55795287376924,
+            161.40697706786676,
+            103.9935895661412,
+            61.16479626591005,
+            85.89731841519674,
+            123.36031575340922,
+            113.29764049897867,
+            375.5108355965038,
+            244.2206948776237,
+            225.00774279915365,
+            219.09686666632487,
+            262.96276509136663,
+            342.29669668324664,
+            304.4193389100849,
+            139.17176554749372,
+            353.45664700669886,
+            354.9309480918074,
+            285.7720601962593,
+            387.3224363808839,
+            488.57382900873444,
+            594.9131225658334
+          ],
+          "hourly_charging_energy_reference": {
+            "source": "https://doi.org/10.1038/s44333-024-00023-3",
+            "dataset": "https://doi.org/10.5281/zenodo.13852045",
+            "reference_sha256": "f2267edd010ca54a2683c3955860b4df82de1b180c805a45d0af0bc8c25ee52d",
+            "scope": "Published 2020–2021 workday charging power by EV type, pooled seven-city sample (Fig. 3). The temporal profile is a transfer benchmark; no Nanjing feeder observations are implied.",
+            "percent_by_hour": [
+              6.831166477281041,
+              5.717706106710848,
+              4.535072668602904,
+              3.445864540112803,
+              2.586361731899947,
+              2.163183391944212,
+              1.9337849478675375,
+              1.8450158436754778,
+              2.9419590921782053,
+              3.477447652979114,
+              3.2305085652662022,
+              3.3509911841441538,
+              3.741484637703678,
+              3.5865333555239793,
+              3.285761862054062,
+              3.9508527204759925,
+              4.007774883432052,
+              3.6853581859255624,
+              3.992792915674246,
+              5.034174914944525,
+              5.985137464695552,
+              6.740906989153872,
+              6.77942788453621,
+              7.150731983217828
+            ],
+            "archived_comparison_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\37nodes_seed42\\parking_validation\\paired\\rule_parking_recharge_42\\attempt_1\\results\\20261123_120745_634037\\run_manifest.json",
+            "original_role_day_kwh_weights": {
+              "COMMUTER": 4442.283000000037,
+              "GIG_WORKER": 1542.7258333333332
+            },
+            "aggregation": "The exact benchmark shown in the earlier figure. Sum the empirical working-day role profiles using the earlier scenario's private-car and operating-vehicle charging-energy shares."
+          },
+          "hourly_charging_energy_fit": {
+            "pearson_r": 0.6781099826414486,
+            "mean_abs_hourly_error_pp": 1.242761737581734,
+            "root_mean_squared_hourly_error_pp": 1.5902264192156919,
+            "simulated_peak_hour": 23,
+            "observed_peak_hour": 23,
+            "simulated_00_to_06_share_percent": 17.103283244575337,
+            "observed_00_to_06_share_percent": 25.279354916551757
+          },
+          "hourly_raw_charging_energy_fit": {
+            "pearson_r": 0.7951983911425216,
+            "mean_abs_hourly_error_pp": 1.3048954745937762,
+            "root_mean_squared_hourly_error_pp": 1.7233390403478426,
+            "simulated_peak_hour": 23,
+            "observed_peak_hour": 23,
+            "simulated_00_to_06_share_percent": 28.985495118939003,
+            "observed_00_to_06_share_percent": 25.279354916551757
+          },
+          "sample_expansion_strata": [
+            {
+              "role": "COMMUTER",
+              "price_trait": "INSENSITIVE",
+              "anxiety_trait": "ANXIOUS",
+              "fleet_vehicles": 238,
+              "sampled_vehicles": 41
+            },
+            {
+              "role": "COMMUTER",
+              "price_trait": "INSENSITIVE",
+              "anxiety_trait": "CALM",
+              "fleet_vehicles": 239,
+              "sampled_vehicles": 41
+            },
+            {
+              "role": "COMMUTER",
+              "price_trait": "SENSITIVE",
+              "anxiety_trait": "ANXIOUS",
+              "fleet_vehicles": 239,
+              "sampled_vehicles": 41
+            },
+            {
+              "role": "COMMUTER",
+              "price_trait": "SENSITIVE",
+              "anxiety_trait": "CALM",
+              "fleet_vehicles": 238,
+              "sampled_vehicles": 40
+            },
+            {
+              "role": "GIG_WORKER",
+              "price_trait": "INSENSITIVE",
+              "anxiety_trait": "ANXIOUS",
+              "fleet_vehicles": 39,
+              "sampled_vehicles": 39
+            },
+            {
+              "role": "GIG_WORKER",
+              "price_trait": "INSENSITIVE",
+              "anxiety_trait": "CALM",
+              "fleet_vehicles": 40,
+              "sampled_vehicles": 40
+            },
+            {
+              "role": "GIG_WORKER",
+              "price_trait": "SENSITIVE",
+              "anxiety_trait": "ANXIOUS",
+              "fleet_vehicles": 38,
+              "sampled_vehicles": 38
+            },
+            {
+              "role": "GIG_WORKER",
+              "price_trait": "SENSITIVE",
+              "anxiety_trait": "CALM",
+              "fleet_vehicles": 40,
+              "sampled_vehicles": 40
+            }
+          ],
+          "hourly_stratified_energy_estimate_kwh": [
+            246.48953658537368,
+            300.9181544715502,
+            288.5539146341534,
+            274.17552439025184,
+            238.62658130081812,
+            151.89876280488062,
+            79.40113008130085,
+            102.47076016260185,
+            145.4869471544718,
+            153.17419512195124,
+            433.57119918699067,
+            295.4607636178861,
+            268.0426991869922,
+            256.75481869918735,
+            319.89842154471575,
+            439.53693902439034,
+            380.84325203252024,
+            180.36171768292695,
+            439.20650813007995,
+            428.8579268292643,
+            379.6141056910561,
+            508.22729999999194,
+            643.8782707317024,
+            817.2897967479624
+          ],
+          "hourly_stratified_energy_fit": {
+            "pearson_r": 0.7329867441894321,
+            "mean_abs_hourly_error_pp": 1.1498717736637942,
+            "root_mean_squared_hourly_error_pp": 1.4753110609233488,
+            "simulated_peak_hour": 23,
+            "observed_peak_hour": 23,
+            "simulated_00_to_06_share_percent": 19.30673898338665,
+            "observed_00_to_06_share_percent": 25.279354916551757
+          },
+          "operating_fast_visits": {
+            "visits": 58,
+            "connected_without_energy": 9,
+            "disconnected_without_energy": 9,
+            "delivery_started": 49,
+            "outcomes": {
+              "completed": 58
+            }
+          },
+          "operating_max_completed_fast_kwh": 63.76,
+          "operating_completed_fast_charge_vehicles": 48,
+          "operating_fast_charge_duration": {
+            "completed_sessions": 49,
+            "duration_counts": [
+              2,
+              39,
+              8
+            ],
+            "energy_counts": [
+              1,
+              4,
+              27,
+              16,
+              1,
+              0
+            ],
+            "duration_sample_n": 49,
+            "energy_sample_n": 49,
+            "short_duration_share": 0.04081632653061224,
+            "duration_distribution_error": {
+              "mean_abs_share_error_pp": 0.47253126913499316,
+              "max_abs_cumulative_error_pp": 0.7087969037024928
+            },
+            "energy_distribution_error": {
+              "mean_abs_share_error_pp": 9.964547910492513,
+              "max_abs_cumulative_error_pp": 23.012076376963698
+            },
+            "energy_censoring": {
+              "completed_sessions_in_reference_screen": 49,
+              "ongoing_with_positive_power": 0,
+              "ongoing_before_first_power": 0,
+              "completed_plus_ongoing_mae_pp": {
+                "lower": 9.964547910492513,
+                "upper": 9.964547910492513
+              }
+            },
+            "fixed_arrival_energy_bound": {
+              "completed_arrivals_in_reference_screen": 49,
+              "largest_battery_headroom_kwh": 63.76015135350319,
+              "minimum_max_abs_cdf_gap_pp": 23.012076376963698
+            }
+          },
+          "duration_reference": {
+            "source": "https://doi.org/10.3390/su16114842",
+            "scope": "Passenger-operating EV fast-charge orders, downtown Nanjing, March to August 2021",
+            "duration_min_bands": [
+              "<20",
+              "20–90",
+              ">90–120"
+            ],
+            "duration_counts": [
+              400127,
+              6647523,
+              1304983
+            ],
+            "energy_kwh_bands": [
+              "<10",
+              "10–20",
+              "20–40",
+              "40–60",
+              "60–90",
+              ">90–200"
+            ],
+            "energy_counts": [
+              35243,
+              1416372,
+              3896355,
+              1707807,
+              1173346,
+              1185219
+            ]
+          },
+          "national_taxi_arrival_reference": {
+            "source": "https://doi.org/10.1007/978-981-99-6411-6_5",
+            "figure": "Fig. 5.43",
+            "observations_year": 2021,
+            "scope": "National distribution of each BEV taxi's mean fast-charge initial SoC. Used for calibration of operating reserves.",
+            "extraction": "Blue bar heights measured at the center of each bin in the publisher figure, expressed as percentages of summed heights.",
+            "bin_edges_soc": [
+              0.0,
+              0.1,
+              0.2,
+              0.3,
+              0.4,
+              0.5,
+              0.6,
+              0.7,
+              0.8,
+              0.9,
+              1.0
+            ],
+            "fast_charge_percent_by_bin": [
+              0.405,
+              2.703,
+              13.784,
+              32.297,
+              31.081,
+              15.0,
+              4.189,
+              0.541,
+              0.0,
+              0.0
+            ],
+            "figure_sha256": "60ca6fccadb601ccd5650cfa97ded81fed51f77a2992445d3426b0a6768d2d0a"
+          },
+          "national_taxi_departure_reference": {
+            "source": "https://link.springer.com/chapter/10.1007/978-981-99-6411-6_6",
+            "figure": "Fig. 6.21, printed p. 246, PDF p. 259",
+            "observations_year": 2021,
+            "scope": "Taxi category, end-of-charging rather than end-of-swapping. The figure reports an average monthly value for rechargeable BEVs and does not separate fast and slow charging.",
+            "statistic": "average monthly end-of-charge SoC",
+            "mean_end_soc": 0.927,
+            "source_book_pdf_sha256": "54556796a31775e9a6810f51374c684b0529fbcc7259b9b8d518519815388004"
+          },
+          "paired_completed_fast_charge_arrival_soc": {
+            "simulated_vehicle_days": 48,
+            "simulated_sessions": 49,
+            "simulated_counts": [
+              2,
+              8,
+              12,
+              17,
+              6,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "simulated_mean_soc": 0.30117916666666666,
+            "simulated_q25_q50_q75": [
+              0.23385,
+              0.30335,
+              0.3768
+            ],
+            "sample_unit": "Mean fast-charge entry SoC per operating BEV with at least one powered session",
+            "distribution_error": {
+              "mean_abs_share_error_pp": 6.4122,
+              "max_abs_cumulative_error_pp": 32.061
+            }
+          },
+          "paired_completed_fast_charge_departure_soc": {
+            "simulated_vehicle_days": 48,
+            "simulated_sessions": 49,
+            "simulated_counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              1,
+              43
+            ],
+            "simulated_mean_soc": 0.9533958333333333,
+            "simulated_q25_q50_q75": [
+              0.9541999999999999,
+              0.986,
+              1.0
+            ]
+          },
+          "departure_mean_difference_pp": 2.6395833333333285,
+          "session_followup": {
+            "workday_cutoff": "2025-05-21T00:00:00",
+            "observation_end": "2025-05-21T09:00:00",
+            "private_disconnects_after_midnight": 23
+          }
+        }
+      }
+    },
+    "rule": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_shared_charge_rate\\runs\\rule\\attempt_1\\results\\20261124_154835_970754\\run_manifest.json",
+      "decision_mode": "pure_rule",
+      "compact_replies": false,
+      "wall_s": 366.2081104000099,
+      "inference": {
+        "decision_edges": 0,
+        "suppressed_edges": 0,
+        "preempted_by_rule": 0,
+        "attempts": 0,
+        "replies": 0,
+        "decision_replies": 0,
+        "reflection_replies": 0,
+        "tokens": 0,
+        "survival_overrides": 0
+      },
+      "assigned_trip_outcomes": {
+        "planned": 1015,
+        "arrived": 1015,
+        "on_time": 996,
+        "late_minutes": 828.9000000000002,
+        "late_by_at_least_hour": 5,
+        "outcome_counts": {
+          "arrived": 1015
+        },
+        "unfinished_reasons": {}
+      },
+      "metrics": {
+        "A_hourly_energy_stratified": {
+          "pearson_r": 0.7333402367244115,
+          "mean_abs_hourly_error_pp": 0.9656032716350378,
+          "root_mean_squared_hourly_error_pp": 1.2623535204828875,
+          "simulated_peak_hour": 23,
+          "observed_peak_hour": 23,
+          "simulated_00_to_06_share_percent": 25.083518499089077,
+          "observed_00_to_06_share_percent": 25.279354916551757
+        },
+        "A_hourly_energy_unweighted": {
+          "pearson_r": 0.5847155595777451,
+          "mean_abs_hourly_error_pp": 1.6225699606022157,
+          "root_mean_squared_hourly_error_pp": 2.056581719104658,
+          "simulated_peak_hour": 1,
+          "observed_peak_hour": 23,
+          "simulated_00_to_06_share_percent": 38.34571339294625,
+          "observed_00_to_06_share_percent": 25.279354916551757
+        },
+        "B_private_start": {
+          "pearson_r": 0.7669691062277753,
+          "mean_abs_hourly_error_pp": 1.42136576753151,
+          "root_mean_squared_hourly_error_pp": 1.7739227367863388,
+          "simulated_peak_hour": 10,
+          "observed_peak_hour": 17,
+          "simulated_00_to_06_share_percent": 2.7777777777777777,
+          "observed_00_to_06_share_percent": 6.6847587500498875
+        },
+        "B_private_start_n": 72,
+        "C_operating_duration_mae_pp": 9.442694597021083,
+        "C_operating_duration_n": 48,
+        "D_operating_energy_mae_pp": 10.355909632346053,
+        "D_operating_energy_common_support": null,
+        "D_operating_energy_censoring": {
+          "completed_sessions_in_reference_screen": 48,
+          "ongoing_with_positive_power": 0,
+          "ongoing_before_first_power": 0,
+          "completed_plus_ongoing_mae_pp": {
+            "lower": 10.355909632346053,
+            "upper": 10.355909632346053
+          }
+        },
+        "D_operating_energy_n": 48,
+        "E_per_vehicle_arrival_soc_mae_pp": 0.8396170212765963,
+        "E_per_vehicle_arrival_soc_n": 47,
+        "F_per_vehicle_departure_soc_mean_bias_pp": 3.1041489361702035,
+        "G_private_departure_soc_mae_pp": 6.047853133333333,
+        "G_private_departure_soc_complete_n": 75,
+        "G_private_departure_soc_right_censored_n": 0,
+        "D_operating_energy_taxi_stations_mae_pp": 6.863925927802352,
+        "D_operating_energy_taxi_stations_max_cumulative_error_pp": 16.738222311587066
+      },
+      "figure_data": {
+        "evidence": {
+          "charging_reference": {
+            "source": "https://doi.org/10.3390/su16114842",
+            "scope": "Passenger-operating EV fast-charge orders, downtown Nanjing, March to August 2021",
+            "duration_min_bands": [
+              "<20",
+              "20–90",
+              ">90–120"
+            ],
+            "duration_counts": [
+              400127,
+              6647523,
+              1304983
+            ],
+            "energy_kwh_bands": [
+              "<10",
+              "10–20",
+              "20–40",
+              "40–60",
+              "60–90",
+              ">90–200"
+            ],
+            "energy_counts": [
+              35243,
+              1416372,
+              3896355,
+              1707807,
+              1173346,
+              1185219
+            ]
+          },
+          "private_charge_start_reference": {
+            "source": "https://doi.org/10.46830/wrirpt.19.00061",
+            "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+            "figure": "Figure 11 on printed page 35",
+            "observed_year": 2018,
+            "scope": "Nanjing private PEV charging starts, all charging modes combined, daily-average shares",
+            "method": "The Nanjing legend color and 24 line vertices were checked against Figure 11. The vertical axes at 0% and 9% give the percent scale.",
+            "percent_by_hour": [
+              2.712,
+              1.583,
+              0.798,
+              0.503,
+              0.454,
+              0.65,
+              0.994,
+              2.957,
+              4.724,
+              6.295,
+              6.639,
+              6.295,
+              5.902,
+              6.442,
+              5.951,
+              6.786,
+              6.737,
+              7.08,
+              5.461,
+              5.068,
+              4.773,
+              5.362,
+              3.448,
+              2.614
+            ],
+            "peak_hour": 17
+          },
+          "private_charge_end_reference": {
+            "source": "https://doi.org/10.46830/wrirpt.19.00061",
+            "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+            "figure": "Figure 14, printed page 37",
+            "observed_year": 2018,
+            "scope": "Nanjing private plug-in electric vehicles, all charging modes, distribution of state of charge at charging termination",
+            "bins_soc": [
+              [
+                0.0,
+                0.1
+              ],
+              [
+                0.1,
+                0.2
+              ],
+              [
+                0.2,
+                0.3
+              ],
+              [
+                0.3,
+                0.4
+              ],
+              [
+                0.4,
+                0.5
+              ],
+              [
+                0.5,
+                0.6
+              ],
+              [
+                0.6,
+                0.7
+              ],
+              [
+                0.7,
+                0.8
+              ],
+              [
+                0.8,
+                0.9
+              ],
+              [
+                0.9,
+                1.0
+              ]
+            ],
+            "percent_by_bin": [
+              0.354949,
+              1.161779,
+              2.97709,
+              5.192235,
+              8.022541,
+              10.268292,
+              11.191251,
+              14.08342,
+              16.021374,
+              30.727069
+            ],
+            "vector_readout_percent_by_bin": [
+              0.354615,
+              1.160686,
+              2.974291,
+              5.187353,
+              8.014998,
+              10.258636,
+              11.180728,
+              14.070177,
+              16.006309,
+              30.698177
+            ],
+            "method": "Visually identified Nanjing yellow from the legend. Extracted ten vector vertices. Calibrated vertical coordinates on the 0% and 45% horizontal lines and normalized total mass to 100%."
+          },
+          "runs": [
+            {
+              "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_shared_charge_rate\\runs\\rule\\attempt_1\\results\\20261124_154835_970754\\run_manifest.json",
+              "private_charge_start_time": {
+                "simulated_counts_by_hour": [
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  3,
+                  3,
+                  7,
+                  4,
+                  2,
+                  3,
+                  4,
+                  5,
+                  4,
+                  5,
+                  6,
+                  4,
+                  2,
+                  6,
+                  3,
+                  4
+                ],
+                "hourly_fit": {
+                  "pearson_r": 0.7669691062277753,
+                  "mean_abs_hourly_error_pp": 1.42136576753151,
+                  "root_mean_squared_hourly_error_pp": 1.7739227367863388,
+                  "simulated_peak_hour": 10,
+                  "observed_peak_hour": 17,
+                  "simulated_00_to_06_share_percent": 2.7777777777777777,
+                  "observed_00_to_06_share_percent": 6.6847587500498875
+                }
+              },
+              "private_charge_end_soc": {
+                "completion_scope": "Positive-energy private sessions that disconnected within the day or reached their logged charge target while still plugged in at cutoff.",
+                "completed_by_station_type": {
+                  "SCS": 66,
+                  "FCS": 9
+                },
+                "completed_sessions": 75,
+                "open_sessions": 0,
+                "end_soc_counts": [
+                  0,
+                  0,
+                  1,
+                  15,
+                  11,
+                  6,
+                  12,
+                  6,
+                  15,
+                  9
+                ],
+                "near_full_share": 0.12,
+                "near_full_share_bounds_including_open": [
+                  0.12,
+                  0.12
+                ],
+                "distribution_error": {
+                  "mean_abs_share_error_pp": 6.047853133333333,
+                  "max_abs_cumulative_error_pp": 20.831863
+                }
+              },
+              "operating_fast_arrival_soc": {
+                "sessions_started": 48,
+                "vehicle_count": 47,
+                "sites": 10,
+                "arrival_soc_q25_q50_q75": [
+                  0.30995,
+                  0.39815,
+                  0.477575
+                ],
+                "arrival_below_20_percent": 0.041666666666666664,
+                "bin_edges_soc": [
+                  0.0,
+                  0.1,
+                  0.2,
+                  0.3,
+                  0.4,
+                  0.5,
+                  0.6,
+                  0.7,
+                  0.8,
+                  0.9,
+                  1.0
+                ],
+                "arrival_soc_counts": [
+                  0,
+                  2,
+                  6,
+                  16,
+                  15,
+                  7,
+                  2,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          ]
+        },
+        "figure_data": {
+          "simulation_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_shared_charge_rate\\runs\\rule\\attempt_1\\results\\20261124_154835_970754\\run_manifest.json",
+          "cohort_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_shared_charge_rate\\runs\\rule\\attempt_1\\results\\20261124_154835_970754\\run_manifest.json",
+          "policy_vehicle_counts": {
+            "pure_rule": 1111
+          },
+          "policy_cohort_size": 320,
+          "policy_cohort_roles": {
+            "GIG_WORKER": 157,
+            "COMMUTER": 163
+          },
+          "policy_cohort_strategy": "pure_rule",
+          "wall_s": 366.2081104000099,
+          "local_calls": 0,
+          "policy_decisions": {},
+          "vehicles_with_policy_decisions": 0,
+          "policy_decisions_intercepted": 0,
+          "grid_session_energy_error_kwh": 0.17395568333267875,
+          "grid_solver_steps": {
+            "optimal": 1440
+          },
+          "hourly_combined_charging_kwh": [
+            240.76016666667292,
+            302.85200000000674,
+            258.11550000001085,
+            246.80183333334259,
+            160.62500000000222,
+            97.38800000000046,
+            58.241166666666516,
+            30.992333333333356,
+            36.12783333333331,
+            39.61349999999996,
+            111.3219999999999,
+            109.64983333333328,
+            61.27683333333323,
+            81.97983333333332,
+            178.8260000000005,
+            284.7133333333341,
+            122.40016666666659,
+            62.973666666666645,
+            51.68099999999992,
+            52.90266666666657,
+            156.02016666666646,
+            221.51883333333632,
+            222.20383333333695,
+            218.28583333333648
+          ],
+          "hourly_simulated_kwh_by_role": {
+            "GIG_WORKER": [
+              225.93016666667293,
+              285.65400000000676,
+              237.3655000000109,
+              228.56616666667594,
+              146.23683333333557,
+              87.53233333333381,
+              49.37433333333319,
+              17.974833333333343,
+              14.431333333333331,
+              22.109499999999965,
+              37.28066666666665,
+              65.08749999999996,
+              26.423833333333302,
+              61.261,
+              154.91033333333388,
+              253.78600000000085,
+              91.22133333333333,
+              25.612666666666666,
+              8.83116666666666,
+              16.633833333333335,
+              118.2343333333333,
+              167.08866666666998,
+              160.97116666667074,
+              150.8230000000033
+            ],
+            "COMMUTER": [
+              14.829999999999988,
+              17.197999999999976,
+              20.749999999999957,
+              18.23566666666664,
+              14.388166666666656,
+              9.855666666666647,
+              8.866833333333322,
+              13.017500000000014,
+              21.696499999999975,
+              17.50399999999999,
+              74.04133333333326,
+              44.56233333333332,
+              34.85299999999992,
+              20.71883333333332,
+              23.915666666666624,
+              30.927333333333273,
+              31.178833333333262,
+              37.360999999999976,
+              42.84983333333326,
+              36.268833333333234,
+              37.78583333333317,
+              54.43016666666634,
+              61.23266666666621,
+              67.46283333333317
+            ]
+          },
+          "daily_simulated_kwh_by_role": {
+            "GIG_WORKER": 2653.3405000000475,
+            "COMMUTER": 753.9308333333315
+          },
+          "charging_vehicles_by_role": {
+            "GIG_WORKER": 103,
+            "COMMUTER": 70
+          },
+          "hourly_standardized_charging_weight": [
+            218.74284175893337,
+            267.4205774664149,
+            260.273264173977,
+            240.34222683832252,
+            169.80357136718573,
+            108.9649185823271,
+            80.95243126714288,
+            87.15229277259336,
+            136.23008201625566,
+            115.99148991925748,
+            457.93958396193335,
+            300.412189910913,
+            220.72309068744605,
+            157.69757949065655,
+            230.98416349988184,
+            329.7871008042106,
+            236.74936907661535,
+            235.028999470455,
+            257.6128675070398,
+            223.3732329839279,
+            291.38499503810914,
+            417.8613778793897,
+            454.38592908753725,
+            485.1946577728444
+          ],
+          "hourly_charging_energy_reference": {
+            "source": "https://doi.org/10.1038/s44333-024-00023-3",
+            "dataset": "https://doi.org/10.5281/zenodo.13852045",
+            "reference_sha256": "f2267edd010ca54a2683c3955860b4df82de1b180c805a45d0af0bc8c25ee52d",
+            "scope": "Published 2020–2021 workday charging power by EV type, pooled seven-city sample (Fig. 3). The temporal profile is a transfer benchmark; no Nanjing feeder observations are implied.",
+            "percent_by_hour": [
+              6.831166477281041,
+              5.717706106710848,
+              4.535072668602904,
+              3.445864540112803,
+              2.586361731899947,
+              2.163183391944212,
+              1.9337849478675375,
+              1.8450158436754778,
+              2.9419590921782053,
+              3.477447652979114,
+              3.2305085652662022,
+              3.3509911841441538,
+              3.741484637703678,
+              3.5865333555239793,
+              3.285761862054062,
+              3.9508527204759925,
+              4.007774883432052,
+              3.6853581859255624,
+              3.992792915674246,
+              5.034174914944525,
+              5.985137464695552,
+              6.740906989153872,
+              6.77942788453621,
+              7.150731983217828
+            ],
+            "archived_comparison_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\37nodes_seed42\\parking_validation\\paired\\rule_parking_recharge_42\\attempt_1\\results\\20261123_120745_634037\\run_manifest.json",
+            "original_role_day_kwh_weights": {
+              "COMMUTER": 4442.283000000037,
+              "GIG_WORKER": 1542.7258333333332
+            },
+            "aggregation": "The exact benchmark shown in the earlier figure. Sum the empirical working-day role profiles using the earlier scenario's private-car and operating-vehicle charging-energy shares."
+          },
+          "hourly_charging_energy_fit": {
+            "pearson_r": 0.6893389674939424,
+            "mean_abs_hourly_error_pp": 0.9671453708363154,
+            "root_mean_squared_hourly_error_pp": 1.3877743633397641,
+            "simulated_peak_hour": 23,
+            "observed_peak_hour": 23,
+            "simulated_00_to_06_share_percent": 21.145288761124682,
+            "observed_00_to_06_share_percent": 25.279354916551757
+          },
+          "hourly_raw_charging_energy_fit": {
+            "pearson_r": 0.5847155595777451,
+            "mean_abs_hourly_error_pp": 1.6225699606022157,
+            "root_mean_squared_hourly_error_pp": 2.056581719104658,
+            "simulated_peak_hour": 1,
+            "observed_peak_hour": 23,
+            "simulated_00_to_06_share_percent": 38.34571339294625,
+            "observed_00_to_06_share_percent": 25.279354916551757
+          },
+          "sample_expansion_strata": [
+            {
+              "role": "COMMUTER",
+              "price_trait": "INSENSITIVE",
+              "anxiety_trait": "ANXIOUS",
+              "fleet_vehicles": 238,
+              "sampled_vehicles": 41
+            },
+            {
+              "role": "COMMUTER",
+              "price_trait": "INSENSITIVE",
+              "anxiety_trait": "CALM",
+              "fleet_vehicles": 239,
+              "sampled_vehicles": 41
+            },
+            {
+              "role": "COMMUTER",
+              "price_trait": "SENSITIVE",
+              "anxiety_trait": "ANXIOUS",
+              "fleet_vehicles": 239,
+              "sampled_vehicles": 41
+            },
+            {
+              "role": "COMMUTER",
+              "price_trait": "SENSITIVE",
+              "anxiety_trait": "CALM",
+              "fleet_vehicles": 238,
+              "sampled_vehicles": 40
+            },
+            {
+              "role": "GIG_WORKER",
+              "price_trait": "INSENSITIVE",
+              "anxiety_trait": "ANXIOUS",
+              "fleet_vehicles": 39,
+              "sampled_vehicles": 39
+            },
+            {
+              "role": "GIG_WORKER",
+              "price_trait": "INSENSITIVE",
+              "anxiety_trait": "CALM",
+              "fleet_vehicles": 40,
+              "sampled_vehicles": 40
+            },
+            {
+              "role": "GIG_WORKER",
+              "price_trait": "SENSITIVE",
+              "anxiety_trait": "ANXIOUS",
+              "fleet_vehicles": 38,
+              "sampled_vehicles": 38
+            },
+            {
+              "role": "GIG_WORKER",
+              "price_trait": "SENSITIVE",
+              "anxiety_trait": "CALM",
+              "fleet_vehicles": 40,
+              "sampled_vehicles": 40
+            }
+          ],
+          "hourly_stratified_energy_estimate_kwh": [
+            312.7392032520357,
+            386.20898780487494,
+            358.5394146341467,
+            335.0833577235784,
+            230.32591463415145,
+            145.1447628048802,
+            101.01529674796772,
+            93.78440650406516,
+            140.86239430894335,
+            123.83809756097577,
+            467.6487479674797,
+            324.9383977642279,
+            229.41665040650508,
+            182.09050569105742,
+            294.2349339430902,
+            433.7698861788625,
+            272.9048130081304,
+            243.8903691056917,
+            258.4504065040662,
+            227.53673577236006,
+            338.1363861788622,
+            484.3378569105617,
+            518.1197991869823,
+            545.6016357723489
+          ],
+          "hourly_stratified_energy_fit": {
+            "pearson_r": 0.7333402367244115,
+            "mean_abs_hourly_error_pp": 0.9656032716350378,
+            "root_mean_squared_hourly_error_pp": 1.2623535204828875,
+            "simulated_peak_hour": 23,
+            "observed_peak_hour": 23,
+            "simulated_00_to_06_share_percent": 25.083518499089077,
+            "observed_00_to_06_share_percent": 25.279354916551757
+          },
+          "operating_fast_visits": {
+            "visits": 48,
+            "connected_without_energy": 0,
+            "disconnected_without_energy": 0,
+            "delivery_started": 48,
+            "outcomes": {
+              "completed": 48
+            }
+          },
+          "operating_max_completed_fast_kwh": 50.31,
+          "operating_completed_fast_charge_vehicles": 47,
+          "operating_fast_charge_duration": {
+            "completed_sessions": 48,
+            "duration_counts": [
+              1,
+              45,
+              2
+            ],
+            "energy_counts": [
+              0,
+              9,
+              33,
+              6,
+              0,
+              0
+            ],
+            "duration_sample_n": 48,
+            "energy_sample_n": 48,
+            "short_duration_share": 0.020833333333333332,
+            "duration_distribution_error": {
+              "mean_abs_share_error_pp": 9.442694597021083,
+              "max_abs_cumulative_error_pp": 11.456945672101241
+            },
+            "energy_distribution_error": {
+              "mean_abs_share_error_pp": 10.355909632346053,
+              "max_abs_cumulative_error_pp": 30.693374534300965
+            },
+            "energy_censoring": {
+              "completed_sessions_in_reference_screen": 48,
+              "ongoing_with_positive_power": 0,
+              "ongoing_before_first_power": 0,
+              "completed_plus_ongoing_mae_pp": {
+                "lower": 10.355909632346053,
+                "upper": 10.355909632346053
+              }
+            },
+            "fixed_arrival_energy_bound": {
+              "completed_arrivals_in_reference_screen": 48,
+              "largest_battery_headroom_kwh": 51.274757085987254,
+              "minimum_max_abs_cdf_gap_pp": 28.61004120096763
+            }
+          },
+          "duration_reference": {
+            "source": "https://doi.org/10.3390/su16114842",
+            "scope": "Passenger-operating EV fast-charge orders, downtown Nanjing, March to August 2021",
+            "duration_min_bands": [
+              "<20",
+              "20–90",
+              ">90–120"
+            ],
+            "duration_counts": [
+              400127,
+              6647523,
+              1304983
+            ],
+            "energy_kwh_bands": [
+              "<10",
+              "10–20",
+              "20–40",
+              "40–60",
+              "60–90",
+              ">90–200"
+            ],
+            "energy_counts": [
+              35243,
+              1416372,
+              3896355,
+              1707807,
+              1173346,
+              1185219
+            ]
+          },
+          "national_taxi_arrival_reference": {
+            "source": "https://doi.org/10.1007/978-981-99-6411-6_5",
+            "figure": "Fig. 5.43",
+            "observations_year": 2021,
+            "scope": "National distribution of each BEV taxi's mean fast-charge initial SoC. Used for calibration of operating reserves.",
+            "extraction": "Blue bar heights measured at the center of each bin in the publisher figure, expressed as percentages of summed heights.",
+            "bin_edges_soc": [
+              0.0,
+              0.1,
+              0.2,
+              0.3,
+              0.4,
+              0.5,
+              0.6,
+              0.7,
+              0.8,
+              0.9,
+              1.0
+            ],
+            "fast_charge_percent_by_bin": [
+              0.405,
+              2.703,
+              13.784,
+              32.297,
+              31.081,
+              15.0,
+              4.189,
+              0.541,
+              0.0,
+              0.0
+            ],
+            "figure_sha256": "60ca6fccadb601ccd5650cfa97ded81fed51f77a2992445d3426b0a6768d2d0a"
+          },
+          "national_taxi_departure_reference": {
+            "source": "https://link.springer.com/chapter/10.1007/978-981-99-6411-6_6",
+            "figure": "Fig. 6.21, printed p. 246, PDF p. 259",
+            "observations_year": 2021,
+            "scope": "Taxi category, end-of-charging rather than end-of-swapping. The figure reports an average monthly value for rechargeable BEVs and does not separate fast and slow charging.",
+            "statistic": "average monthly end-of-charge SoC",
+            "mean_end_soc": 0.927,
+            "source_book_pdf_sha256": "54556796a31775e9a6810f51374c684b0529fbcc7259b9b8d518519815388004"
+          },
+          "paired_completed_fast_charge_arrival_soc": {
+            "simulated_vehicle_days": 47,
+            "simulated_sessions": 48,
+            "simulated_counts": [
+              0,
+              2,
+              6,
+              16,
+              15,
+              6,
+              2,
+              0,
+              0,
+              0
+            ],
+            "simulated_mean_soc": 0.39852978723404253,
+            "simulated_q25_q50_q75": [
+              0.3094,
+              0.3961,
+              0.4738
+            ],
+            "sample_unit": "Mean fast-charge entry SoC per operating BEV with at least one powered session",
+            "distribution_error": {
+              "mean_abs_share_error_pp": 0.8396170212765963,
+              "max_abs_cumulative_error_pp": 2.7087234042553217
+            }
+          },
+          "paired_completed_fast_charge_departure_soc": {
+            "simulated_vehicle_days": 47,
+            "simulated_sessions": 48,
+            "simulated_counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              45
+            ],
+            "simulated_mean_soc": 0.9580414893617021,
+            "simulated_q25_q50_q75": [
+              0.9374,
+              0.9595,
+              0.98675
+            ]
+          },
+          "departure_mean_difference_pp": 3.1041489361702035,
+          "session_followup": {
+            "workday_cutoff": "2025-05-21T00:00:00",
+            "observation_end": "2025-05-21T09:00:00",
+            "private_disconnects_after_midnight": 22
+          }
+        }
+      }
+    },
+    "mnl": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_shared_charge_rate\\runs\\mnl\\attempt_1\\results\\20261124_155447_723596\\run_manifest.json",
+      "decision_mode": "mnl",
+      "compact_replies": false,
+      "wall_s": 390.1873482999508,
+      "inference": {
+        "decision_edges": 5710,
+        "suppressed_edges": 0,
+        "preempted_by_rule": 303,
+        "attempts": 0,
+        "replies": 0,
+        "decision_replies": 0,
+        "reflection_replies": 0,
+        "tokens": 0,
+        "survival_overrides": 0
+      },
+      "assigned_trip_outcomes": {
+        "planned": 1015,
+        "arrived": 1015,
+        "on_time": 989,
+        "late_minutes": 909.2500000000002,
+        "late_by_at_least_hour": 5,
+        "outcome_counts": {
+          "arrived": 1015
+        },
+        "unfinished_reasons": {}
+      },
+      "metrics": {
+        "A_hourly_energy_stratified": {
+          "pearson_r": 0.7628727299555483,
+          "mean_abs_hourly_error_pp": 1.3692580048227294,
+          "root_mean_squared_hourly_error_pp": 1.92113665502415,
+          "simulated_peak_hour": 23,
+          "observed_peak_hour": 23,
+          "simulated_00_to_06_share_percent": 20.94148086848052,
+          "observed_00_to_06_share_percent": 25.279354916551757
+        },
+        "A_hourly_energy_unweighted": {
+          "pearson_r": 0.7823472803830641,
+          "mean_abs_hourly_error_pp": 1.9601831036116346,
+          "root_mean_squared_hourly_error_pp": 2.627091831788648,
+          "simulated_peak_hour": 23,
+          "observed_peak_hour": 23,
+          "simulated_00_to_06_share_percent": 29.406353762086585,
+          "observed_00_to_06_share_percent": 25.279354916551757
+        },
+        "B_private_start": {
+          "pearson_r": 0.7230907240391999,
+          "mean_abs_hourly_error_pp": 1.6072983227870086,
+          "root_mean_squared_hourly_error_pp": 1.907333495922198,
+          "simulated_peak_hour": 10,
+          "observed_peak_hour": 17,
+          "simulated_00_to_06_share_percent": 2.7777777777777777,
+          "observed_00_to_06_share_percent": 6.6847587500498875
+        },
+        "B_private_start_n": 72,
+        "C_operating_duration_mae_pp": 9.814062159735672,
+        "C_operating_duration_n": 37,
+        "D_operating_energy_mae_pp": 9.762304851106597,
+        "D_operating_energy_common_support": null,
+        "D_operating_energy_censoring": {
+          "completed_sessions_in_reference_screen": 37,
+          "ongoing_with_positive_power": 0,
+          "ongoing_before_first_power": 0,
+          "completed_plus_ongoing_mae_pp": {
+            "lower": 9.762304851106597,
+            "upper": 9.762304851106597
+          }
+        },
+        "D_operating_energy_n": 37,
+        "E_per_vehicle_arrival_soc_mae_pp": 7.384422222222223,
+        "E_per_vehicle_arrival_soc_n": 36,
+        "F_per_vehicle_departure_soc_mean_bias_pp": 0.3977777777777747,
+        "G_private_departure_soc_mae_pp": 6.314519799999999,
+        "G_private_departure_soc_complete_n": 75,
+        "G_private_departure_soc_right_censored_n": 0,
+        "D_operating_energy_taxi_stations_mae_pp": 8.070561180510547,
+        "D_operating_energy_taxi_stations_max_cumulative_error_pp": 24.186985068720546
+      },
+      "figure_data": {
+        "evidence": {
+          "charging_reference": {
+            "source": "https://doi.org/10.3390/su16114842",
+            "scope": "Passenger-operating EV fast-charge orders, downtown Nanjing, March to August 2021",
+            "duration_min_bands": [
+              "<20",
+              "20–90",
+              ">90–120"
+            ],
+            "duration_counts": [
+              400127,
+              6647523,
+              1304983
+            ],
+            "energy_kwh_bands": [
+              "<10",
+              "10–20",
+              "20–40",
+              "40–60",
+              "60–90",
+              ">90–200"
+            ],
+            "energy_counts": [
+              35243,
+              1416372,
+              3896355,
+              1707807,
+              1173346,
+              1185219
+            ]
+          },
+          "private_charge_start_reference": {
+            "source": "https://doi.org/10.46830/wrirpt.19.00061",
+            "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+            "figure": "Figure 11 on printed page 35",
+            "observed_year": 2018,
+            "scope": "Nanjing private PEV charging starts, all charging modes combined, daily-average shares",
+            "method": "The Nanjing legend color and 24 line vertices were checked against Figure 11. The vertical axes at 0% and 9% give the percent scale.",
+            "percent_by_hour": [
+              2.712,
+              1.583,
+              0.798,
+              0.503,
+              0.454,
+              0.65,
+              0.994,
+              2.957,
+              4.724,
+              6.295,
+              6.639,
+              6.295,
+              5.902,
+              6.442,
+              5.951,
+              6.786,
+              6.737,
+              7.08,
+              5.461,
+              5.068,
+              4.773,
+              5.362,
+              3.448,
+              2.614
+            ],
+            "peak_hour": 17
+          },
+          "private_charge_end_reference": {
+            "source": "https://doi.org/10.46830/wrirpt.19.00061",
+            "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+            "figure": "Figure 14, printed page 37",
+            "observed_year": 2018,
+            "scope": "Nanjing private plug-in electric vehicles, all charging modes, distribution of state of charge at charging termination",
+            "bins_soc": [
+              [
+                0.0,
+                0.1
+              ],
+              [
+                0.1,
+                0.2
+              ],
+              [
+                0.2,
+                0.3
+              ],
+              [
+                0.3,
+                0.4
+              ],
+              [
+                0.4,
+                0.5
+              ],
+              [
+                0.5,
+                0.6
+              ],
+              [
+                0.6,
+                0.7
+              ],
+              [
+                0.7,
+                0.8
+              ],
+              [
+                0.8,
+                0.9
+              ],
+              [
+                0.9,
+                1.0
+              ]
+            ],
+            "percent_by_bin": [
+              0.354949,
+              1.161779,
+              2.97709,
+              5.192235,
+              8.022541,
+              10.268292,
+              11.191251,
+              14.08342,
+              16.021374,
+              30.727069
+            ],
+            "vector_readout_percent_by_bin": [
+              0.354615,
+              1.160686,
+              2.974291,
+              5.187353,
+              8.014998,
+              10.258636,
+              11.180728,
+              14.070177,
+              16.006309,
+              30.698177
+            ],
+            "method": "Visually identified Nanjing yellow from the legend. Extracted ten vector vertices. Calibrated vertical coordinates on the 0% and 45% horizontal lines and normalized total mass to 100%."
+          },
+          "runs": [
+            {
+              "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_shared_charge_rate\\runs\\mnl\\attempt_1\\results\\20261124_155447_723596\\run_manifest.json",
+              "private_charge_start_time": {
+                "simulated_counts_by_hour": [
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  3,
+                  7,
+                  4,
+                  2,
+                  3,
+                  4,
+                  5,
+                  3,
+                  4,
+                  6,
+                  4,
+                  2,
+                  6,
+                  4,
+                  4
+                ],
+                "hourly_fit": {
+                  "pearson_r": 0.7230907240391999,
+                  "mean_abs_hourly_error_pp": 1.6072983227870086,
+                  "root_mean_squared_hourly_error_pp": 1.907333495922198,
+                  "simulated_peak_hour": 10,
+                  "observed_peak_hour": 17,
+                  "simulated_00_to_06_share_percent": 2.7777777777777777,
+                  "observed_00_to_06_share_percent": 6.6847587500498875
+                }
+              },
+              "private_charge_end_soc": {
+                "completion_scope": "Positive-energy private sessions that disconnected within the day or reached their logged charge target while still plugged in at cutoff.",
+                "completed_by_station_type": {
+                  "SCS": 68,
+                  "FCS": 7
+                },
+                "completed_sessions": 75,
+                "open_sessions": 0,
+                "end_soc_counts": [
+                  0,
+                  0,
+                  1,
+                  15,
+                  13,
+                  5,
+                  12,
+                  6,
+                  14,
+                  9
+                ],
+                "near_full_share": 0.12,
+                "near_full_share_bounds_including_open": [
+                  0.12,
+                  0.12
+                ],
+                "distribution_error": {
+                  "mean_abs_share_error_pp": 6.314519799999999,
+                  "max_abs_cumulative_error_pp": 22.165196333333334
+                }
+              },
+              "operating_fast_arrival_soc": {
+                "sessions_started": 37,
+                "vehicle_count": 36,
+                "sites": 8,
+                "arrival_soc_q25_q50_q75": [
+                  0.1593,
+                  0.3,
+                  0.3763
+                ],
+                "arrival_below_20_percent": 0.32432432432432434,
+                "bin_edges_soc": [
+                  0.0,
+                  0.1,
+                  0.2,
+                  0.3,
+                  0.4,
+                  0.5,
+                  0.6,
+                  0.7,
+                  0.8,
+                  0.9,
+                  1.0
+                ],
+                "arrival_soc_counts": [
+                  7,
+                  5,
+                  6,
+                  14,
+                  3,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          ]
+        },
+        "figure_data": {
+          "simulation_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_shared_charge_rate\\runs\\mnl\\attempt_1\\results\\20261124_155447_723596\\run_manifest.json",
+          "cohort_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_shared_charge_rate\\runs\\mnl\\attempt_1\\results\\20261124_155447_723596\\run_manifest.json",
+          "policy_vehicle_counts": {
+            "pure_rule": 791,
+            "mnl": 320
+          },
+          "policy_cohort_size": 320,
+          "policy_cohort_roles": {
+            "GIG_WORKER": 157,
+            "COMMUTER": 163
+          },
+          "policy_cohort_strategy": "mnl",
+          "wall_s": 390.1873482999508,
+          "local_calls": 0,
+          "policy_decisions": {},
+          "vehicles_with_policy_decisions": 0,
+          "policy_decisions_intercepted": 0,
+          "grid_session_energy_error_kwh": 0.1745831333246315,
+          "grid_solver_steps": {
+            "optimal": 1440
+          },
+          "hourly_combined_charging_kwh": [
+            134.85266666666712,
+            189.00700000000631,
+            204.53350000000808,
+            210.83600000000783,
+            138.55483333333424,
+            91.4941666666669,
+            39.368499999999855,
+            26.43333333333336,
+            30.957666666666622,
+            21.77349999999999,
+            78.1733333333332,
+            58.99833333333331,
+            62.10533333333322,
+            30.195666666666643,
+            48.39166666666661,
+            69.34866666666659,
+            96.59866666666679,
+            66.75666666666665,
+            125.19333333333323,
+            144.96800000000002,
+            223.16166666666822,
+            314.39733333334084,
+            360.3943333333377,
+            529.657999999993
+          ],
+          "hourly_simulated_kwh_by_role": {
+            "GIG_WORKER": [
+              120.02266666666713,
+              171.80900000000634,
+              183.78350000000813,
+              192.60033333334118,
+              124.1666666666676,
+              81.63850000000025,
+              30.501666666666537,
+              13.465666666666676,
+              5.594999999999988,
+              3.093166666666669,
+              8.84433333333333,
+              11.824,
+              26.423833333333302,
+              9.386333333333326,
+              24.41699999999998,
+              38.421333333333315,
+              80.0225000000001,
+              49.77133333333332,
+              96.52949999999996,
+              105.87716666666678,
+              185.23783333333506,
+              244.90533333334068,
+              296.4731666666716,
+              459.20616666665956
+            ],
+            "COMMUTER": [
+              14.829999999999988,
+              17.197999999999976,
+              20.749999999999957,
+              18.23566666666664,
+              14.388166666666656,
+              9.855666666666647,
+              8.866833333333322,
+              12.96766666666668,
+              25.362666666666634,
+              18.680333333333323,
+              69.32899999999988,
+              47.174333333333315,
+              35.68149999999992,
+              20.809333333333317,
+              23.974666666666625,
+              30.927333333333273,
+              16.576166666666694,
+              16.985333333333333,
+              28.663833333333276,
+              39.09083333333323,
+              37.92383333333318,
+              69.49200000000015,
+              63.92116666666615,
+              70.45183333333338
+            ]
+          },
+          "daily_simulated_kwh_by_role": {
+            "GIG_WORKER": 2564.0160000000305,
+            "COMMUTER": 732.1361666666655
+          },
+          "charging_vehicles_by_role": {
+            "GIG_WORKER": 100,
+            "COMMUTER": 70
+          },
+          "hourly_standardized_charging_weight": [
+            162.1976178449694,
+            207.7245857251915,
+            236.48143054807372,
+            226.5304944454052,
+            162.01014180575464,
+            108.92041687444453,
+            72.15242428093502,
+            86.7842145205179,
+            157.25602010399098,
+            115.20522381665027,
+            425.9796284571389,
+            293.3475879445048,
+            232.3985640878744,
+            131.9095612733587,
+            160.15912608868155,
+            210.7710503281732,
+            148.72515994142773,
+            133.00618040544308,
+            231.9998379431205,
+            300.8906628363301,
+            341.5598105053246,
+            569.0026235932792,
+            566.2287448380167,
+            703.7677251247635
+          ],
+          "hourly_charging_energy_reference": {
+            "source": "https://doi.org/10.1038/s44333-024-00023-3",
+            "dataset": "https://doi.org/10.5281/zenodo.13852045",
+            "reference_sha256": "f2267edd010ca54a2683c3955860b4df82de1b180c805a45d0af0bc8c25ee52d",
+            "scope": "Published 2020–2021 workday charging power by EV type, pooled seven-city sample (Fig. 3). The temporal profile is a transfer benchmark; no Nanjing feeder observations are implied.",
+            "percent_by_hour": [
+              6.831166477281041,
+              5.717706106710848,
+              4.535072668602904,
+              3.445864540112803,
+              2.586361731899947,
+              2.163183391944212,
+              1.9337849478675375,
+              1.8450158436754778,
+              2.9419590921782053,
+              3.477447652979114,
+              3.2305085652662022,
+              3.3509911841441538,
+              3.741484637703678,
+              3.5865333555239793,
+              3.285761862054062,
+              3.9508527204759925,
+              4.007774883432052,
+              3.6853581859255624,
+              3.992792915674246,
+              5.034174914944525,
+              5.985137464695552,
+              6.740906989153872,
+              6.77942788453621,
+              7.150731983217828
+            ],
+            "archived_comparison_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\37nodes_seed42\\parking_validation\\paired\\rule_parking_recharge_42\\attempt_1\\results\\20261123_120745_634037\\run_manifest.json",
+            "original_role_day_kwh_weights": {
+              "COMMUTER": 4442.283000000037,
+              "GIG_WORKER": 1542.7258333333332
+            },
+            "aggregation": "The exact benchmark shown in the earlier figure. Sum the empirical working-day role profiles using the earlier scenario's private-car and operating-vehicle charging-energy shares."
+          },
+          "hourly_charging_energy_fit": {
+            "pearson_r": 0.7231083481251847,
+            "mean_abs_hourly_error_pp": 1.3411836656263467,
+            "root_mean_squared_hourly_error_pp": 1.8978317689505446,
+            "simulated_peak_hour": 23,
+            "observed_peak_hour": 23,
+            "simulated_00_to_06_share_percent": 18.443827201989908,
+            "observed_00_to_06_share_percent": 25.279354916551757
+          },
+          "hourly_raw_charging_energy_fit": {
+            "pearson_r": 0.7823472803830641,
+            "mean_abs_hourly_error_pp": 1.9601831036116346,
+            "root_mean_squared_hourly_error_pp": 2.627091831788648,
+            "simulated_peak_hour": 23,
+            "observed_peak_hour": 23,
+            "simulated_00_to_06_share_percent": 29.406353762086585,
+            "observed_00_to_06_share_percent": 25.279354916551757
+          },
+          "sample_expansion_strata": [
+            {
+              "role": "COMMUTER",
+              "price_trait": "INSENSITIVE",
+              "anxiety_trait": "ANXIOUS",
+              "fleet_vehicles": 238,
+              "sampled_vehicles": 41
+            },
+            {
+              "role": "COMMUTER",
+              "price_trait": "INSENSITIVE",
+              "anxiety_trait": "CALM",
+              "fleet_vehicles": 239,
+              "sampled_vehicles": 41
+            },
+            {
+              "role": "COMMUTER",
+              "price_trait": "SENSITIVE",
+              "anxiety_trait": "ANXIOUS",
+              "fleet_vehicles": 239,
+              "sampled_vehicles": 41
+            },
+            {
+              "role": "COMMUTER",
+              "price_trait": "SENSITIVE",
+              "anxiety_trait": "CALM",
+              "fleet_vehicles": 238,
+              "sampled_vehicles": 40
+            },
+            {
+              "role": "GIG_WORKER",
+              "price_trait": "INSENSITIVE",
+              "anxiety_trait": "ANXIOUS",
+              "fleet_vehicles": 39,
+              "sampled_vehicles": 39
+            },
+            {
+              "role": "GIG_WORKER",
+              "price_trait": "INSENSITIVE",
+              "anxiety_trait": "CALM",
+              "fleet_vehicles": 40,
+              "sampled_vehicles": 40
+            },
+            {
+              "role": "GIG_WORKER",
+              "price_trait": "SENSITIVE",
+              "anxiety_trait": "ANXIOUS",
+              "fleet_vehicles": 38,
+              "sampled_vehicles": 38
+            },
+            {
+              "role": "GIG_WORKER",
+              "price_trait": "SENSITIVE",
+              "anxiety_trait": "CALM",
+              "fleet_vehicles": 40,
+              "sampled_vehicles": 40
+            }
+          ],
+          "hourly_stratified_energy_estimate_kwh": [
+            206.83170325203957,
+            272.3639878048873,
+            304.9574146341519,
+            299.1175243902501,
+            208.25574796748546,
+            139.25092947154656,
+            82.1426300813009,
+            88.98474796747982,
+            153.394723577236,
+            111.64583333333344,
+            411.77847967479636,
+            286.90094654471574,
+            234.24618699187096,
+            130.7541932926833,
+            164.07350650406593,
+            218.40521951219634,
+            176.58919512195138,
+            149.26773089430938,
+            263.4583373983746,
+            333.2326707317071,
+            405.94432520325046,
+            649.956421951213,
+            669.2913804877971,
+            871.4203975609669
+          ],
+          "hourly_stratified_energy_fit": {
+            "pearson_r": 0.7628727299555483,
+            "mean_abs_hourly_error_pp": 1.3692580048227294,
+            "root_mean_squared_hourly_error_pp": 1.92113665502415,
+            "simulated_peak_hour": 23,
+            "observed_peak_hour": 23,
+            "simulated_00_to_06_share_percent": 20.94148086848052,
+            "observed_00_to_06_share_percent": 25.279354916551757
+          },
+          "operating_fast_visits": {
+            "visits": 37,
+            "connected_without_energy": 0,
+            "disconnected_without_energy": 0,
+            "delivery_started": 37,
+            "outcomes": {
+              "completed": 37
+            }
+          },
+          "operating_max_completed_fast_kwh": 67.83,
+          "operating_completed_fast_charge_vehicles": 36,
+          "operating_fast_charge_duration": {
+            "completed_sessions": 37,
+            "duration_counts": [
+              3,
+              24,
+              10
+            ],
+            "energy_counts": [
+              3,
+              3,
+              16,
+              14,
+              1,
+              0
+            ],
+            "duration_sample_n": 37,
+            "energy_sample_n": 37,
+            "short_duration_share": 0.08108108108108109,
+            "duration_distribution_error": {
+              "mean_abs_share_error_pp": 9.814062159735672,
+              "max_abs_cumulative_error_pp": 11.403414688259113
+            },
+            "energy_distribution_error": {
+              "mean_abs_share_error_pp": 9.762304851106597,
+              "max_abs_cumulative_error_pp": 22.350190000791606
+            },
+            "energy_censoring": {
+              "completed_sessions_in_reference_screen": 37,
+              "ongoing_with_positive_power": 0,
+              "ongoing_before_first_power": 0,
+              "completed_plus_ongoing_mae_pp": {
+                "lower": 9.762304851106597,
+                "upper": 9.762304851106597
+              }
+            },
+            "fixed_arrival_energy_bound": {
+              "completed_arrivals_in_reference_screen": 37,
+              "largest_battery_headroom_kwh": 67.83389078025478,
+              "minimum_max_abs_cdf_gap_pp": 19.647487298088905
+            }
+          },
+          "duration_reference": {
+            "source": "https://doi.org/10.3390/su16114842",
+            "scope": "Passenger-operating EV fast-charge orders, downtown Nanjing, March to August 2021",
+            "duration_min_bands": [
+              "<20",
+              "20–90",
+              ">90–120"
+            ],
+            "duration_counts": [
+              400127,
+              6647523,
+              1304983
+            ],
+            "energy_kwh_bands": [
+              "<10",
+              "10–20",
+              "20–40",
+              "40–60",
+              "60–90",
+              ">90–200"
+            ],
+            "energy_counts": [
+              35243,
+              1416372,
+              3896355,
+              1707807,
+              1173346,
+              1185219
+            ]
+          },
+          "national_taxi_arrival_reference": {
+            "source": "https://doi.org/10.1007/978-981-99-6411-6_5",
+            "figure": "Fig. 5.43",
+            "observations_year": 2021,
+            "scope": "National distribution of each BEV taxi's mean fast-charge initial SoC. Used for calibration of operating reserves.",
+            "extraction": "Blue bar heights measured at the center of each bin in the publisher figure, expressed as percentages of summed heights.",
+            "bin_edges_soc": [
+              0.0,
+              0.1,
+              0.2,
+              0.3,
+              0.4,
+              0.5,
+              0.6,
+              0.7,
+              0.8,
+              0.9,
+              1.0
+            ],
+            "fast_charge_percent_by_bin": [
+              0.405,
+              2.703,
+              13.784,
+              32.297,
+              31.081,
+              15.0,
+              4.189,
+              0.541,
+              0.0,
+              0.0
+            ],
+            "figure_sha256": "60ca6fccadb601ccd5650cfa97ded81fed51f77a2992445d3426b0a6768d2d0a"
+          },
+          "national_taxi_departure_reference": {
+            "source": "https://link.springer.com/chapter/10.1007/978-981-99-6411-6_6",
+            "figure": "Fig. 6.21, printed p. 246, PDF p. 259",
+            "observations_year": 2021,
+            "scope": "Taxi category, end-of-charging rather than end-of-swapping. The figure reports an average monthly value for rechargeable BEVs and does not separate fast and slow charging.",
+            "statistic": "average monthly end-of-charge SoC",
+            "mean_end_soc": 0.927,
+            "source_book_pdf_sha256": "54556796a31775e9a6810f51374c684b0529fbcc7259b9b8d518519815388004"
+          },
+          "paired_completed_fast_charge_arrival_soc": {
+            "simulated_vehicle_days": 36,
+            "simulated_sessions": 37,
+            "simulated_counts": [
+              6,
+              5,
+              6,
+              14,
+              3,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "simulated_mean_soc": 0.2824930555555556,
+            "simulated_q25_q50_q75": [
+              0.170475,
+              0.303,
+              0.3768
+            ],
+            "sample_unit": "Mean fast-charge entry SoC per operating BEV with at least one powered session",
+            "distribution_error": {
+              "mean_abs_share_error_pp": 7.384422222222223,
+              "max_abs_cumulative_error_pp": 36.922111111111114
+            }
+          },
+          "paired_completed_fast_charge_departure_soc": {
+            "simulated_vehicle_days": 36,
+            "simulated_sessions": 37,
+            "simulated_counts": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              32
+            ],
+            "simulated_mean_soc": 0.9309777777777778,
+            "simulated_q25_q50_q75": [
+              0.963325,
+              0.9772000000000001,
+              1.0
+            ]
+          },
+          "departure_mean_difference_pp": 0.3977777777777747,
+          "session_followup": {
+            "workday_cutoff": "2025-05-21T00:00:00",
+            "observation_end": "2025-05-21T09:00:00",
+            "private_disconnects_after_midnight": 23
+          }
+        }
+      }
+    }
+  },
+  "session_followup_hours": 9,
+  "external_taxi_station_reference": {
+    "artifact": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\day_boundary_charging_audit\\mp_evdata\\energy_comparison.json",
+    "source": "https://doi.org/10.6084/m9.figshare.29882366.v3",
+    "source_paper": "https://doi.org/10.1038/s41597-026-07273-5",
+    "workbook_sha256": "6034a14eb30d9454fb91fdfacaa7ecd22b6c9f1e1597a741d8d6c3a743c99f2c",
+    "order_screen": "Require valid ordered timestamps and 0<energy<=200 kWh. Do not use a charging duration screen for the energy histograms, following Nanjing Table 9. Connection duration describes the plug time.",
+    "scope": "External measurements from two taxi demonstration stations in an unnamed Chinese city.",
+    "energy_bins_kwh": [
+      "<10",
+      "[10,20)",
+      "[20,40)",
+      "[40,60)",
+      "[60,90]",
+      ">90"
+    ],
+    "station_sessions": {
+      "A1": 87907,
+      "A2": 227902
+    },
+    "energy_counts": [
+      31742,
+      80333,
+      152088,
+      46973,
+      4595,
+      78
+    ]
+  }
+}

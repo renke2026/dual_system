@@ -1,0 +1,2362 @@
+[
+  {
+    "id": "agent_1_COMMUTER_SENSITIVE_ANXIOUS",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_1_COMMUTER_SENSITIVE_ANXIOUS",
+      "name": "The Worried Saver_0",
+      "role_type": "COMMUTER",
+      "price_trait": "SENSITIVE",
+      "anxiety_trait": "ANXIOUS",
+      "personality_traits": "Fixed job, but constantly checks battery and looks for cheap slow chargers.",
+      "range_anxiety_level": 0.71,
+      "price_sensitivity": 0.91,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_1_COMMUTER_SENSITIVE_ANXIOUS",
+      "trips": [
+        {
+          "trip_id": "agent_1_COMMUTER_SENSITIVE_ANXIOUS_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ4_1",
+            "type": "Home",
+            "x": 119.6,
+            "y": -126.80000000000001,
+            "edge_id": "gneE35",
+            "taz_id": "TAZ4"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ9_0",
+            "type": "Work",
+            "x": 33.2,
+            "y": -19.6,
+            "edge_id": "gneE13",
+            "taz_id": "TAZ9"
+          },
+          "depart_time": "2025-05-20T07:46:00",
+          "latest_arrival_time": "2025-05-20T08:05:19",
+          "distance_km": 7.04148
+        },
+        {
+          "trip_id": "agent_1_COMMUTER_SENSITIVE_ANXIOUS_t_1",
+          "origin_loc": {
+            "id": "Work_TAZ9_0",
+            "type": "Work",
+            "x": 33.2,
+            "y": -19.6,
+            "edge_id": "gneE13",
+            "taz_id": "TAZ9"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ4_1",
+            "type": "Home",
+            "x": 119.6,
+            "y": -126.80000000000001,
+            "edge_id": "gneE35",
+            "taz_id": "TAZ4"
+          },
+          "depart_time": "2025-05-20T17:20:00",
+          "latest_arrival_time": "2025-05-20T17:56:22",
+          "distance_km": 21.06089
+        }
+      ],
+      "initial_soc": 0.30741502059391956,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.33220310226943944
+      }
+    },
+    "mobility_source_id": "NPC_210_COMMUTER"
+  },
+  {
+    "id": "agent_2_COMMUTER_SENSITIVE_ANXIOUS",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_2_COMMUTER_SENSITIVE_ANXIOUS",
+      "name": "The Worried Saver_1",
+      "role_type": "COMMUTER",
+      "price_trait": "SENSITIVE",
+      "anxiety_trait": "ANXIOUS",
+      "personality_traits": "Fixed job, but constantly checks battery and looks for cheap slow chargers.",
+      "range_anxiety_level": 0.86,
+      "price_sensitivity": 0.91,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_2_COMMUTER_SENSITIVE_ANXIOUS",
+      "trips": [
+        {
+          "trip_id": "agent_2_COMMUTER_SENSITIVE_ANXIOUS_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ1_1",
+            "type": "Home",
+            "x": 33.2,
+            "y": 65.51,
+            "edge_id": "gneE22",
+            "taz_id": "TAZ1"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ9_0",
+            "type": "Work",
+            "x": 33.2,
+            "y": -19.6,
+            "edge_id": "gneE13",
+            "taz_id": "TAZ9"
+          },
+          "depart_time": "2025-05-20T07:58:00",
+          "latest_arrival_time": "2025-05-20T08:22:18",
+          "distance_km": 11.03525
+        },
+        {
+          "trip_id": "agent_2_COMMUTER_SENSITIVE_ANXIOUS_t_1",
+          "origin_loc": {
+            "id": "Work_TAZ9_0",
+            "type": "Work",
+            "x": 33.2,
+            "y": -19.6,
+            "edge_id": "gneE13",
+            "taz_id": "TAZ9"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ1_1",
+            "type": "Home",
+            "x": 33.2,
+            "y": 65.51,
+            "edge_id": "gneE22",
+            "taz_id": "TAZ1"
+          },
+          "depart_time": "2025-05-20T17:49:00",
+          "latest_arrival_time": "2025-05-20T18:08:17",
+          "distance_km": 7.02591
+        }
+      ],
+      "initial_soc": 0.2796554719823689,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.28496583678119347
+      }
+    },
+    "mobility_source_id": "NPC_35_COMMUTER"
+  },
+  {
+    "id": "agent_3_COMMUTER_SENSITIVE_CALM",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_3_COMMUTER_SENSITIVE_CALM",
+      "name": "The Strategic Optimizer_0",
+      "role_type": "COMMUTER",
+      "price_trait": "SENSITIVE",
+      "anxiety_trait": "CALM",
+      "personality_traits": "Fixed job, waits until the last minute to charge at the cheapest rate.",
+      "range_anxiety_level": 0.25,
+      "price_sensitivity": 0.77,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_3_COMMUTER_SENSITIVE_CALM",
+      "trips": [
+        {
+          "trip_id": "agent_3_COMMUTER_SENSITIVE_CALM_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ1_1",
+            "type": "Home",
+            "x": 33.2,
+            "y": 65.51,
+            "edge_id": "gneE22",
+            "taz_id": "TAZ1"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ2_0",
+            "type": "Work",
+            "x": 40.4,
+            "y": 146.8,
+            "edge_id": "gneE0",
+            "taz_id": "TAZ2"
+          },
+          "depart_time": "2025-05-20T08:17:00",
+          "latest_arrival_time": "2025-05-20T08:30:17",
+          "distance_km": 2.01699
+        },
+        {
+          "trip_id": "agent_3_COMMUTER_SENSITIVE_CALM_t_1",
+          "origin_loc": {
+            "id": "Work_TAZ2_0",
+            "type": "Work",
+            "x": 40.4,
+            "y": 146.8,
+            "edge_id": "gneE0",
+            "taz_id": "TAZ2"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ1_1",
+            "type": "Home",
+            "x": 33.2,
+            "y": 65.51,
+            "edge_id": "gneE22",
+            "taz_id": "TAZ1"
+          },
+          "depart_time": "2025-05-20T17:51:00",
+          "latest_arrival_time": "2025-05-20T18:18:56",
+          "distance_km": 14.036400000000002
+        }
+      ],
+      "initial_soc": 0.24248033982425407,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.27552060413200724
+      }
+    },
+    "mobility_source_id": "NPC_7_COMMUTER"
+  },
+  {
+    "id": "agent_4_COMMUTER_SENSITIVE_CALM",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_4_COMMUTER_SENSITIVE_CALM",
+      "name": "The Strategic Optimizer_1",
+      "role_type": "COMMUTER",
+      "price_trait": "SENSITIVE",
+      "anxiety_trait": "CALM",
+      "personality_traits": "Fixed job, waits until the last minute to charge at the cheapest rate.",
+      "range_anxiety_level": 0.23,
+      "price_sensitivity": 0.92,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_4_COMMUTER_SENSITIVE_CALM",
+      "trips": [
+        {
+          "trip_id": "agent_4_COMMUTER_SENSITIVE_CALM_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ4_2",
+            "type": "Home",
+            "x": -58.510000000000005,
+            "y": -46.019999999999996,
+            "edge_id": "gneE9",
+            "taz_id": "TAZ4"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ2_1",
+            "type": "Work",
+            "x": 218.51,
+            "y": 66.02000000000001,
+            "edge_id": "gneE33",
+            "taz_id": "TAZ2"
+          },
+          "depart_time": "2025-05-20T07:24:00",
+          "latest_arrival_time": "2025-05-20T07:55:24",
+          "distance_km": 17.12368
+        },
+        {
+          "trip_id": "agent_4_COMMUTER_SENSITIVE_CALM_t_1",
+          "origin_loc": {
+            "id": "Work_TAZ2_1",
+            "type": "Work",
+            "x": 218.51,
+            "y": 66.02000000000001,
+            "edge_id": "gneE33",
+            "taz_id": "TAZ2"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ4_2",
+            "type": "Home",
+            "x": -58.510000000000005,
+            "y": -46.019999999999996,
+            "edge_id": "gneE9",
+            "taz_id": "TAZ4"
+          },
+          "depart_time": "2025-05-20T16:57:00",
+          "latest_arrival_time": "2025-05-20T17:30:48",
+          "distance_km": 19.12364
+        }
+      ],
+      "initial_soc": 0.21065748225361663,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.3705197160578662
+      }
+    },
+    "mobility_source_id": "NPC_87_COMMUTER"
+  },
+  {
+    "id": "agent_5_COMMUTER_INSENSITIVE_ANXIOUS",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_5_COMMUTER_INSENSITIVE_ANXIOUS",
+      "name": "The Safety First_0",
+      "role_type": "COMMUTER",
+      "price_trait": "INSENSITIVE",
+      "anxiety_trait": "ANXIOUS",
+      "personality_traits": "Fixed job, charges immediately upon arrival regardless of cost.",
+      "range_anxiety_level": 0.91,
+      "price_sensitivity": 0.18,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_5_COMMUTER_INSENSITIVE_ANXIOUS",
+      "trips": [
+        {
+          "trip_id": "agent_5_COMMUTER_INSENSITIVE_ANXIOUS_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ4_0",
+            "type": "Home",
+            "x": 26.799999999999997,
+            "y": -44.09,
+            "edge_id": "gneE19",
+            "taz_id": "TAZ4"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ6_2",
+            "type": "Work",
+            "x": 226.8,
+            "y": 39.6,
+            "edge_id": "gneE5",
+            "taz_id": "TAZ6"
+          },
+          "depart_time": "2025-05-20T07:55:00",
+          "latest_arrival_time": "2025-05-20T08:25:18",
+          "distance_km": 16.09356
+        },
+        {
+          "trip_id": "agent_5_COMMUTER_INSENSITIVE_ANXIOUS_t_1",
+          "origin_loc": {
+            "id": "Work_TAZ6_2",
+            "type": "Work",
+            "x": 226.8,
+            "y": 39.6,
+            "edge_id": "gneE5",
+            "taz_id": "TAZ6"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ4_0",
+            "type": "Home",
+            "x": 26.799999999999997,
+            "y": -44.09,
+            "edge_id": "gneE19",
+            "taz_id": "TAZ4"
+          },
+          "depart_time": "2025-05-20T16:52:00",
+          "latest_arrival_time": "2025-05-20T17:22:11",
+          "distance_km": 16.06449
+        }
+      ],
+      "initial_soc": 0.22836544995761754,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.35128239977396025
+      }
+    },
+    "mobility_source_id": "NPC_79_COMMUTER"
+  },
+  {
+    "id": "agent_6_COMMUTER_INSENSITIVE_ANXIOUS",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_6_COMMUTER_INSENSITIVE_ANXIOUS",
+      "name": "The Safety First_1",
+      "role_type": "COMMUTER",
+      "price_trait": "INSENSITIVE",
+      "anxiety_trait": "ANXIOUS",
+      "personality_traits": "Fixed job, charges immediately upon arrival regardless of cost.",
+      "range_anxiety_level": 0.72,
+      "price_sensitivity": 0.19,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_6_COMMUTER_INSENSITIVE_ANXIOUS",
+      "trips": [
+        {
+          "trip_id": "agent_6_COMMUTER_INSENSITIVE_ANXIOUS_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ4_0",
+            "type": "Home",
+            "x": 26.799999999999997,
+            "y": -44.09,
+            "edge_id": "gneE19",
+            "taz_id": "TAZ4"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ6_0",
+            "type": "Work",
+            "x": 146.01999999999998,
+            "y": -118.50999999999999,
+            "edge_id": "gneE11",
+            "taz_id": "TAZ6"
+          },
+          "depart_time": "2025-05-20T07:19:00",
+          "latest_arrival_time": "2025-05-20T07:38:22",
+          "distance_km": 7.059220000000002
+        },
+        {
+          "trip_id": "agent_6_COMMUTER_INSENSITIVE_ANXIOUS_t_1",
+          "origin_loc": {
+            "id": "Work_TAZ6_0",
+            "type": "Work",
+            "x": 146.01999999999998,
+            "y": -118.50999999999999,
+            "edge_id": "gneE11",
+            "taz_id": "TAZ6"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ4_0",
+            "type": "Home",
+            "x": 26.799999999999997,
+            "y": -44.09,
+            "edge_id": "gneE19",
+            "taz_id": "TAZ4"
+          },
+          "depart_time": "2025-05-20T17:00:00",
+          "latest_arrival_time": "2025-05-20T17:26:37",
+          "distance_km": 13.07106
+        }
+      ],
+      "initial_soc": 0.26510603047242315,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.29469968068716096
+      }
+    },
+    "mobility_source_id": "NPC_73_COMMUTER"
+  },
+  {
+    "id": "agent_7_COMMUTER_INSENSITIVE_CALM",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_7_COMMUTER_INSENSITIVE_CALM",
+      "name": "The Efficient Elite_0",
+      "role_type": "COMMUTER",
+      "price_trait": "INSENSITIVE",
+      "anxiety_trait": "CALM",
+      "personality_traits": "Fixed job, only charges when necessary, prefers fast charging.",
+      "range_anxiety_level": 0.04,
+      "price_sensitivity": 0.16,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_7_COMMUTER_INSENSITIVE_CALM",
+      "trips": [
+        {
+          "trip_id": "agent_7_COMMUTER_INSENSITIVE_CALM_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ1_1",
+            "type": "Home",
+            "x": 33.2,
+            "y": 65.51,
+            "edge_id": "gneE22",
+            "taz_id": "TAZ1"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ9_2",
+            "type": "Work",
+            "x": -50.55,
+            "y": 46.8,
+            "edge_id": "gneE2",
+            "taz_id": "TAZ9"
+          },
+          "depart_time": "2025-05-20T07:26:00",
+          "latest_arrival_time": "2025-05-20T07:43:00",
+          "distance_km": 5.04713
+        },
+        {
+          "trip_id": "agent_7_COMMUTER_INSENSITIVE_CALM_t_1",
+          "origin_loc": {
+            "id": "Work_TAZ9_2",
+            "type": "Work",
+            "x": -50.55,
+            "y": 46.8,
+            "edge_id": "gneE2",
+            "taz_id": "TAZ9"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ1_1",
+            "type": "Home",
+            "x": 33.2,
+            "y": 65.51,
+            "edge_id": "gneE22",
+            "taz_id": "TAZ1"
+          },
+          "depart_time": "2025-05-20T17:57:00",
+          "latest_arrival_time": "2025-05-20T18:11:31",
+          "distance_km": 3.0266899999999994
+        }
+      ],
+      "initial_soc": 0.21186937315212478,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.23798199408679926
+      }
+    },
+    "mobility_source_id": "NPC_43_COMMUTER"
+  },
+  {
+    "id": "agent_8_COMMUTER_INSENSITIVE_CALM",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_8_COMMUTER_INSENSITIVE_CALM",
+      "name": "The Efficient Elite_1",
+      "role_type": "COMMUTER",
+      "price_trait": "INSENSITIVE",
+      "anxiety_trait": "CALM",
+      "personality_traits": "Fixed job, only charges when necessary, prefers fast charging.",
+      "range_anxiety_level": 0.05,
+      "price_sensitivity": 0.22,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_8_COMMUTER_INSENSITIVE_CALM",
+      "trips": [
+        {
+          "trip_id": "agent_8_COMMUTER_INSENSITIVE_CALM_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ1_1",
+            "type": "Home",
+            "x": 33.2,
+            "y": 65.51,
+            "edge_id": "gneE22",
+            "taz_id": "TAZ1"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ6_1",
+            "type": "Work",
+            "x": 144.7,
+            "y": -33.2,
+            "edge_id": "gneE36",
+            "taz_id": "TAZ6"
+          },
+          "depart_time": "2025-05-20T07:05:00",
+          "latest_arrival_time": "2025-05-20T07:37:41",
+          "distance_km": 18.075029999999998
+        },
+        {
+          "trip_id": "agent_8_COMMUTER_INSENSITIVE_CALM_t_1",
+          "origin_loc": {
+            "id": "Work_TAZ6_1",
+            "type": "Work",
+            "x": 144.7,
+            "y": -33.2,
+            "edge_id": "gneE36",
+            "taz_id": "TAZ6"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ1_1",
+            "type": "Home",
+            "x": 33.2,
+            "y": 65.51,
+            "edge_id": "gneE22",
+            "taz_id": "TAZ1"
+          },
+          "depart_time": "2025-05-20T17:49:00",
+          "latest_arrival_time": "2025-05-20T18:24:01",
+          "distance_km": 20.101789999999998
+        }
+      ],
+      "initial_soc": 0.27857357375791136,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.3795967400180832
+      }
+    },
+    "mobility_source_id": "NPC_33_COMMUTER"
+  },
+  {
+    "id": "agent_9_GIG_WORKER_SENSITIVE_ANXIOUS",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_9_GIG_WORKER_SENSITIVE_ANXIOUS",
+      "name": "The Grinding Panic_0",
+      "role_type": "GIG_WORKER",
+      "price_trait": "SENSITIVE",
+      "anxiety_trait": "ANXIOUS",
+      "personality_traits": "Drives all day, stressed about range, hunts for cheapest electrons.",
+      "range_anxiety_level": 0.86,
+      "price_sensitivity": 0.92,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_9_GIG_WORKER_SENSITIVE_ANXIOUS",
+      "trips": [
+        {
+          "trip_id": "agent_9_GIG_WORKER_SENSITIVE_ANXIOUS_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ1_0",
+            "type": "Home",
+            "x": -53.980000000000004,
+            "y": 61.489999999999995,
+            "edge_id": "gneE1",
+            "taz_id": "TAZ1"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ9_0",
+            "type": "Work",
+            "x": 33.2,
+            "y": -19.6,
+            "edge_id": "gneE13",
+            "taz_id": "TAZ9"
+          },
+          "depart_time": "2025-05-20T06:59:00",
+          "latest_arrival_time": "2025-05-20T07:25:12",
+          "distance_km": 12.04032
+        },
+        {
+          "trip_id": "agent_9_GIG_WORKER_SENSITIVE_ANXIOUS_t_1",
+          "origin_loc": {
+            "id": "Work_TAZ9_0",
+            "type": "Work",
+            "x": 33.2,
+            "y": -19.6,
+            "edge_id": "gneE13",
+            "taz_id": "TAZ9"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ6_0",
+            "type": "Work",
+            "x": 146.01999999999998,
+            "y": -118.50999999999999,
+            "edge_id": "gneE11",
+            "taz_id": "TAZ6"
+          },
+          "depart_time": "2025-05-20T08:42:00",
+          "latest_arrival_time": "2025-05-20T09:19:05",
+          "distance_km": 21.08839
+        },
+        {
+          "trip_id": "agent_9_GIG_WORKER_SENSITIVE_ANXIOUS_t_2",
+          "origin_loc": {
+            "id": "Work_TAZ6_0",
+            "type": "Work",
+            "x": 146.01999999999998,
+            "y": -118.50999999999999,
+            "edge_id": "gneE11",
+            "taz_id": "TAZ6"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ5_0",
+            "type": "Work",
+            "x": 40.4,
+            "y": -133.2,
+            "edge_id": "gneE10",
+            "taz_id": "TAZ5"
+          },
+          "depart_time": "2025-05-20T10:07:00",
+          "latest_arrival_time": "2025-05-20T10:32:05",
+          "distance_km": 11.034
+        },
+        {
+          "trip_id": "agent_9_GIG_WORKER_SENSITIVE_ANXIOUS_t_3",
+          "origin_loc": {
+            "id": "Other_TAZ5_0",
+            "type": "Work",
+            "x": 40.4,
+            "y": -133.2,
+            "edge_id": "gneE10",
+            "taz_id": "TAZ5"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ11_1",
+            "type": "Work",
+            "x": 40.4,
+            "y": -33.2,
+            "edge_id": "gneE27",
+            "taz_id": "TAZ11"
+          },
+          "depart_time": "2025-05-20T12:58:00",
+          "latest_arrival_time": "2025-05-20T13:24:12",
+          "distance_km": 12.03382
+        },
+        {
+          "trip_id": "agent_9_GIG_WORKER_SENSITIVE_ANXIOUS_t_4",
+          "origin_loc": {
+            "id": "Other_TAZ11_1",
+            "type": "Work",
+            "x": 40.4,
+            "y": -33.2,
+            "edge_id": "gneE27",
+            "taz_id": "TAZ11"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ1_2",
+            "type": "Work",
+            "x": 119.6,
+            "y": 153.2,
+            "edge_id": "gneE24",
+            "taz_id": "TAZ1"
+          },
+          "depart_time": "2025-05-20T14:29:00",
+          "latest_arrival_time": "2025-05-20T15:02:24",
+          "distance_km": 18.070719999999998
+        },
+        {
+          "trip_id": "agent_9_GIG_WORKER_SENSITIVE_ANXIOUS_t_5",
+          "origin_loc": {
+            "id": "Home_TAZ1_2",
+            "type": "Work",
+            "x": 119.6,
+            "y": 153.2,
+            "edge_id": "gneE24",
+            "taz_id": "TAZ1"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ3_0",
+            "type": "Work",
+            "x": 13.98,
+            "y": 138.51,
+            "edge_id": "gneE21",
+            "taz_id": "TAZ3"
+          },
+          "depart_time": "2025-05-20T18:41:00",
+          "latest_arrival_time": "2025-05-20T18:59:53",
+          "distance_km": 6.03217
+        },
+        {
+          "trip_id": "agent_9_GIG_WORKER_SENSITIVE_ANXIOUS_t_6",
+          "origin_loc": {
+            "id": "Relax_TAZ3_0",
+            "type": "Work",
+            "x": 13.98,
+            "y": 138.51,
+            "edge_id": "gneE21",
+            "taz_id": "TAZ3"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ1_0",
+            "type": "Home",
+            "x": -53.980000000000004,
+            "y": 61.489999999999995,
+            "edge_id": "gneE1",
+            "taz_id": "TAZ1"
+          },
+          "depart_time": "2025-05-20T20:06:00",
+          "latest_arrival_time": "2025-05-20T20:21:21",
+          "distance_km": 3.00467
+        }
+      ],
+      "initial_soc": 0.23117312861550635,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.3662566859493671
+      }
+    },
+    "mobility_source_id": "NPC_228_GIG_WORKER"
+  },
+  {
+    "id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS",
+      "name": "The Grinding Panic_1",
+      "role_type": "GIG_WORKER",
+      "price_trait": "SENSITIVE",
+      "anxiety_trait": "ANXIOUS",
+      "personality_traits": "Drives all day, stressed about range, hunts for cheapest electrons.",
+      "range_anxiety_level": 0.91,
+      "price_sensitivity": 0.94,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS",
+      "trips": [
+        {
+          "trip_id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ8_2",
+            "type": "Home",
+            "x": -50.55,
+            "y": -33.2,
+            "edge_id": "gneE42",
+            "taz_id": "TAZ8"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ9_1",
+            "type": "Work",
+            "x": 26.799999999999997,
+            "y": 130.55,
+            "edge_id": "gneE18",
+            "taz_id": "TAZ9"
+          },
+          "depart_time": "2025-05-20T06:10:00",
+          "latest_arrival_time": "2025-05-20T06:36:14",
+          "distance_km": 12.0545
+        },
+        {
+          "trip_id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS_t_1",
+          "origin_loc": {
+            "id": "Work_TAZ9_1",
+            "type": "Work",
+            "x": 26.799999999999997,
+            "y": 130.55,
+            "edge_id": "gneE18",
+            "taz_id": "TAZ9"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ10_1",
+            "type": "Work",
+            "x": 133.2,
+            "y": -19.6,
+            "edge_id": "gneE26",
+            "taz_id": "TAZ10"
+          },
+          "depart_time": "2025-05-20T07:34:00",
+          "latest_arrival_time": "2025-05-20T08:04:59",
+          "distance_km": 16.064610000000002
+        },
+        {
+          "trip_id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS_t_2",
+          "origin_loc": {
+            "id": "Relax_TAZ10_1",
+            "type": "Work",
+            "x": 133.2,
+            "y": -19.6,
+            "edge_id": "gneE26",
+            "taz_id": "TAZ10"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ7_1",
+            "type": "Work",
+            "x": 18.509999999999998,
+            "y": -113.97999999999999,
+            "edge_id": "gneE28",
+            "taz_id": "TAZ7"
+          },
+          "depart_time": "2025-05-20T08:52:00",
+          "latest_arrival_time": "2025-05-20T09:31:26",
+          "distance_km": 23.071879999999997
+        },
+        {
+          "trip_id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS_t_3",
+          "origin_loc": {
+            "id": "Other_TAZ7_1",
+            "type": "Work",
+            "x": 18.509999999999998,
+            "y": -113.97999999999999,
+            "edge_id": "gneE28",
+            "taz_id": "TAZ7"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ1_1",
+            "type": "Work",
+            "x": 33.2,
+            "y": 65.51,
+            "edge_id": "gneE22",
+            "taz_id": "TAZ1"
+          },
+          "depart_time": "2025-05-20T11:26:00",
+          "latest_arrival_time": "2025-05-20T11:52:10",
+          "distance_km": 12.06992
+        },
+        {
+          "trip_id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS_t_4",
+          "origin_loc": {
+            "id": "Home_TAZ1_1",
+            "type": "Work",
+            "x": 33.2,
+            "y": 65.51,
+            "edge_id": "gneE22",
+            "taz_id": "TAZ1"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ2_1",
+            "type": "Work",
+            "x": 218.51,
+            "y": 66.02000000000001,
+            "edge_id": "gneE33",
+            "taz_id": "TAZ2"
+          },
+          "depart_time": "2025-05-20T11:39:00",
+          "latest_arrival_time": "2025-05-20T12:05:12",
+          "distance_km": 12.04632
+        },
+        {
+          "trip_id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS_t_5",
+          "origin_loc": {
+            "id": "Work_TAZ2_1",
+            "type": "Work",
+            "x": 218.51,
+            "y": 66.02000000000001,
+            "edge_id": "gneE33",
+            "taz_id": "TAZ2"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ3_1",
+            "type": "Work",
+            "x": -66.80000000000001,
+            "y": -19.6,
+            "edge_id": "gneE23",
+            "taz_id": "TAZ3"
+          },
+          "depart_time": "2025-05-20T14:14:00",
+          "latest_arrival_time": "2025-05-20T14:48:39",
+          "distance_km": 19.09618
+        },
+        {
+          "trip_id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS_t_6",
+          "origin_loc": {
+            "id": "Relax_TAZ3_1",
+            "type": "Work",
+            "x": -66.80000000000001,
+            "y": -19.6,
+            "edge_id": "gneE23",
+            "taz_id": "TAZ3"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ8_1",
+            "type": "Work",
+            "x": 26.799999999999997,
+            "y": 39.6,
+            "edge_id": "gneE39",
+            "taz_id": "TAZ8"
+          },
+          "depart_time": "2025-05-20T16:06:00",
+          "latest_arrival_time": "2025-05-20T16:28:30",
+          "distance_km": 9.029399999999999
+        },
+        {
+          "trip_id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS_t_7",
+          "origin_loc": {
+            "id": "Home_TAZ8_1",
+            "type": "Work",
+            "x": 26.799999999999997,
+            "y": 39.6,
+            "edge_id": "gneE39",
+            "taz_id": "TAZ8"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ3_2",
+            "type": "Work",
+            "x": 15.62,
+            "y": 53.2,
+            "edge_id": "gneE40",
+            "taz_id": "TAZ3"
+          },
+          "depart_time": "2025-05-20T16:26:00",
+          "latest_arrival_time": "2025-05-20T16:54:36",
+          "distance_km": 14.027329999999997
+        },
+        {
+          "trip_id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS_t_8",
+          "origin_loc": {
+            "id": "Relax_TAZ3_2",
+            "type": "Work",
+            "x": 15.62,
+            "y": 53.2,
+            "edge_id": "gneE40",
+            "taz_id": "TAZ3"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ7_0",
+            "type": "Work",
+            "x": -73.19999999999999,
+            "y": 39.6,
+            "edge_id": "gneE12",
+            "taz_id": "TAZ7"
+          },
+          "depart_time": "2025-05-20T18:28:00",
+          "latest_arrival_time": "2025-05-20T18:43:18",
+          "distance_km": 3.027049999999999
+        },
+        {
+          "trip_id": "agent_10_GIG_WORKER_SENSITIVE_ANXIOUS_t_9",
+          "origin_loc": {
+            "id": "Other_TAZ7_0",
+            "type": "Work",
+            "x": -73.19999999999999,
+            "y": 39.6,
+            "edge_id": "gneE12",
+            "taz_id": "TAZ7"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ8_2",
+            "type": "Home",
+            "x": -50.55,
+            "y": -33.2,
+            "edge_id": "gneE42",
+            "taz_id": "TAZ8"
+          },
+          "depart_time": "2025-05-20T19:55:00",
+          "latest_arrival_time": "2025-05-20T20:13:54",
+          "distance_km": 6.027049999999999
+        }
+      ],
+      "initial_soc": 0.3104664157805907,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.4524946646413502
+      }
+    },
+    "mobility_source_id": "NPC_19_GIG_WORKER"
+  },
+  {
+    "id": "agent_11_GIG_WORKER_SENSITIVE_CALM",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_11_GIG_WORKER_SENSITIVE_CALM",
+      "name": "The Profit Maximizer_0",
+      "role_type": "GIG_WORKER",
+      "price_trait": "SENSITIVE",
+      "anxiety_trait": "CALM",
+      "personality_traits": "Drives until 5% battery, then finds the absolute cheapest spot.",
+      "range_anxiety_level": 0.03,
+      "price_sensitivity": 0.95,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_11_GIG_WORKER_SENSITIVE_CALM",
+      "trips": [
+        {
+          "trip_id": "agent_11_GIG_WORKER_SENSITIVE_CALM_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ8_2",
+            "type": "Home",
+            "x": -50.55,
+            "y": -33.2,
+            "edge_id": "gneE42",
+            "taz_id": "TAZ8"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ10_1",
+            "type": "Work",
+            "x": 133.2,
+            "y": -19.6,
+            "edge_id": "gneE26",
+            "taz_id": "TAZ10"
+          },
+          "depart_time": "2025-05-20T06:51:00",
+          "latest_arrival_time": "2025-05-20T07:14:44",
+          "distance_km": 10.04561
+        },
+        {
+          "trip_id": "agent_11_GIG_WORKER_SENSITIVE_CALM_t_1",
+          "origin_loc": {
+            "id": "Relax_TAZ10_1",
+            "type": "Work",
+            "x": 133.2,
+            "y": -19.6,
+            "edge_id": "gneE26",
+            "taz_id": "TAZ10"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ8_3",
+            "type": "Work",
+            "x": 119.6,
+            "y": -26.799999999999997,
+            "edge_id": "gneE7",
+            "taz_id": "TAZ8"
+          },
+          "depart_time": "2025-05-20T08:14:00",
+          "latest_arrival_time": "2025-05-20T08:44:58",
+          "distance_km": 16.013699999999996
+        },
+        {
+          "trip_id": "agent_11_GIG_WORKER_SENSITIVE_CALM_t_2",
+          "origin_loc": {
+            "id": "Home_TAZ8_3",
+            "type": "Work",
+            "x": 119.6,
+            "y": -26.799999999999997,
+            "edge_id": "gneE7",
+            "taz_id": "TAZ8"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ10_0",
+            "type": "Work",
+            "x": 126.80000000000001,
+            "y": 130.55,
+            "edge_id": "gneE17",
+            "taz_id": "TAZ10"
+          },
+          "depart_time": "2025-05-20T09:27:00",
+          "latest_arrival_time": "2025-05-20T10:05:10",
+          "distance_km": 22.068920000000002
+        },
+        {
+          "trip_id": "agent_11_GIG_WORKER_SENSITIVE_CALM_t_3",
+          "origin_loc": {
+            "id": "Relax_TAZ10_0",
+            "type": "Work",
+            "x": 126.80000000000001,
+            "y": 130.55,
+            "edge_id": "gneE17",
+            "taz_id": "TAZ10"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ3_0",
+            "type": "Work",
+            "x": 13.98,
+            "y": 138.51,
+            "edge_id": "gneE21",
+            "taz_id": "TAZ3"
+          },
+          "depart_time": "2025-05-20T11:34:00",
+          "latest_arrival_time": "2025-05-20T12:00:15",
+          "distance_km": 12.06389
+        },
+        {
+          "trip_id": "agent_11_GIG_WORKER_SENSITIVE_CALM_t_4",
+          "origin_loc": {
+            "id": "Relax_TAZ3_0",
+            "type": "Work",
+            "x": 13.98,
+            "y": 138.51,
+            "edge_id": "gneE21",
+            "taz_id": "TAZ3"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ12_1",
+            "type": "Work",
+            "x": 233.2,
+            "y": -19.6,
+            "edge_id": "gneE37",
+            "taz_id": "TAZ12"
+          },
+          "depart_time": "2025-05-20T12:22:00",
+          "latest_arrival_time": "2025-05-20T12:57:49",
+          "distance_km": 20.153309999999998
+        },
+        {
+          "trip_id": "agent_11_GIG_WORKER_SENSITIVE_CALM_t_5",
+          "origin_loc": {
+            "id": "Relax_TAZ12_1",
+            "type": "Work",
+            "x": 233.2,
+            "y": -19.6,
+            "edge_id": "gneE37",
+            "taz_id": "TAZ12"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ11_3",
+            "type": "Work",
+            "x": 210.55,
+            "y": -26.799999999999997,
+            "edge_id": "gneE6",
+            "taz_id": "TAZ11"
+          },
+          "depart_time": "2025-05-20T14:41:00",
+          "latest_arrival_time": "2025-05-20T15:07:11",
+          "distance_km": 12.021659999999999
+        },
+        {
+          "trip_id": "agent_11_GIG_WORKER_SENSITIVE_CALM_t_6",
+          "origin_loc": {
+            "id": "Other_TAZ11_3",
+            "type": "Work",
+            "x": 210.55,
+            "y": -26.799999999999997,
+            "edge_id": "gneE6",
+            "taz_id": "TAZ11"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ4_1",
+            "type": "Work",
+            "x": 119.6,
+            "y": -126.80000000000001,
+            "edge_id": "gneE35",
+            "taz_id": "TAZ4"
+          },
+          "depart_time": "2025-05-20T16:38:00",
+          "latest_arrival_time": "2025-05-20T16:55:44",
+          "distance_km": 5.043639999999999
+        },
+        {
+          "trip_id": "agent_11_GIG_WORKER_SENSITIVE_CALM_t_7",
+          "origin_loc": {
+            "id": "Home_TAZ4_1",
+            "type": "Work",
+            "x": 119.6,
+            "y": -126.80000000000001,
+            "edge_id": "gneE35",
+            "taz_id": "TAZ4"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ7_1",
+            "type": "Work",
+            "x": 18.509999999999998,
+            "y": -113.97999999999999,
+            "edge_id": "gneE28",
+            "taz_id": "TAZ7"
+          },
+          "depart_time": "2025-05-20T18:38:00",
+          "latest_arrival_time": "2025-05-20T18:55:40",
+          "distance_km": 5.02466
+        },
+        {
+          "trip_id": "agent_11_GIG_WORKER_SENSITIVE_CALM_t_8",
+          "origin_loc": {
+            "id": "Other_TAZ7_1",
+            "type": "Work",
+            "x": 18.509999999999998,
+            "y": -113.97999999999999,
+            "edge_id": "gneE28",
+            "taz_id": "TAZ7"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ8_2",
+            "type": "Home",
+            "x": -50.55,
+            "y": -33.2,
+            "edge_id": "gneE42",
+            "taz_id": "TAZ8"
+          },
+          "depart_time": "2025-05-20T21:00:00",
+          "latest_arrival_time": "2025-05-20T21:15:16",
+          "distance_km": 3.00974
+        }
+      ],
+      "initial_soc": 0.3972925098496835,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.4104453438396624
+      }
+    },
+    "mobility_source_id": "NPC_213_GIG_WORKER"
+  },
+  {
+    "id": "agent_12_GIG_WORKER_SENSITIVE_CALM",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_12_GIG_WORKER_SENSITIVE_CALM",
+      "name": "The Profit Maximizer_1",
+      "role_type": "GIG_WORKER",
+      "price_trait": "SENSITIVE",
+      "anxiety_trait": "CALM",
+      "personality_traits": "Drives until 5% battery, then finds the absolute cheapest spot.",
+      "range_anxiety_level": 0.14,
+      "price_sensitivity": 0.76,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_12_GIG_WORKER_SENSITIVE_CALM",
+      "trips": [
+        {
+          "trip_id": "agent_12_GIG_WORKER_SENSITIVE_CALM_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ1_2",
+            "type": "Home",
+            "x": 119.6,
+            "y": 153.2,
+            "edge_id": "gneE24",
+            "taz_id": "TAZ1"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ11_3",
+            "type": "Work",
+            "x": 210.55,
+            "y": -26.799999999999997,
+            "edge_id": "gneE6",
+            "taz_id": "TAZ11"
+          },
+          "depart_time": "2025-05-20T06:10:00",
+          "latest_arrival_time": "2025-05-20T06:48:14",
+          "distance_km": 22.072560000000003
+        },
+        {
+          "trip_id": "agent_12_GIG_WORKER_SENSITIVE_CALM_t_1",
+          "origin_loc": {
+            "id": "Other_TAZ11_3",
+            "type": "Work",
+            "x": 210.55,
+            "y": -26.799999999999997,
+            "edge_id": "gneE6",
+            "taz_id": "TAZ11"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ10_2",
+            "type": "Work",
+            "x": 40.4,
+            "y": 46.8,
+            "edge_id": "gneE3",
+            "taz_id": "TAZ10"
+          },
+          "depart_time": "2025-05-20T07:18:00",
+          "latest_arrival_time": "2025-05-20T07:50:07",
+          "distance_km": 17.04316
+        },
+        {
+          "trip_id": "agent_12_GIG_WORKER_SENSITIVE_CALM_t_2",
+          "origin_loc": {
+            "id": "Relax_TAZ10_2",
+            "type": "Work",
+            "x": 40.4,
+            "y": 46.8,
+            "edge_id": "gneE3",
+            "taz_id": "TAZ10"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ5_2",
+            "type": "Work",
+            "x": 213.98000000000002,
+            "y": -41.489999999999995,
+            "edge_id": "gneE32",
+            "taz_id": "TAZ5"
+          },
+          "depart_time": "2025-05-20T09:33:00",
+          "latest_arrival_time": "2025-05-20T10:06:20",
+          "distance_km": 18.06813
+        },
+        {
+          "trip_id": "agent_12_GIG_WORKER_SENSITIVE_CALM_t_3",
+          "origin_loc": {
+            "id": "Other_TAZ5_2",
+            "type": "Work",
+            "x": 213.98000000000002,
+            "y": -41.489999999999995,
+            "edge_id": "gneE32",
+            "taz_id": "TAZ5"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ2_1",
+            "type": "Work",
+            "x": 218.51,
+            "y": 66.02000000000001,
+            "edge_id": "gneE33",
+            "taz_id": "TAZ2"
+          },
+          "depart_time": "2025-05-20T12:02:00",
+          "latest_arrival_time": "2025-05-20T12:28:13",
+          "distance_km": 12.066510000000001
+        },
+        {
+          "trip_id": "agent_12_GIG_WORKER_SENSITIVE_CALM_t_4",
+          "origin_loc": {
+            "id": "Work_TAZ2_1",
+            "type": "Work",
+            "x": 218.51,
+            "y": 66.02000000000001,
+            "edge_id": "gneE33",
+            "taz_id": "TAZ2"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ10_3",
+            "type": "Work",
+            "x": 210.55,
+            "y": 53.2,
+            "edge_id": "gneE34",
+            "taz_id": "TAZ10"
+          },
+          "depart_time": "2025-05-20T14:19:00",
+          "latest_arrival_time": "2025-05-20T14:40:23",
+          "distance_km": 8.01441
+        },
+        {
+          "trip_id": "agent_12_GIG_WORKER_SENSITIVE_CALM_t_5",
+          "origin_loc": {
+            "id": "Relax_TAZ10_3",
+            "type": "Work",
+            "x": 210.55,
+            "y": 53.2,
+            "edge_id": "gneE34",
+            "taz_id": "TAZ10"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ2_2",
+            "type": "Work",
+            "x": 133.2,
+            "y": 63.92,
+            "edge_id": "gneE38",
+            "taz_id": "TAZ2"
+          },
+          "depart_time": "2025-05-20T17:36:00",
+          "latest_arrival_time": "2025-05-20T17:52:28",
+          "distance_km": 4.01649
+        },
+        {
+          "trip_id": "agent_12_GIG_WORKER_SENSITIVE_CALM_t_6",
+          "origin_loc": {
+            "id": "Work_TAZ2_2",
+            "type": "Work",
+            "x": 133.2,
+            "y": 63.92,
+            "edge_id": "gneE38",
+            "taz_id": "TAZ2"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ1_2",
+            "type": "Home",
+            "x": 119.6,
+            "y": 153.2,
+            "edge_id": "gneE24",
+            "taz_id": "TAZ1"
+          },
+          "depart_time": "2025-05-20T21:03:00",
+          "latest_arrival_time": "2025-05-20T21:18:18",
+          "distance_km": 3.027049999999999
+        }
+      ],
+      "initial_soc": 0.2525815277294304,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.36826088873417717
+      }
+    },
+    "mobility_source_id": "NPC_159_GIG_WORKER"
+  },
+  {
+    "id": "agent_13_GIG_WORKER_INSENSITIVE_ANXIOUS",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_13_GIG_WORKER_INSENSITIVE_ANXIOUS",
+      "name": "The High-End Driver_0",
+      "role_type": "GIG_WORKER",
+      "price_trait": "INSENSITIVE",
+      "anxiety_trait": "ANXIOUS",
+      "personality_traits": "High income, tops up constantly at Fast Chargers to avoid downtime.",
+      "range_anxiety_level": 0.81,
+      "price_sensitivity": 0.22,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_13_GIG_WORKER_INSENSITIVE_ANXIOUS",
+      "trips": [
+        {
+          "trip_id": "agent_13_GIG_WORKER_INSENSITIVE_ANXIOUS_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ4_1",
+            "type": "Home",
+            "x": 119.6,
+            "y": -126.80000000000001,
+            "edge_id": "gneE35",
+            "taz_id": "TAZ4"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ3_1",
+            "type": "Work",
+            "x": -66.80000000000001,
+            "y": -19.6,
+            "edge_id": "gneE23",
+            "taz_id": "TAZ3"
+          },
+          "depart_time": "2025-05-20T06:12:00",
+          "latest_arrival_time": "2025-05-20T06:33:18",
+          "distance_km": 8.0509
+        },
+        {
+          "trip_id": "agent_13_GIG_WORKER_INSENSITIVE_ANXIOUS_t_1",
+          "origin_loc": {
+            "id": "Relax_TAZ3_1",
+            "type": "Work",
+            "x": -66.80000000000001,
+            "y": -19.6,
+            "edge_id": "gneE23",
+            "taz_id": "TAZ3"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ5_2",
+            "type": "Work",
+            "x": 213.98000000000002,
+            "y": -41.489999999999995,
+            "edge_id": "gneE32",
+            "taz_id": "TAZ5"
+          },
+          "depart_time": "2025-05-20T08:13:00",
+          "latest_arrival_time": "2025-05-20T08:52:34",
+          "distance_km": 23.103309999999997
+        },
+        {
+          "trip_id": "agent_13_GIG_WORKER_INSENSITIVE_ANXIOUS_t_2",
+          "origin_loc": {
+            "id": "Other_TAZ5_2",
+            "type": "Work",
+            "x": 213.98000000000002,
+            "y": -41.489999999999995,
+            "edge_id": "gneE32",
+            "taz_id": "TAZ5"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ11_1",
+            "type": "Work",
+            "x": 40.4,
+            "y": -33.2,
+            "edge_id": "gneE27",
+            "taz_id": "TAZ11"
+          },
+          "depart_time": "2025-05-20T10:02:00",
+          "latest_arrival_time": "2025-05-20T10:25:44",
+          "distance_km": 10.053809999999997
+        },
+        {
+          "trip_id": "agent_13_GIG_WORKER_INSENSITIVE_ANXIOUS_t_3",
+          "origin_loc": {
+            "id": "Other_TAZ11_1",
+            "type": "Work",
+            "x": 40.4,
+            "y": -33.2,
+            "edge_id": "gneE27",
+            "taz_id": "TAZ11"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ12_0",
+            "type": "Work",
+            "x": 141.49,
+            "y": 133.98000000000002,
+            "edge_id": "gneE16",
+            "taz_id": "TAZ12"
+          },
+          "depart_time": "2025-05-20T12:50:00",
+          "latest_arrival_time": "2025-05-20T13:23:22",
+          "distance_km": 18.05341
+        },
+        {
+          "trip_id": "agent_13_GIG_WORKER_INSENSITIVE_ANXIOUS_t_4",
+          "origin_loc": {
+            "id": "Relax_TAZ12_0",
+            "type": "Work",
+            "x": 141.49,
+            "y": 133.98000000000002,
+            "edge_id": "gneE16",
+            "taz_id": "TAZ12"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ6_1",
+            "type": "Work",
+            "x": 144.7,
+            "y": -33.2,
+            "edge_id": "gneE36",
+            "taz_id": "TAZ6"
+          },
+          "depart_time": "2025-05-20T13:12:00",
+          "latest_arrival_time": "2025-05-20T13:39:25",
+          "distance_km": 13.0479
+        },
+        {
+          "trip_id": "agent_13_GIG_WORKER_INSENSITIVE_ANXIOUS_t_5",
+          "origin_loc": {
+            "id": "Work_TAZ6_1",
+            "type": "Work",
+            "x": 144.7,
+            "y": -33.2,
+            "edge_id": "gneE36",
+            "taz_id": "TAZ6"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ11_3",
+            "type": "Work",
+            "x": 210.55,
+            "y": -26.799999999999997,
+            "edge_id": "gneE6",
+            "taz_id": "TAZ11"
+          },
+          "depart_time": "2025-05-20T16:47:00",
+          "latest_arrival_time": "2025-05-20T17:02:21",
+          "distance_km": 3.00467
+        },
+        {
+          "trip_id": "agent_13_GIG_WORKER_INSENSITIVE_ANXIOUS_t_6",
+          "origin_loc": {
+            "id": "Other_TAZ11_3",
+            "type": "Work",
+            "x": 210.55,
+            "y": -26.799999999999997,
+            "edge_id": "gneE6",
+            "taz_id": "TAZ11"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ5_1",
+            "type": "Work",
+            "x": 126.80000000000001,
+            "y": -45.16,
+            "edge_id": "gneE20",
+            "taz_id": "TAZ5"
+          },
+          "depart_time": "2025-05-20T17:33:00",
+          "latest_arrival_time": "2025-05-20T17:48:18",
+          "distance_km": 3.0266499999999996
+        },
+        {
+          "trip_id": "agent_13_GIG_WORKER_INSENSITIVE_ANXIOUS_t_7",
+          "origin_loc": {
+            "id": "Other_TAZ5_1",
+            "type": "Work",
+            "x": 126.80000000000001,
+            "y": -45.16,
+            "edge_id": "gneE20",
+            "taz_id": "TAZ5"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ4_1",
+            "type": "Home",
+            "x": 119.6,
+            "y": -126.80000000000001,
+            "edge_id": "gneE35",
+            "taz_id": "TAZ4"
+          },
+          "depart_time": "2025-05-20T21:36:00",
+          "latest_arrival_time": "2025-05-20T21:50:04",
+          "distance_km": 2.01699
+        }
+      ],
+      "initial_soc": 0.21002351363924052,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.36037621822784804
+      }
+    },
+    "mobility_source_id": "NPC_215_GIG_WORKER"
+  },
+  {
+    "id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS",
+      "name": "The High-End Driver_1",
+      "role_type": "GIG_WORKER",
+      "price_trait": "INSENSITIVE",
+      "anxiety_trait": "ANXIOUS",
+      "personality_traits": "High income, tops up constantly at Fast Chargers to avoid downtime.",
+      "range_anxiety_level": 0.73,
+      "price_sensitivity": 0.14,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS",
+      "trips": [
+        {
+          "trip_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ1_2",
+            "type": "Home",
+            "x": 119.6,
+            "y": 153.2,
+            "edge_id": "gneE24",
+            "taz_id": "TAZ1"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ6_1",
+            "type": "Work",
+            "x": 144.7,
+            "y": -33.2,
+            "edge_id": "gneE36",
+            "taz_id": "TAZ6"
+          },
+          "depart_time": "2025-05-20T06:47:00",
+          "latest_arrival_time": "2025-05-20T07:25:14",
+          "distance_km": 22.097409999999996
+        },
+        {
+          "trip_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS_t_1",
+          "origin_loc": {
+            "id": "Work_TAZ6_1",
+            "type": "Work",
+            "x": 144.7,
+            "y": -33.2,
+            "edge_id": "gneE36",
+            "taz_id": "TAZ6"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ7_1",
+            "type": "Work",
+            "x": 18.509999999999998,
+            "y": -113.97999999999999,
+            "edge_id": "gneE28",
+            "taz_id": "TAZ7"
+          },
+          "depart_time": "2025-05-20T07:09:00",
+          "latest_arrival_time": "2025-05-20T07:33:56",
+          "distance_km": 11.059059999999999
+        },
+        {
+          "trip_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS_t_2",
+          "origin_loc": {
+            "id": "Other_TAZ7_1",
+            "type": "Work",
+            "x": 18.509999999999998,
+            "y": -113.97999999999999,
+            "edge_id": "gneE28",
+            "taz_id": "TAZ7"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ4_2",
+            "type": "Work",
+            "x": -58.510000000000005,
+            "y": -46.019999999999996,
+            "edge_id": "gneE9",
+            "taz_id": "TAZ4"
+          },
+          "depart_time": "2025-05-20T08:47:00",
+          "latest_arrival_time": "2025-05-20T09:02:21",
+          "distance_km": 3.00467
+        },
+        {
+          "trip_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS_t_3",
+          "origin_loc": {
+            "id": "Home_TAZ4_2",
+            "type": "Work",
+            "x": -58.510000000000005,
+            "y": -46.019999999999996,
+            "edge_id": "gneE9",
+            "taz_id": "TAZ4"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ6_0",
+            "type": "Work",
+            "x": 146.01999999999998,
+            "y": -118.50999999999999,
+            "edge_id": "gneE11",
+            "taz_id": "TAZ6"
+          },
+          "depart_time": "2025-05-20T10:02:00",
+          "latest_arrival_time": "2025-05-20T10:23:19",
+          "distance_km": 8.06184
+        },
+        {
+          "trip_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS_t_4",
+          "origin_loc": {
+            "id": "Work_TAZ6_0",
+            "type": "Work",
+            "x": 146.01999999999998,
+            "y": -118.50999999999999,
+            "edge_id": "gneE11",
+            "taz_id": "TAZ6"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ12_0",
+            "type": "Work",
+            "x": 141.49,
+            "y": 133.98000000000002,
+            "edge_id": "gneE16",
+            "taz_id": "TAZ12"
+          },
+          "depart_time": "2025-05-20T11:18:00",
+          "latest_arrival_time": "2025-05-20T11:45:25",
+          "distance_km": 13.066510000000003
+        },
+        {
+          "trip_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS_t_5",
+          "origin_loc": {
+            "id": "Relax_TAZ12_0",
+            "type": "Work",
+            "x": 141.49,
+            "y": 133.98000000000002,
+            "edge_id": "gneE16",
+            "taz_id": "TAZ12"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ3_1",
+            "type": "Work",
+            "x": -66.80000000000001,
+            "y": -19.6,
+            "edge_id": "gneE23",
+            "taz_id": "TAZ3"
+          },
+          "depart_time": "2025-05-20T13:22:00",
+          "latest_arrival_time": "2025-05-20T13:58:59",
+          "distance_km": 21.126459999999998
+        },
+        {
+          "trip_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS_t_6",
+          "origin_loc": {
+            "id": "Relax_TAZ3_1",
+            "type": "Work",
+            "x": -66.80000000000001,
+            "y": -19.6,
+            "edge_id": "gneE23",
+            "taz_id": "TAZ3"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ9_3",
+            "type": "Work",
+            "x": 119.6,
+            "y": 53.2,
+            "edge_id": "gneE25",
+            "taz_id": "TAZ9"
+          },
+          "depart_time": "2025-05-20T14:59:00",
+          "latest_arrival_time": "2025-05-20T15:31:12",
+          "distance_km": 17.046439999999997
+        },
+        {
+          "trip_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS_t_7",
+          "origin_loc": {
+            "id": "Work_TAZ9_3",
+            "type": "Work",
+            "x": 119.6,
+            "y": 53.2,
+            "edge_id": "gneE25",
+            "taz_id": "TAZ9"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ4_0",
+            "type": "Work",
+            "x": 26.799999999999997,
+            "y": -44.09,
+            "edge_id": "gneE19",
+            "taz_id": "TAZ4"
+          },
+          "depart_time": "2025-05-20T15:57:00",
+          "latest_arrival_time": "2025-05-20T16:26:44",
+          "distance_km": 15.04384
+        },
+        {
+          "trip_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS_t_8",
+          "origin_loc": {
+            "id": "Home_TAZ4_0",
+            "type": "Work",
+            "x": 26.799999999999997,
+            "y": -44.09,
+            "edge_id": "gneE19",
+            "taz_id": "TAZ4"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ8_2",
+            "type": "Work",
+            "x": -50.55,
+            "y": -33.2,
+            "edge_id": "gneE42",
+            "taz_id": "TAZ8"
+          },
+          "depart_time": "2025-05-20T17:13:00",
+          "latest_arrival_time": "2025-05-20T17:30:42",
+          "distance_km": 5.01948
+        },
+        {
+          "trip_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS_t_9",
+          "origin_loc": {
+            "id": "Home_TAZ8_2",
+            "type": "Work",
+            "x": -50.55,
+            "y": -33.2,
+            "edge_id": "gneE42",
+            "taz_id": "TAZ8"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ2_0",
+            "type": "Work",
+            "x": 40.4,
+            "y": 146.8,
+            "edge_id": "gneE0",
+            "taz_id": "TAZ2"
+          },
+          "depart_time": "2025-05-20T19:24:00",
+          "latest_arrival_time": "2025-05-20T19:50:10",
+          "distance_km": 12.06682
+        },
+        {
+          "trip_id": "agent_14_GIG_WORKER_INSENSITIVE_ANXIOUS_t_10",
+          "origin_loc": {
+            "id": "Work_TAZ2_0",
+            "type": "Work",
+            "x": 40.4,
+            "y": 146.8,
+            "edge_id": "gneE0",
+            "taz_id": "TAZ2"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ1_2",
+            "type": "Home",
+            "x": 119.6,
+            "y": 153.2,
+            "edge_id": "gneE24",
+            "taz_id": "TAZ1"
+          },
+          "depart_time": "2025-05-20T21:17:00",
+          "latest_arrival_time": "2025-05-20T21:35:57",
+          "distance_km": 6.00467
+        }
+      ],
+      "initial_soc": 0.3499797680379747,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.4666306987341772
+      }
+    },
+    "mobility_source_id": "NPC_45_GIG_WORKER"
+  },
+  {
+    "id": "agent_15_GIG_WORKER_INSENSITIVE_CALM",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_15_GIG_WORKER_INSENSITIVE_CALM",
+      "name": "The Volume Runner_0",
+      "role_type": "GIG_WORKER",
+      "price_trait": "INSENSITIVE",
+      "anxiety_trait": "CALM",
+      "personality_traits": "Just drives. Charges at nearest fast charger only when empty.",
+      "range_anxiety_level": 0.07,
+      "price_sensitivity": 0.22,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_15_GIG_WORKER_INSENSITIVE_CALM",
+      "trips": [
+        {
+          "trip_id": "agent_15_GIG_WORKER_INSENSITIVE_CALM_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ8_2",
+            "type": "Home",
+            "x": -50.55,
+            "y": -33.2,
+            "edge_id": "gneE42",
+            "taz_id": "TAZ8"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ12_1",
+            "type": "Work",
+            "x": 233.2,
+            "y": -19.6,
+            "edge_id": "gneE37",
+            "taz_id": "TAZ12"
+          },
+          "depart_time": "2025-05-20T06:31:00",
+          "latest_arrival_time": "2025-05-20T06:58:22",
+          "distance_km": 13.078410000000003
+        },
+        {
+          "trip_id": "agent_15_GIG_WORKER_INSENSITIVE_CALM_t_1",
+          "origin_loc": {
+            "id": "Relax_TAZ12_1",
+            "type": "Work",
+            "x": 233.2,
+            "y": -19.6,
+            "edge_id": "gneE37",
+            "taz_id": "TAZ12"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ5_2",
+            "type": "Work",
+            "x": 213.98000000000002,
+            "y": -41.489999999999995,
+            "edge_id": "gneE32",
+            "taz_id": "TAZ5"
+          },
+          "depart_time": "2025-05-20T08:40:00",
+          "latest_arrival_time": "2025-05-20T09:06:10",
+          "distance_km": 12.029329999999998
+        },
+        {
+          "trip_id": "agent_15_GIG_WORKER_INSENSITIVE_CALM_t_2",
+          "origin_loc": {
+            "id": "Other_TAZ5_2",
+            "type": "Work",
+            "x": 213.98000000000002,
+            "y": -41.489999999999995,
+            "edge_id": "gneE32",
+            "taz_id": "TAZ5"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ9_3",
+            "type": "Work",
+            "x": 119.6,
+            "y": 53.2,
+            "edge_id": "gneE25",
+            "taz_id": "TAZ9"
+          },
+          "depart_time": "2025-05-20T10:37:00",
+          "latest_arrival_time": "2025-05-20T11:04:22",
+          "distance_km": 13.054650000000002
+        },
+        {
+          "trip_id": "agent_15_GIG_WORKER_INSENSITIVE_CALM_t_3",
+          "origin_loc": {
+            "id": "Work_TAZ9_3",
+            "type": "Work",
+            "x": 119.6,
+            "y": 53.2,
+            "edge_id": "gneE25",
+            "taz_id": "TAZ9"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ1_1",
+            "type": "Work",
+            "x": 33.2,
+            "y": 65.51,
+            "edge_id": "gneE22",
+            "taz_id": "TAZ1"
+          },
+          "depart_time": "2025-05-20T11:48:00",
+          "latest_arrival_time": "2025-05-20T12:09:16",
+          "distance_km": 8.01341
+        },
+        {
+          "trip_id": "agent_15_GIG_WORKER_INSENSITIVE_CALM_t_4",
+          "origin_loc": {
+            "id": "Home_TAZ1_1",
+            "type": "Work",
+            "x": 33.2,
+            "y": 65.51,
+            "edge_id": "gneE22",
+            "taz_id": "TAZ1"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ11_2",
+            "type": "Work",
+            "x": 133.2,
+            "y": -110.55,
+            "edge_id": "gneE31",
+            "taz_id": "TAZ11"
+          },
+          "depart_time": "2025-05-20T13:12:00",
+          "latest_arrival_time": "2025-05-20T13:45:32",
+          "distance_km": 18.10917
+        },
+        {
+          "trip_id": "agent_15_GIG_WORKER_INSENSITIVE_CALM_t_5",
+          "origin_loc": {
+            "id": "Other_TAZ11_2",
+            "type": "Work",
+            "x": 133.2,
+            "y": -110.55,
+            "edge_id": "gneE31",
+            "taz_id": "TAZ11"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ6_0",
+            "type": "Work",
+            "x": 146.01999999999998,
+            "y": -118.50999999999999,
+            "edge_id": "gneE11",
+            "taz_id": "TAZ6"
+          },
+          "depart_time": "2025-05-20T16:53:00",
+          "latest_arrival_time": "2025-05-20T17:09:37",
+          "distance_km": 4.028239999999999
+        },
+        {
+          "trip_id": "agent_15_GIG_WORKER_INSENSITIVE_CALM_t_6",
+          "origin_loc": {
+            "id": "Work_TAZ6_0",
+            "type": "Work",
+            "x": 146.01999999999998,
+            "y": -118.50999999999999,
+            "edge_id": "gneE11",
+            "taz_id": "TAZ6"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ7_1",
+            "type": "Work",
+            "x": 18.509999999999998,
+            "y": -113.97999999999999,
+            "edge_id": "gneE28",
+            "taz_id": "TAZ7"
+          },
+          "depart_time": "2025-05-20T18:12:00",
+          "latest_arrival_time": "2025-05-20T18:37:00",
+          "distance_km": 11.05399
+        },
+        {
+          "trip_id": "agent_15_GIG_WORKER_INSENSITIVE_CALM_t_7",
+          "origin_loc": {
+            "id": "Other_TAZ7_1",
+            "type": "Work",
+            "x": 18.509999999999998,
+            "y": -113.97999999999999,
+            "edge_id": "gneE28",
+            "taz_id": "TAZ7"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ8_2",
+            "type": "Home",
+            "x": -50.55,
+            "y": -33.2,
+            "edge_id": "gneE42",
+            "taz_id": "TAZ8"
+          },
+          "depart_time": "2025-05-20T21:03:00",
+          "latest_arrival_time": "2025-05-20T21:18:16",
+          "distance_km": 3.00974
+        }
+      ],
+      "initial_soc": 0.33358011710443036,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.36440629797468355
+      }
+    },
+    "mobility_source_id": "NPC_229_GIG_WORKER"
+  },
+  {
+    "id": "agent_16_GIG_WORKER_INSENSITIVE_CALM",
+    "type": "llm_generated",
+    "profile": {
+      "agent_id": "agent_16_GIG_WORKER_INSENSITIVE_CALM",
+      "name": "The Volume Runner_1",
+      "role_type": "GIG_WORKER",
+      "price_trait": "INSENSITIVE",
+      "anxiety_trait": "CALM",
+      "personality_traits": "Just drives. Charges at nearest fast charger only when empty.",
+      "range_anxiety_level": 0.2,
+      "price_sensitivity": 0.13,
+      "vehicle": {
+        "capacity_kwh": 75.0,
+        "max_charge_power_kw": 250.0,
+        "max_slow_power_kw": 11.0,
+        "car_model": "Tesla Model Y"
+      },
+      "energy_strategy": "CONVENIENCE_FIRST"
+    },
+    "schedule": {
+      "agent_id": "agent_16_GIG_WORKER_INSENSITIVE_CALM",
+      "trips": [
+        {
+          "trip_id": "agent_16_GIG_WORKER_INSENSITIVE_CALM_t_0",
+          "origin_loc": {
+            "id": "Home_TAZ8_1",
+            "type": "Home",
+            "x": 26.799999999999997,
+            "y": 39.6,
+            "edge_id": "gneE39",
+            "taz_id": "TAZ8"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ3_2",
+            "type": "Work",
+            "x": 15.62,
+            "y": 53.2,
+            "edge_id": "gneE40",
+            "taz_id": "TAZ3"
+          },
+          "depart_time": "2025-05-20T06:18:00",
+          "latest_arrival_time": "2025-05-20T06:46:36",
+          "distance_km": 14.027329999999997
+        },
+        {
+          "trip_id": "agent_16_GIG_WORKER_INSENSITIVE_CALM_t_1",
+          "origin_loc": {
+            "id": "Relax_TAZ3_2",
+            "type": "Work",
+            "x": 15.62,
+            "y": 53.2,
+            "edge_id": "gneE40",
+            "taz_id": "TAZ3"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ9_0",
+            "type": "Work",
+            "x": 33.2,
+            "y": -19.6,
+            "edge_id": "gneE13",
+            "taz_id": "TAZ9"
+          },
+          "depart_time": "2025-05-20T06:50:00",
+          "latest_arrival_time": "2025-05-20T07:16:14",
+          "distance_km": 12.078019999999997
+        },
+        {
+          "trip_id": "agent_16_GIG_WORKER_INSENSITIVE_CALM_t_2",
+          "origin_loc": {
+            "id": "Work_TAZ9_0",
+            "type": "Work",
+            "x": 33.2,
+            "y": -19.6,
+            "edge_id": "gneE13",
+            "taz_id": "TAZ9"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ5_1",
+            "type": "Work",
+            "x": 126.80000000000001,
+            "y": -45.16,
+            "edge_id": "gneE20",
+            "taz_id": "TAZ5"
+          },
+          "depart_time": "2025-05-20T10:44:00",
+          "latest_arrival_time": "2025-05-20T11:21:02",
+          "distance_km": 21.037119999999998
+        },
+        {
+          "trip_id": "agent_16_GIG_WORKER_INSENSITIVE_CALM_t_3",
+          "origin_loc": {
+            "id": "Other_TAZ5_1",
+            "type": "Work",
+            "x": 126.80000000000001,
+            "y": -45.16,
+            "edge_id": "gneE20",
+            "taz_id": "TAZ5"
+          },
+          "dest_loc": {
+            "id": "Other_TAZ7_0",
+            "type": "Work",
+            "x": -73.19999999999999,
+            "y": 39.6,
+            "edge_id": "gneE12",
+            "taz_id": "TAZ7"
+          },
+          "depart_time": "2025-05-20T11:26:00",
+          "latest_arrival_time": "2025-05-20T11:57:02",
+          "distance_km": 16.07256
+        },
+        {
+          "trip_id": "agent_16_GIG_WORKER_INSENSITIVE_CALM_t_4",
+          "origin_loc": {
+            "id": "Other_TAZ7_0",
+            "type": "Work",
+            "x": -73.19999999999999,
+            "y": 39.6,
+            "edge_id": "gneE12",
+            "taz_id": "TAZ7"
+          },
+          "dest_loc": {
+            "id": "Relax_TAZ12_0",
+            "type": "Work",
+            "x": 141.49,
+            "y": 133.98000000000002,
+            "edge_id": "gneE16",
+            "taz_id": "TAZ12"
+          },
+          "depart_time": "2025-05-20T14:14:00",
+          "latest_arrival_time": "2025-05-20T14:51:02",
+          "distance_km": 21.08023
+        },
+        {
+          "trip_id": "agent_16_GIG_WORKER_INSENSITIVE_CALM_t_5",
+          "origin_loc": {
+            "id": "Relax_TAZ12_0",
+            "type": "Work",
+            "x": 141.49,
+            "y": 133.98000000000002,
+            "edge_id": "gneE16",
+            "taz_id": "TAZ12"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ1_2",
+            "type": "Work",
+            "x": 119.6,
+            "y": 153.2,
+            "edge_id": "gneE24",
+            "taz_id": "TAZ1"
+          },
+          "depart_time": "2025-05-20T16:17:00",
+          "latest_arrival_time": "2025-05-20T16:38:23",
+          "distance_km": 8.03434
+        },
+        {
+          "trip_id": "agent_16_GIG_WORKER_INSENSITIVE_CALM_t_6",
+          "origin_loc": {
+            "id": "Home_TAZ1_2",
+            "type": "Work",
+            "x": 119.6,
+            "y": 153.2,
+            "edge_id": "gneE24",
+            "taz_id": "TAZ1"
+          },
+          "dest_loc": {
+            "id": "Work_TAZ9_1",
+            "type": "Work",
+            "x": 26.799999999999997,
+            "y": 130.55,
+            "edge_id": "gneE18",
+            "taz_id": "TAZ9"
+          },
+          "depart_time": "2025-05-20T17:52:00",
+          "latest_arrival_time": "2025-05-20T18:10:54",
+          "distance_km": 6.02705
+        },
+        {
+          "trip_id": "agent_16_GIG_WORKER_INSENSITIVE_CALM_t_7",
+          "origin_loc": {
+            "id": "Work_TAZ9_1",
+            "type": "Work",
+            "x": 26.799999999999997,
+            "y": 130.55,
+            "edge_id": "gneE18",
+            "taz_id": "TAZ9"
+          },
+          "dest_loc": {
+            "id": "Home_TAZ8_1",
+            "type": "Home",
+            "x": 26.799999999999997,
+            "y": 39.6,
+            "edge_id": "gneE39",
+            "taz_id": "TAZ8"
+          },
+          "depart_time": "2025-05-20T20:38:00",
+          "latest_arrival_time": "2025-05-20T20:52:04",
+          "distance_km": 2.0259099999999997
+        }
+      ],
+      "initial_soc": 0.3377348258649789,
+      "recharge_cycle": {
+        "reserve_soc": 0.2,
+        "top_soc": 0.4003415648945148
+      }
+    },
+    "mobility_source_id": "NPC_188_GIG_WORKER"
+  }
+]

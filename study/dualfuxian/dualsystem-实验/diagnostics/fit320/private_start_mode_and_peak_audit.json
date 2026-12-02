@@ -1,0 +1,37 @@
+{
+  "scope": "Window defined by WRI's Nanjing interpretation of Figure 11. Primary comparison uses new private vehicle charge starts in the fixed 320-vehicle cohort. The observed slow fraction is WRI's <=10 kW power definition.",
+  "figure11_source": "https://doi.org/10.46830/wrirpt.19.00061",
+  "observed_17_to_20_share": 0.17568942810392307,
+  "observed_17_share": 0.07063894320948239,
+  "observed_10_share": 0.06623897513668836,
+  "figure16_observed_slow_share": 0.819,
+  "cases": {
+    "paired_rules": {
+      "source": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\baseline\\rule\\attempt_1\\results\\20261124_001514_518565\\run_manifest.json",
+      "starts": 71,
+      "slow_session_share": 0.8732394366197183,
+      "evening_17_to_20_share": 0.18309859154929578,
+      "share_at_17": 0.07042253521126761,
+      "share_at_10": 0.09859154929577464,
+      "slow_sessions_at_10": 7
+    },
+    "dual_system": {
+      "source": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\v7\\work_energy_by_access\\attempt_1\\results\\20261124_000622_380053\\run_manifest.json",
+      "starts": 75,
+      "slow_session_share": 0.88,
+      "evening_17_to_20_share": 0.2,
+      "share_at_17": 0.06666666666666667,
+      "share_at_10": 0.09333333333333334,
+      "slow_sessions_at_10": 7
+    },
+    "workplace_timing_pilot": {
+      "source": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\workplace_timing_calibration\\full_runs\\workplace_timing_full\\attempt_1\\results\\20261124_055438_323734\\run_manifest.json",
+      "starts": 78,
+      "slow_session_share": 0.8846153846153846,
+      "evening_17_to_20_share": 0.15384615384615385,
+      "share_at_17": 0.05128205128205128,
+      "share_at_10": 0.08974358974358974,
+      "slow_sessions_at_10": 7
+    }
+  }
+}

@@ -1,0 +1,109 @@
+strategy,seed,hour,calls_per_hour
+Dual-system,42,0,7.5
+Dual-system,42,2,3.5
+Dual-system,42,4,1.0
+Dual-system,42,6,2.5
+Dual-system,42,8,7.0
+Dual-system,42,10,10.0
+Dual-system,42,12,10.0
+Dual-system,42,14,14.0
+Dual-system,42,16,23.5
+Dual-system,42,18,2.5
+Dual-system,42,20,1.5
+Dual-system,42,22,1.5
+Dual-system,123,0,6.0
+Dual-system,123,2,3.0
+Dual-system,123,4,1.0
+Dual-system,123,6,5.5
+Dual-system,123,8,10.0
+Dual-system,123,10,11.5
+Dual-system,123,12,13.0
+Dual-system,123,14,13.5
+Dual-system,123,16,25.0
+Dual-system,123,18,9.0
+Dual-system,123,20,2.0
+Dual-system,123,22,3.0
+Dual-system,456,0,8.0
+Dual-system,456,2,2.0
+Dual-system,456,4,1.5
+Dual-system,456,6,4.5
+Dual-system,456,8,6.0
+Dual-system,456,10,11.0
+Dual-system,456,12,11.0
+Dual-system,456,14,13.5
+Dual-system,456,16,24.0
+Dual-system,456,18,5.0
+Dual-system,456,20,2.5
+Dual-system,456,22,1.0
+Dual-system,789,0,7.0
+Dual-system,789,2,2.5
+Dual-system,789,4,0.5
+Dual-system,789,6,5.0
+Dual-system,789,8,8.0
+Dual-system,789,10,7.5
+Dual-system,789,12,11.0
+Dual-system,789,14,12.0
+Dual-system,789,16,28.5
+Dual-system,789,18,8.5
+Dual-system,789,20,1.5
+Dual-system,789,22,1.5
+Dual-system,1024,0,6.5
+Dual-system,1024,2,4.0
+Dual-system,1024,4,3.0
+Dual-system,1024,6,4.0
+Dual-system,1024,8,8.0
+Dual-system,1024,10,8.0
+Dual-system,1024,12,11.5
+Dual-system,1024,14,13.0
+Dual-system,1024,16,31.5
+Dual-system,1024,18,5.5
+Dual-system,1024,20,1.5
+Dual-system,1024,22,2.0
+Event-triggered LLM,42,0,52.5
+Event-triggered LLM,42,2,82.5
+Event-triggered LLM,42,4,104.0
+Event-triggered LLM,42,6,276.5
+Event-triggered LLM,42,8,533.0
+Event-triggered LLM,42,10,445.5
+Event-triggered LLM,42,12,494.5
+Event-triggered LLM,42,14,365.0
+Event-triggered LLM,42,16,971.5
+Event-triggered LLM,42,18,1003.0
+Event-triggered LLM,42,20,320.5
+Event-triggered LLM,42,22,143.5
+Event-triggered LLM,123,0,64.5
+Event-triggered LLM,123,2,68.0
+Event-triggered LLM,123,4,82.5
+Event-triggered LLM,123,6,322.5
+Event-triggered LLM,123,8,624.5
+Event-triggered LLM,123,10,479.5
+Event-triggered LLM,123,12,615.0
+Event-triggered LLM,123,14,501.5
+Event-triggered LLM,123,16,1014.5
+Event-triggered LLM,123,18,1464.5
+Event-triggered LLM,123,20,338.5
+Event-triggered LLM,123,22,166.0
+Event-triggered LLM,456,0,49.0
+Event-triggered LLM,456,2,62.5
+Event-triggered LLM,456,4,80.0
+Event-triggered LLM,456,6,280.5
+Event-triggered LLM,456,8,508.5
+Event-triggered LLM,456,10,414.5
+Event-triggered LLM,456,12,552.5
+Event-triggered LLM,456,14,431.5
+Event-triggered LLM,456,16,1056.0
+Event-triggered LLM,456,18,1119.0
+Event-triggered LLM,456,20,273.0
+Event-triggered LLM,456,22,108.5
+Event-triggered LLM,789,0,39.5
+Event-triggered LLM,789,2,60.0
+Event-triggered LLM,789,4,87.0
+Event-triggered LLM,789,6,302.5
+Event-triggered LLM,789,8,714.5
+Event-triggered LLM,789,10,535.0
+Event-triggered LLM,789,12,576.0
+Event-triggered LLM,789,14,399.5
+Event-triggered LLM,789,16,1060.0
+Event-triggered LLM,789,18,829.0
+Event-triggered LLM,789,20,258.0
+Event-triggered LLM,789,22,137.5

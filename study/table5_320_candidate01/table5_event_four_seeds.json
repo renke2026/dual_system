@@ -1,0 +1,269 @@
+{
+  "n": 4,
+  "seeds": [
+    42,
+    123,
+    456,
+    789
+  ],
+  "dual_system_seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024
+  ],
+  "event_triggered": [
+    {
+      "seed": 42,
+      "api_attempts": 10175,
+      "successful_calls": 10169,
+      "calls_by_type": {
+        "decision": 9584,
+        "reflection_evolution": 320,
+        "reflection_schedule": 265
+      },
+      "prompt_tokens": 9766246,
+      "completion_tokens": 2150719,
+      "total_tokens": 11916965,
+      "controller_wall_s": 14363.642162899952,
+      "remote_api_cost_usd": 0.0,
+      "grid_steps": 1440,
+      "energy_balance_kwh": {
+        "controlled": -9.094947017729282e-12,
+        "background": 0.0
+      },
+      "model_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\event_table_run\\event_table_seed42\\attempt_1\\results\\20261125_055235_887330\\run_manifest.json",
+      "controller_wall_h": 3.989900600805542
+    },
+    {
+      "seed": 123,
+      "api_attempts": 12068,
+      "successful_calls": 12065,
+      "calls_by_type": {
+        "decision": 11483,
+        "reflection_evolution": 320,
+        "reflection_schedule": 262
+      },
+      "prompt_tokens": 11554727,
+      "completion_tokens": 2552487,
+      "total_tokens": 14107214,
+      "controller_wall_s": 17619.84746800002,
+      "remote_api_cost_usd": 0.0,
+      "grid_steps": 1440,
+      "energy_balance_kwh": {
+        "controlled": -5.275069270282984e-11,
+        "background": 0.0
+      },
+      "model_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\event_table_five_seeds\\event_table_seed123\\attempt_1\\results\\20261125_232806_506476\\run_manifest.json",
+      "controller_wall_h": 4.89440207444445
+    },
+    {
+      "seed": 456,
+      "api_attempts": 10454,
+      "successful_calls": 10454,
+      "calls_by_type": {
+        "decision": 9871,
+        "reflection_evolution": 320,
+        "reflection_schedule": 263
+      },
+      "prompt_tokens": 9994297,
+      "completion_tokens": 2186315,
+      "total_tokens": 12180612,
+      "controller_wall_s": 15229.44553820003,
+      "remote_api_cost_usd": 0.0,
+      "grid_steps": 1440,
+      "energy_balance_kwh": {
+        "controlled": 3.8198777474462986e-11,
+        "background": 0.0
+      },
+      "model_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\event_table_five_seeds\\event_table_seed456\\attempt_1\\results\\20261126_042233_291583\\run_manifest.json",
+      "controller_wall_h": 4.2304015383888975
+    },
+    {
+      "seed": 789,
+      "api_attempts": 10580,
+      "successful_calls": 10580,
+      "calls_by_type": {
+        "decision": 9997,
+        "reflection_evolution": 320,
+        "reflection_schedule": 263
+      },
+      "prompt_tokens": 10276100,
+      "completion_tokens": 2229277,
+      "total_tokens": 12505377,
+      "controller_wall_s": 15570.627871499979,
+      "remote_api_cost_usd": 0.0,
+      "grid_steps": 1440,
+      "energy_balance_kwh": {
+        "controlled": 9.276845958083868e-11,
+        "background": 0.0
+      },
+      "model_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\event_table_five_seeds\\event_table_seed789\\attempt_1\\results\\20261126_083700_042035\\run_manifest.json",
+      "controller_wall_h": 4.325174408749994
+    }
+  ],
+  "event_triggered_mean_and_sample_sd": {
+    "api_attempts": {
+      "mean": 10819.25,
+      "sample_sd": 849.525897192075
+    },
+    "prompt_tokens": {
+      "mean": 10397842.5,
+      "sample_sd": 798950.5808723925
+    },
+    "completion_tokens": {
+      "mean": 2279699.5,
+      "sample_sd": 184672.75821752017
+    },
+    "total_tokens": {
+      "mean": 12677542,
+      "sample_sd": 983025.8749795619
+    },
+    "controller_wall_h": {
+      "mean": 4.359969655597221,
+      "sample_sd": 0.38321783267021725
+    },
+    "remote_api_cost_usd": {
+      "mean": 0.0,
+      "sample_sd": 0.0
+    }
+  },
+  "dual_system_mean_and_sample_sd": {
+    "api_attempts": {
+      "mean": 679.2,
+      "sample_sd": 15.514509338035799
+    },
+    "prompt_tokens": {
+      "mean": 542983.6,
+      "sample_sd": 16420.903684024215
+    },
+    "completion_tokens": {
+      "mean": 84002.2,
+      "sample_sd": 4775.004890049852
+    },
+    "total_tokens": {
+      "mean": 626985.8,
+      "sample_sd": 21011.49588201659
+    },
+    "controller_wall_h": {
+      "mean": 0.2729430835277728,
+      "sample_sd": 0.015557385223766205
+    },
+    "remote_api_cost_usd": {
+      "mean": 0.0,
+      "sample_sd": 0.0
+    }
+  },
+  "pure_llm_estimate": {
+    "mode": "extrapolation",
+    "estimated_daily_api_calls": 460800,
+    "estimated_input_tokens": 544144800,
+    "estimated_output_tokens": 89316000,
+    "estimated_total_tokens": 633460800,
+    "estimated_wall_s": 523423.90398983366,
+    "remote_api_cost_usd": 0.0,
+    "source_manifest": "D:\\dual-system1120\\table5_320_candidate01\\pure_probe_retry1\\results\\20261125_005406_016169\\run_manifest.json",
+    "probe_requests": 192,
+    "probe_batches": [
+      {
+        "time": "00:01",
+        "calls": 24,
+        "batch_wall_s": 29.073729399999138,
+        "state_counts": {
+          "IDLE": 24
+        },
+        "prompt_tokens": 32367,
+        "completion_tokens": 4865
+      },
+      {
+        "time": "00:02",
+        "calls": 24,
+        "batch_wall_s": 25.835023499967065,
+        "state_counts": {
+          "IDLE": 11,
+          "DRIVING_TO_CHARGE": 11,
+          "CHARGING": 2
+        },
+        "prompt_tokens": 24392,
+        "completion_tokens": 4633
+      },
+      {
+        "time": "08:30",
+        "calls": 24,
+        "batch_wall_s": 27.321393899968825,
+        "state_counts": {
+          "IDLE": 24
+        },
+        "prompt_tokens": 30953,
+        "completion_tokens": 4524
+      },
+      {
+        "time": "08:31",
+        "calls": 24,
+        "batch_wall_s": 26.85185310000088,
+        "state_counts": {
+          "IDLE": 17,
+          "DRIVING_TO_CHARGE": 5,
+          "CHARGING": 2
+        },
+        "prompt_tokens": 27542,
+        "completion_tokens": 4541
+      },
+      {
+        "time": "13:00",
+        "calls": 24,
+        "batch_wall_s": 26.914527199987788,
+        "state_counts": {
+          "IDLE": 24
+        },
+        "prompt_tokens": 30617,
+        "completion_tokens": 4678
+      },
+      {
+        "time": "13:01",
+        "calls": 24,
+        "batch_wall_s": 26.043532599986065,
+        "state_counts": {
+          "IDLE": 19,
+          "DRIVING_TO_CHARGE": 3,
+          "CHARGING": 2
+        },
+        "prompt_tokens": 28039,
+        "completion_tokens": 4384
+      },
+      {
+        "time": "18:00",
+        "calls": 24,
+        "batch_wall_s": 28.694683599984273,
+        "state_counts": {
+          "IDLE": 21,
+          "DRIVING": 3
+        },
+        "prompt_tokens": 27829,
+        "completion_tokens": 4933
+      },
+      {
+        "time": "18:01",
+        "calls": 24,
+        "batch_wall_s": 27.304059999994934,
+        "state_counts": {
+          "IDLE": 14,
+          "CHARGING": 4,
+          "DRIVING": 2,
+          "DRIVING_TO_CHARGE": 4
+        },
+        "prompt_tokens": 24988,
+        "completion_tokens": 4657
+      }
+    ],
+    "extrapolation_factor": 2400.0,
+    "sampled_model_batch_wall_s": 218.03880329988897,
+    "physical_overhead_wall_s": 130.7760701001389,
+    "actual_request_attempts": 192
+  }
+}

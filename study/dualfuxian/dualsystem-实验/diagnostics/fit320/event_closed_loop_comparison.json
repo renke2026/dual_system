@@ -1,0 +1,372 @@
+{
+  "scope": "A single matched 16-vehicle workday at seed 42. Same duty and inputs, independent local Qwen sampling.",
+  "cohort": [
+    "agent_fleet_COMMUTER_00037",
+    "agent_fleet_COMMUTER_00122",
+    "agent_fleet_COMMUTER_00179",
+    "agent_fleet_COMMUTER_00340",
+    "agent_fleet_COMMUTER_00419",
+    "agent_fleet_COMMUTER_00516",
+    "agent_fleet_COMMUTER_00532",
+    "agent_fleet_COMMUTER_00814",
+    "agent_fleet_GIG_WORKER_00018",
+    "agent_fleet_GIG_WORKER_00036",
+    "agent_fleet_GIG_WORKER_00044",
+    "agent_fleet_GIG_WORKER_00093",
+    "agent_fleet_GIG_WORKER_00102",
+    "agent_fleet_GIG_WORKER_00107",
+    "agent_fleet_GIG_WORKER_00124",
+    "agent_fleet_GIG_WORKER_00155"
+  ],
+  "outcomes": {
+    "standard": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\ev16\\standard\\attempt_1\\results\\20261124_001514_564545\\run_manifest.json",
+      "metric": {
+        "A_hourly_energy_stratified": {
+          "pearson_r": -0.12227047456493832,
+          "mean_abs_hourly_error_pp": 1.7889789232922648,
+          "root_mean_squared_hourly_error_pp": 2.344231842346465,
+          "simulated_peak_hour": 15,
+          "observed_peak_hour": 23,
+          "simulated_00_to_06_share_percent": 26.600995307069695,
+          "observed_00_to_06_share_percent": 25.279354916551757
+        },
+        "A_hourly_energy_unweighted": {
+          "pearson_r": 0.304719254375675,
+          "mean_abs_hourly_error_pp": 1.948059885625078,
+          "root_mean_squared_hourly_error_pp": 2.626577942597026,
+          "simulated_peak_hour": 15,
+          "observed_peak_hour": 23,
+          "simulated_00_to_06_share_percent": 27.382202661896613,
+          "observed_00_to_06_share_percent": 25.279354916551757
+        },
+        "B_private_start": {
+          "pearson_r": 0.33009881601427865,
+          "mean_abs_hourly_error_pp": 4.696126165675594,
+          "root_mean_squared_hourly_error_pp": 5.4084945752790325,
+          "simulated_peak_hour": 7,
+          "observed_peak_hour": 17,
+          "simulated_00_to_06_share_percent": 6.666666666666667,
+          "observed_00_to_06_share_percent": 6.6847587500498875
+        },
+        "B_private_start_n": 15,
+        "C_operating_duration_mae_pp": 22.447405936516493,
+        "C_operating_duration_n": 13,
+        "D_operating_energy_mae_pp": 17.937194069131916,
+        "D_operating_energy_common_support": {
+          "upper_kwh": 60,
+          "simulated_sessions": 13,
+          "observed_sessions": 7055777,
+          "distribution_error": {
+            "mean_abs_share_error_pp": 24.328672039292712,
+            "max_abs_cumulative_error_pp": 48.657344078585425
+          }
+        },
+        "D_operating_energy_n": 13,
+        "E_per_vehicle_arrival_soc_mae_pp": 9.946,
+        "E_per_vehicle_arrival_soc_n": 4,
+        "F_per_vehicle_departure_soc_mean_bias_pp": -4.371250000000004,
+        "G_private_departure_soc_mae_pp": 9.553602466666666,
+        "G_private_departure_soc_complete_n": 15,
+        "G_private_departure_soc_right_censored_n": 0
+      },
+      "hourly_kwh": [
+        22.167166666666656,
+        31.79749999999999,
+        18.29999999999999,
+        18.29999999999999,
+        9.933833333333325,
+        2.574499999999999,
+        8.424833333333336,
+        17.027333333333324,
+        16.263333333333335,
+        8.000166666666662,
+        11.224499999999976,
+        9.3465,
+        16.186666666666657,
+        14.639666666666667,
+        16.055999999999997,
+        41.22000000000001,
+        26.484166666666656,
+        5.791166666666667,
+        5.527499999999989,
+        2.990000000000002,
+        22.90283333333334,
+        34.873,
+        5.775500000000001,
+        10.617166666666664
+      ],
+      "hourly_private_starts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        2,
+        1,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "durations": [
+        5,
+        7,
+        1
+      ],
+      "kwh_counts": [
+        6,
+        3,
+        4,
+        0,
+        0,
+        0
+      ],
+      "total_calls": 620,
+      "wall_s": 1704.1726329000085,
+      "total_output_tokens": 134647,
+      "p50_request_s": 3.14825,
+      "max_requests_per_simulated_minute": 5,
+      "assigned_trip_outcomes": {
+        "planned": 52,
+        "arrived": 52,
+        "on_time": 33,
+        "late_minutes": 2751.5999999999995,
+        "late_by_at_least_hour": 11,
+        "outcome_counts": {
+          "arrived": 52
+        },
+        "unfinished_reasons": {}
+      },
+      "safety": {
+        "scheduled_destination_sessions": 434,
+        "optional_workplace_sessions": 198,
+        "destination_alias_navigations": 6,
+        "charge_targets_cleared": 13,
+        "charging_steps_below_departure_energy": 18,
+        "parking_recharge_dispatches": 58,
+        "parking_recharge_returns": 56,
+        "routine_recharge_dispatches": 35,
+        "charging_routes_blocked": 1,
+        "same_edge_station_entries": 1
+      },
+      "road": {
+        "loaded_legs": 20246,
+        "inserted_legs": 20246,
+        "running_legs": 0,
+        "waiting_legs": 0,
+        "teleports": 0,
+        "collisions": 0,
+        "mean_waiting_s": 224.04,
+        "mean_insertion_delay_s": 1.01
+      },
+      "grid_steps": {
+        "optimal": 1440
+      },
+      "charging_balance": {
+        "controlled": -1.8189894035458565e-11,
+        "background": 0.0
+      }
+    },
+    "compact": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\ev16\\compact\\attempt_1\\results\\20261124_004343_516758\\run_manifest.json",
+      "metric": {
+        "A_hourly_energy_stratified": {
+          "pearson_r": 0.3882697565501081,
+          "mean_abs_hourly_error_pp": 2.5566087543846887,
+          "root_mean_squared_hourly_error_pp": 2.9406780141489706,
+          "simulated_peak_hour": 2,
+          "observed_peak_hour": 23,
+          "simulated_00_to_06_share_percent": 41.638348170071005,
+          "observed_00_to_06_share_percent": 25.279354916551757
+        },
+        "A_hourly_energy_unweighted": {
+          "pearson_r": 0.3012728477873394,
+          "mean_abs_hourly_error_pp": 3.4439132029892305,
+          "root_mean_squared_hourly_error_pp": 4.020615891702928,
+          "simulated_peak_hour": 15,
+          "observed_peak_hour": 23,
+          "simulated_00_to_06_share_percent": 40.55863064008393,
+          "observed_00_to_06_share_percent": 25.279354916551757
+        },
+        "B_private_start": {
+          "pearson_r": 0.14884030715964613,
+          "mean_abs_hourly_error_pp": 5.591917095688497,
+          "root_mean_squared_hourly_error_pp": 6.557459614738635,
+          "simulated_peak_hour": 1,
+          "observed_peak_hour": 17,
+          "simulated_00_to_06_share_percent": 14.285714285714286,
+          "observed_00_to_06_share_percent": 6.6847587500498875
+        },
+        "B_private_start_n": 7,
+        "C_operating_duration_mae_pp": 19.723972069645587,
+        "C_operating_duration_n": 6,
+        "D_operating_energy_mae_pp": 14.397791511433658,
+        "D_operating_energy_common_support": {
+          "upper_kwh": 60,
+          "simulated_sessions": 6,
+          "observed_sessions": 7055777,
+          "distribution_error": {
+            "mean_abs_share_error_pp": 13.805822992043732,
+            "max_abs_cumulative_error_pp": 24.204378908233643
+          }
+        },
+        "D_operating_energy_n": 6,
+        "E_per_vehicle_arrival_soc_mae_pp": 9.6486,
+        "E_per_vehicle_arrival_soc_n": 5,
+        "F_per_vehicle_departure_soc_mean_bias_pp": -5.569999999999997,
+        "G_private_departure_soc_mae_pp": 11.336086,
+        "G_private_departure_soc_complete_n": 6,
+        "G_private_departure_soc_right_censored_n": 1
+      },
+      "hourly_kwh": [
+        22.167166666666656,
+        31.79749999999999,
+        18.29999999999999,
+        18.29999999999999,
+        9.933833333333325,
+        2.574499999999999,
+        2.242500000000001,
+        0.24916666666666668,
+        0.0,
+        0.0,
+        22.218833333333347,
+        0.0,
+        0.0,
+        21.85516666666668,
+        17.728333333333335,
+        37.18566666666667,
+        0.0,
+        0.7474999999999998,
+        3.5943333333333354,
+        5.155166666666668,
+        12.020499999999988,
+        12.169999999999987,
+        4.640666666666668,
+        11.2525
+      ],
+      "hourly_private_starts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "durations": [
+        1,
+        3,
+        2
+      ],
+      "kwh_counts": [
+        1,
+        1,
+        4,
+        0,
+        0,
+        0
+      ],
+      "total_calls": 331,
+      "wall_s": 443.0212016000005,
+      "total_output_tokens": 19339,
+      "p50_request_s": 0.968,
+      "max_requests_per_simulated_minute": 5,
+      "assigned_trip_outcomes": {
+        "planned": 52,
+        "arrived": 52,
+        "on_time": 49,
+        "late_minutes": 315.6333333333333,
+        "late_by_at_least_hour": 1,
+        "outcome_counts": {
+          "arrived": 52
+        },
+        "unfinished_reasons": {}
+      },
+      "safety": {
+        "scheduled_destination_sessions": 435,
+        "optional_workplace_sessions": 198,
+        "parking_recharge_dispatches": 56,
+        "parking_recharge_returns": 54,
+        "routine_recharge_dispatches": 35,
+        "destination_alias_navigations": 5,
+        "charge_targets_cleared": 1,
+        "charging_steps_below_departure_energy": 11
+      },
+      "road": {
+        "loaded_legs": 20167,
+        "inserted_legs": 20167,
+        "running_legs": 0,
+        "waiting_legs": 0,
+        "teleports": 0,
+        "collisions": 0,
+        "mean_waiting_s": 218.03,
+        "mean_insertion_delay_s": 1.02
+      },
+      "grid_steps": {
+        "optimal": 1440
+      },
+      "charging_balance": {
+        "controlled": -2.4556356947869062e-11,
+        "background": 0.0
+      }
+    }
+  },
+  "differences": {
+    "speedup_wall": 3.8467067191034556,
+    "charging_energy_kwh": [
+      376.42333333333323,
+      254.13333333333333
+    ],
+    "private_starts_n": [
+      15,
+      7
+    ],
+    "hourly_energy_share": {
+      "mae_pp": 2.7644988408273603,
+      "max_abs_diff_pp": 7.035739902769043
+    },
+    "private_start_share": {
+      "mae_pp": 3.3333333333333335,
+      "max_abs_diff_pp": 14.285714285714285
+    },
+    "duration_share": {
+      "mae_pp": 17.09401709401709,
+      "max_abs_diff_pp": 25.64102564102564
+    },
+    "session_energy_share": {
+      "mae_pp": 11.965811965811966,
+      "max_abs_diff_pp": 35.89743589743589
+    }
+  }
+}

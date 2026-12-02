@@ -1,0 +1,86 @@
+{
+  "raw": {
+    "n": 48,
+    "raw_errors": {
+      "invalid_json": 28,
+      "invalid_station": 2,
+      "infeasible_action": 14,
+      "invalid_schema": 0
+    },
+    "post_errors": {
+      "invalid_json": 28,
+      "invalid_station": 2,
+      "infeasible_action": 14,
+      "invalid_schema": 0
+    },
+    "raw_flawed": 42,
+    "final_illegal": 42,
+    "truncated_replies": 0,
+    "pydantic_rejections": null,
+    "pydantic_repairs": null,
+    "fsm_intercepts": null
+  },
+  "prompt_masking": {
+    "n": 48,
+    "raw_errors": {
+      "invalid_json": 17,
+      "invalid_station": 0,
+      "infeasible_action": 0,
+      "invalid_schema": 0
+    },
+    "post_errors": {
+      "invalid_json": 17,
+      "invalid_station": 0,
+      "infeasible_action": 0,
+      "invalid_schema": 0
+    },
+    "raw_flawed": 17,
+    "final_illegal": 17,
+    "truncated_replies": 0,
+    "pydantic_rejections": null,
+    "pydantic_repairs": null,
+    "fsm_intercepts": null
+  },
+  "prompt_pydantic": {
+    "n": 48,
+    "raw_errors": {
+      "invalid_json": 17,
+      "invalid_station": 0,
+      "infeasible_action": 0,
+      "invalid_schema": 0
+    },
+    "post_errors": {
+      "invalid_json": 0,
+      "invalid_station": 0,
+      "infeasible_action": 0,
+      "invalid_schema": 0
+    },
+    "raw_flawed": 17,
+    "final_illegal": 0,
+    "truncated_replies": 0,
+    "pydantic_rejections": 0,
+    "pydantic_repairs": 17,
+    "fsm_intercepts": null
+  },
+  "dual_system": {
+    "n": 48,
+    "raw_errors": {
+      "invalid_json": 17,
+      "invalid_station": 0,
+      "infeasible_action": 0,
+      "invalid_schema": 0
+    },
+    "post_errors": {
+      "invalid_json": 0,
+      "invalid_station": 0,
+      "infeasible_action": 0,
+      "invalid_schema": 0
+    },
+    "raw_flawed": 17,
+    "final_illegal": 0,
+    "truncated_replies": 0,
+    "pydantic_rejections": 0,
+    "pydantic_repairs": 17,
+    "fsm_intercepts": 0
+  }
+}

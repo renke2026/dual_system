@@ -1,0 +1,330 @@
+{
+  "scope": "Sensitivity to the composition of this single coupled run, holding observed shares and all logged interactions fixed. Shared stratified vehicle counts preserve pairing, within-vehicle sessions and the eight role/trait counts. Quantiles do not represent uncertainty across simulation days or road-network realizations.",
+  "draws": 20000,
+  "analysis_seed": 20261124,
+  "metric_direction": "Positive is favorable for Pearson B and reductions in MAE C and D.",
+  "cohort_sha256": "28517714d25bf6167824faa140eebc7f0c3d3155f0ec963dab53211f2097da34",
+  "runs": {
+    "full": {
+      "B": {
+        "point": 0.8165341240229514,
+        "sessions": 75,
+        "reference_resampling_quantiles": [
+          0.43832723761923387,
+          0.633901273346348,
+          0.7885481632183595
+        ]
+      },
+      "C": {
+        "point": 2.0151583651370233,
+        "sessions": 46,
+        "reference_resampling_quantiles": [
+          0.7693772802667206,
+          3.6802832495033524,
+          9.404078260641215
+        ]
+      },
+      "D": {
+        "point": 10.774603105636553,
+        "sessions": 46,
+        "reference_resampling_quantiles": [
+          8.350964234498102,
+          10.94951564936469,
+          13.64538331655658
+        ]
+      }
+    },
+    "rule": {
+      "B": {
+        "point": 0.7436368863503965,
+        "sessions": 71,
+        "reference_resampling_quantiles": [
+          0.38752530778967487,
+          0.5817871797508938,
+          0.7464930110435078
+        ]
+      },
+      "C": {
+        "point": 3.238990893317379,
+        "sessions": 45,
+        "reference_resampling_quantiles": [
+          3.1936197045091426,
+          4.459034466302131,
+          10.19055784488433
+        ]
+      },
+      "D": {
+        "point": 10.078131854568277,
+        "sessions": 45,
+        "reference_resampling_quantiles": [
+          8.475749022077167,
+          10.440943645951494,
+          13.597023978592066
+        ]
+      }
+    },
+    "event": {
+      "B": {
+        "point": 0.40899491686682776,
+        "sessions": 177,
+        "reference_resampling_quantiles": [
+          0.3212781910938627,
+          0.3974517915983822,
+          0.47989266255169855
+        ]
+      },
+      "C": {
+        "point": 30.864351309983608,
+        "sessions": 184,
+        "reference_resampling_quantiles": [
+          26.18491136893718,
+          30.84893348698022,
+          35.60125668923729
+        ]
+      },
+      "D": {
+        "point": 19.98391086459485,
+        "sessions": 184,
+        "reference_resampling_quantiles": [
+          17.779977117182842,
+          20.021735358941083,
+          22.09857586815854
+        ]
+      }
+    },
+    "mnl": {
+      "B": {
+        "point": 0.7210297564032093,
+        "sessions": 70,
+        "reference_resampling_quantiles": [
+          0.34326165193757446,
+          0.5464640331533395,
+          0.7237517788668263
+        ]
+      },
+      "C": {
+        "point": 11.806480663043617,
+        "sessions": 24,
+        "reference_resampling_quantiles": [
+          3.193619704509145,
+          11.80648066304362,
+          24.878376087880223
+        ]
+      },
+      "D": {
+        "point": 7.935137686733711,
+        "sessions": 24,
+        "reference_resampling_quantiles": [
+          5.490693242289265,
+          8.728788480384504,
+          13.490693242289266
+        ]
+      }
+    },
+    "distance_aware_full": {
+      "B": {
+        "point": 0.8098180286761748,
+        "sessions": 75,
+        "reference_resampling_quantiles": [
+          0.43256802962056834,
+          0.6290871099786912,
+          0.7859991637171465
+        ]
+      },
+      "C": {
+        "point": 0.47253126913499316,
+        "sessions": 49,
+        "reference_resampling_quantiles": [
+          0.5982890095362926,
+          3.3235429776183216,
+          9.192101578076295
+        ]
+      },
+      "D": {
+        "point": 10.31615885837243,
+        "sessions": 49,
+        "reference_resampling_quantiles": [
+          8.350964234498102,
+          10.476222883982674,
+          13.162735731645753
+        ]
+      }
+    },
+    "work_access_rule": {
+      "B": {
+        "point": 0.683663845534582,
+        "sessions": 68,
+        "reference_resampling_quantiles": [
+          0.2629533322180001,
+          0.5035193763958914,
+          0.7070398502561462
+        ]
+      },
+      "C": {
+        "point": 3.238990893317379,
+        "sessions": 45,
+        "reference_resampling_quantiles": [
+          3.1936197045091426,
+          4.459034466302131,
+          10.19055784488433
+        ]
+      },
+      "D": {
+        "point": 10.078131854568277,
+        "sessions": 45,
+        "reference_resampling_quantiles": [
+          8.475749022077167,
+          10.440943645951494,
+          13.597023978592066
+        ]
+      }
+    }
+  },
+  "paired_differences": {
+    "full_vs_rule": {
+      "B": {
+        "point_benefit": 0.07289723767255496,
+        "cohort_resampling_quantiles": [
+          -0.008585646535384933,
+          0.048331420656731405,
+          0.11994803709567804
+        ],
+        "share_of_resamples_with_benefit": 0.94995
+      },
+      "C": {
+        "point_benefit": 1.2238325281803557,
+        "cohort_resampling_quantiles": [
+          -0.4901960784313717,
+          0.7514091862949015,
+          3.12776729298322
+        ],
+        "share_of_resamples_with_benefit": 0.6613
+      },
+      "D": {
+        "point_benefit": -0.6964712510682762,
+        "cohort_resampling_quantiles": [
+          -2.1479424851482065,
+          -0.31186017390629495,
+          1.341516231156409
+        ],
+        "share_of_resamples_with_benefit": 0.31465
+      }
+    },
+    "full_vs_event": {
+      "B": {
+        "point_benefit": 0.4075392071561237,
+        "cohort_resampling_quantiles": [
+          0.06129773337449916,
+          0.23265195425346713,
+          0.38029232712583133
+        ],
+        "share_of_resamples_with_benefit": 0.9959
+      },
+      "C": {
+        "point_benefit": 28.849192944846585,
+        "cohort_resampling_quantiles": [
+          19.74802719306466,
+          26.83040010808272,
+          32.78098785545277
+        ],
+        "share_of_resamples_with_benefit": 1.0
+      },
+      "D": {
+        "point_benefit": 9.209307758958298,
+        "cohort_resampling_quantiles": [
+          5.618908647958217,
+          9.057545547563087,
+          12.57845478583246
+        ],
+        "share_of_resamples_with_benefit": 1.0
+      }
+    },
+    "full_vs_safe_mnl": {
+      "B": {
+        "point_benefit": 0.09550436761974213,
+        "cohort_resampling_quantiles": [
+          0.003461221225933664,
+          0.08214777163187403,
+          0.18599086276109697
+        ],
+        "share_of_resamples_with_benefit": 0.98035
+      },
+      "C": {
+        "point_benefit": 9.791322297906593,
+        "cohort_resampling_quantiles": [
+          -3.7205502821332987,
+          7.81921016488368,
+          21.20550581263916
+        ],
+        "share_of_resamples_with_benefit": 0.88695
+      },
+      "D": {
+        "point_benefit": -2.839465418902842,
+        "cohort_resampling_quantiles": [
+          -5.7705396432532865,
+          -2.121695603392374,
+          2.9317531817989413
+        ],
+        "share_of_resamples_with_benefit": 0.19855
+      }
+    },
+    "distance_aware_full_vs_original_full": {
+      "B": {
+        "point_benefit": -0.0067160953467766404,
+        "cohort_resampling_quantiles": [
+          -0.05451671698492957,
+          -0.002856253262363717,
+          0.04164332136291365
+        ],
+        "share_of_resamples_with_benefit": 0.40565
+      },
+      "C": {
+        "point_benefit": 1.54262709600203,
+        "cohort_resampling_quantiles": [
+          -3.488441604662287,
+          0.32569725374684433,
+          3.913417195744922
+        ],
+        "share_of_resamples_with_benefit": 0.5724
+      },
+      "D": {
+        "point_benefit": 0.45844424726412214,
+        "cohort_resampling_quantiles": [
+          -0.40916530278232344,
+          0.3703703703703667,
+          1.8204312477907365
+        ],
+        "share_of_resamples_with_benefit": 0.6692
+      }
+    },
+    "work_access_rule_vs_original_rule": {
+      "B": {
+        "point_benefit": -0.05997304081581445,
+        "cohort_resampling_quantiles": [
+          -0.20923518032852262,
+          -0.07434397317425162,
+          0.025427447531928066
+        ],
+        "share_of_resamples_with_benefit": 0.07625
+      },
+      "C": {
+        "point_benefit": -0.0,
+        "cohort_resampling_quantiles": [
+          -0.0,
+          -0.0,
+          0.0
+        ],
+        "share_of_resamples_with_benefit": 0.0
+      },
+      "D": {
+        "point_benefit": -0.0,
+        "cohort_resampling_quantiles": [
+          -0.0,
+          -0.0,
+          0.0
+        ],
+        "share_of_resamples_with_benefit": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "model": "Llama-3.1-8B-Instruct",
+  "gguf": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\.cache\\local_models\\Llama-3.1-8B-Instruct.Q4_K_M.gguf",
+  "gguf_size": 4920739232,
+  "gguf_sha256": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c",
+  "precision": "Q4_K_M",
+  "source": "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+  "mirror": "https://modelscope.cn/models/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/resolve/master/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+  "runtime_tag": "b12556"
+}

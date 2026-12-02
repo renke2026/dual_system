@@ -1,0 +1,15 @@
+{
+  "scope": "Event baseline native Qwen timings matched to logged completion token counts with allowance for missing or interleaved rows. Time sums overlap concurrent requests and are not wall-clock shares.",
+  "source": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\event320\\event\\attempt_1\\results\\20261124_012308_350944\\run_manifest.json",
+  "record_count": 8955,
+  "aligned_rows": 8954,
+  "sequence_ratio": 0.9987730061349693,
+  "token_offset": 0,
+  "median_prompt_prefill_ms": 308.1,
+  "median_decode_ms": 3737.98,
+  "summed_prefill_share": 0.08945275511589432,
+  "n_prompt_tokens_evaluated_median_95th": [
+    887.5,
+    1219.0
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "traffic_links": 150,
+  "public_fast_sites": 10,
+  "slow_sites": 130,
+  "buses": 33,
+  "branches": 32,
+  "fast_site_buses": 9,
+  "extent_local_km": [
+    [
+      -2.0273799071392276,
+      -1.55799
+    ],
+    [
+      37.70379,
+      30.72578
+    ]
+  ],
+  "utm_epsg": 32650,
+  "osm_tiles": "nanjing_map_tiles_z12/source.json",
+  "basemap_major_paths": 5454,
+  "basemap_local_paths": 13791
+}

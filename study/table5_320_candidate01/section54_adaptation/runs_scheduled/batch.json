@@ -1,0 +1,28 @@
+{
+  "jobs_sha256": "d8325a6ec826ce9e9a5d6acd2221d913f0cd462b30803abca46c60b57a44cfa3",
+  "jobs": {
+    "full": {
+      "status": "completed",
+      "attempt": 2,
+      "output": "D:\\dual-system1120\\table5_320_candidate01\\section54_adaptation\\runs_scheduled\\full\\attempt_2",
+      "started_at": 1795792031.6665525,
+      "pid": 29076,
+      "exit_code": 0,
+      "finished_at": 1795802589.178317
+    },
+    "daily_reset": {
+      "status": "completed",
+      "attempt": 2,
+      "output": "D:\\dual-system1120\\table5_320_candidate01\\section54_adaptation\\runs_scheduled\\daily_reset\\attempt_2",
+      "started_at": 1795802589.1847286,
+      "pid": 41844,
+      "exit_code": 0,
+      "finished_at": 1795810454.7174563,
+      "warmup_from": "D:\\dual-system1120\\table5_320_candidate01\\section54_adaptation\\runs_scheduled\\full\\attempt_2\\results\\20261127_230716_051675"
+    }
+  },
+  "coordinator_pid": null,
+  "api_budget": 4,
+  "effective_api_budget": 4,
+  "precision": "Q4_K_M"
+}

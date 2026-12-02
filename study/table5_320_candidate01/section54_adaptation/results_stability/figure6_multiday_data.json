@@ -1,0 +1,5024 @@
+{
+  "seed": 42,
+  "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "vehicles": 320,
+  "arm_manifests": {
+    "full": {
+      "path": "D:\\dual-system1120\\table5_320_candidate01\\section54_adaptation\\runs_scheduled\\full\\attempt_2\\results\\20261127_230716_051675\\run_manifest.json",
+      "sha256": "e733fe866411e5f8d3c450b7a4c622a903d2b62f762bafa11a28d6a70c116bf0",
+      "wall_seconds": 10523.797271399992,
+      "local_replies": 4980,
+      "shared_replies": 0,
+      "outcomes_of_raw_validation": {
+        "invalid_schema": 26
+      },
+      "solver_steps": 14400
+    },
+    "daily_reset": {
+      "path": "D:\\dual-system1120\\table5_320_candidate01\\section54_adaptation\\runs_scheduled\\daily_reset\\attempt_2\\results\\20261128_020314_262100\\run_manifest.json",
+      "sha256": "9f4814437f98a0cc8f6654be680bebc63665bf1503bea87149b5132a996be8ac",
+      "wall_seconds": 7830.999108099961,
+      "local_replies": 1521,
+      "shared_replies": 170,
+      "outcomes_of_raw_validation": {
+        "invalid_schema": 6
+      },
+      "solver_steps": 14400
+    }
+  },
+  "protocol_sha256": "e41566a9572c5f289f53fbc52fedb76c31dc36e2250a06b41d590ceabbfea51e",
+  "early": [
+    2,
+    3,
+    4
+  ],
+  "late": [
+    8,
+    9,
+    10
+  ],
+  "strategy": {
+    "daily_switches": [
+      236,
+      2,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "end_categories": {
+      "COST_MINIMIZER": 122,
+      "RANGE_PROTECTOR": 117,
+      "CONVENIENCE_FIRST": 81
+    },
+    "all": {
+      "vehicles": 320,
+      "changed_first_night": 236,
+      "changed_first_night_then_held": 234,
+      "same_from_day_2": 315
+    },
+    "COMMUTER": {
+      "vehicles": 163,
+      "changed_first_night": 119,
+      "changed_first_night_then_held": 119,
+      "same_from_day_2": 160
+    },
+    "GIG_WORKER": {
+      "vehicles": 157,
+      "changed_first_night": 117,
+      "changed_first_night_then_held": 115,
+      "same_from_day_2": 155
+    }
+  },
+  "driver_rows": [
+    {
+      "vehicle": "agent_fleet_COMMUTER_00042",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00088",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00092",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00122",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00130",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00165",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00175",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00206",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00211",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00253",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00334",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00364",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00374",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00397",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00402",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00420",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00462",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00485",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00516",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00527",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00534",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00542",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00558",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00560",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00599",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00614",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00618",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00679",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00680",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00721",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00723",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00730",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00748",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00752",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00757",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00797",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00841",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00863",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00884",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00900",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00917",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00921",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00927",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00942",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00001",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00004",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00009",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00011",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00014",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00015",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00018",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00028",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00032",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00036",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00041",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00042",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00049",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00050",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00051",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00060",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00063",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00066",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00070",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00077",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00082",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00084",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00085",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00091",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00094",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00096",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00099",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00100",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00104",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00105",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00114",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00117",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00118",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00119",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00120",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00122",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00127",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00131",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00135",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00142",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST",
+        "CONVENIENCE_FIRST"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00018",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00030",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00053",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00063",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00080",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00098",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00101",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00129",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00152",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00154",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00157",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00171",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00174",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00187",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00188",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00191",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00195",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00209",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00223",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00231",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00232",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00247",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00264",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00310",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00321",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00340",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00346",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00355",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00359",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00371",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00373",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00391",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00393",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00405",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00417",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00422",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00423",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00428",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00433",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00456",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00458",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00467",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00491",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00497",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00532",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00545",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00563",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00575",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00597",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00598",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00633",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00650",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00668",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00684",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00707",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00738",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00742",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00755",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00758",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00788",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00801",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00851",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00874",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00892",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00903",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00905",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00914",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00918",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00952",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00002",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00007",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00010",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00012",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00017",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00021",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00022",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00023",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00024",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00026",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00030",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00031",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00033",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00038",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00043",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00053",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00055",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00059",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00061",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00064",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00065",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00068",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00069",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00076",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00079",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00081",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00083",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00089",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00090",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00092",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00093",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00095",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00097",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00098",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00101",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00102",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00108",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00112",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00116",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00125",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00126",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00128",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00129",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00132",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00134",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00136",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00137",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00139",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00140",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00146",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00147",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00148",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00150",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00151",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00156",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER",
+        "COST_MINIMIZER"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00009",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00037",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00039",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00041",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00045",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00049",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00060",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00113",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00120",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00179",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00202",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00218",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00259",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00260",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00269",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00286",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00290",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00314",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00342",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00348",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00392",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00395",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00410",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00419",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00436",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00444",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00447",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00450",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00479",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00512",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00595",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00611",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00613",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00701",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00702",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00703",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00734",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00735",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00746",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00770",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00778",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00803",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00811",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00814",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00853",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00876",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00901",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00907",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00932",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_COMMUTER_00939",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00003",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00005",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00006",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00008",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00013",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00016",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00019",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00020",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00025",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00027",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00029",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00034",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00035",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00037",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00039",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00040",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00044",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00045",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00046",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00047",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00048",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00052",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00054",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00056",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00057",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00058",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00062",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00067",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00071",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00072",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00073",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00074",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00075",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00078",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00080",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00086",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00087",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00088",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00103",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00106",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00107",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00109",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00110",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00111",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00113",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00115",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00121",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00123",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00124",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00130",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00133",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00138",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00141",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00143",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00144",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00145",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00149",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00152",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00153",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00154",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00155",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00157",
+      "states": [
+        "CONVENIENCE_FIRST",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR",
+        "RANGE_PROTECTOR"
+      ]
+    }
+  ],
+  "preferences": {
+    "price_sensitivity": {
+      "updated": [
+        214,
+        191,
+        192,
+        192,
+        189,
+        190,
+        177,
+        182,
+        185
+      ],
+      "mean_absolute_update": [
+        0.020968750000000008,
+        0.018156250000000013,
+        0.018937500000000017,
+        0.017937500000000016,
+        0.017937500000000016,
+        0.017937500000000012,
+        0.01784375000000001,
+        0.017468750000000012,
+        0.01812500000000001
+      ],
+      "mean_level": [
+        0.5024375000000001,
+        0.49390625000000005,
+        0.4833125,
+        0.4725,
+        0.46224999999999994,
+        0.4543749999999999,
+        0.4454374999999999,
+        0.43490624999999994,
+        0.42518749999999994,
+        0.4152499999999999
+      ],
+      "at_boundary": [
+        4,
+        15,
+        8,
+        7,
+        8,
+        9,
+        11,
+        15,
+        18,
+        20
+      ]
+    },
+    "anxiety": {
+      "updated": [
+        64,
+        42,
+        36,
+        30,
+        34,
+        23,
+        14,
+        10,
+        14
+      ],
+      "mean_absolute_update": [
+        0.009218750000000005,
+        0.006125000000000004,
+        0.005312500000000002,
+        0.00425,
+        0.004656250000000002,
+        0.003187499999999998,
+        0.0020625000000000005,
+        0.0015312499999999994,
+        0.0017812499999999985
+      ],
+      "mean_level": [
+        0.493375,
+        0.50165625,
+        0.50684375,
+        0.51153125,
+        0.5157812500000001,
+        0.520125,
+        0.522375,
+        0.5241250000000001,
+        0.52471875,
+        0.5255625
+      ],
+      "at_boundary": [
+        8,
+        19,
+        23,
+        28,
+        34,
+        45,
+        54,
+        57,
+        58,
+        62
+      ]
+    }
+  },
+  "charging": {
+    "full": {
+      "vehicles": 169,
+      "changed": [
+        43,
+        47,
+        36,
+        27,
+        33,
+        36,
+        41,
+        46,
+        33
+      ],
+      "changed_early_pct": 24.85207100591716,
+      "changed_late_pct": 23.668639053254438,
+      "distinct_changed_late": 63
+    },
+    "daily_reset": {
+      "vehicles": 169,
+      "changed": [
+        40,
+        41,
+        37,
+        34,
+        34,
+        31,
+        37,
+        35,
+        40
+      ],
+      "changed_early_pct": 23.274161735700197,
+      "changed_late_pct": 22.090729783037474,
+      "distinct_changed_late": 57
+    }
+  },
+  "design": "One paired fleet in one fixed repeated workday. The common day-1 charging subgroup and the early/late windows were specified before simulation. Category persistence, preference-update frequency and metered-hour switching are descriptive reanalyses."
+}

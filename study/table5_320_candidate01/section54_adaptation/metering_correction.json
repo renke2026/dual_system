@@ -1,0 +1,19 @@
+{
+  "scope": "Correction to the native nightly accounting before the definitive matched comparison. The registered cohort, seed, endpoints, day windows, and contrasts are unchanged.",
+  "diagnostic_run": "runs/full/attempt_1/results/20261127_155932_608171",
+  "diagnostic_status": "Interrupted after identifying two accounting errors. Excluded from experimental outcomes.",
+  "evidence_on_first_physical_day": {
+    "evaluated_drivers": 320,
+    "selected_session_cost_cny": 3121.62,
+    "sum_of_rounded_costs_in_nightly_memory_cny": 2659.62,
+    "vehicles_with_positive_open_sessions_at_midnight": 56,
+    "already_delivered_open_session_kwh": 665.77,
+    "already_incurred_open_session_cost_cny": 462.01,
+    "old_reference_grid_multiplier": 1.0,
+    "whole_fleet_settled_purchase_price_cny_per_kwh_from_rounded_session_entries": 0.8167454282196278
+  },
+  "accounting": "Meter signed energy and costs on delivery, at the same price used to bill the charging session. Start a separate financial meter each workday without closing ongoing sessions. Compare each driver's purchase price to that day's total purchase cost divided by purchased energy over all charging vehicles. Count exports separately; an all-zero-energy day supplies no observed purchase price.",
+  "definitive_source": "metered_source",
+  "definitive_runs": "runs_metered",
+  "original_protocol": "protocol.json"
+}

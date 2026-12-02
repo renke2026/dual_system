@@ -1,0 +1,675 @@
+{
+  "wheels": {
+    "path": "environment/windows-cp311-wheels.zip",
+    "bytes": 764965221,
+    "sha256": "ef55e6725500fc7057fb7c5f7535346574214908eb38ee0061ac3adbef86c65e",
+    "files": {
+      "aiohappyeyeballs-2.7.1-py3-none-any.whl": {
+        "bytes": 15038,
+        "sha256": "9243213661e29250eb41368e5daa826fc017156c3b8a11440826b2e3ed376472"
+      },
+      "aiohttp-3.14.5-cp311-cp311-win_amd64.whl": {
+        "bytes": 512575,
+        "sha256": "6f275c11d1aa6d4c458e05a68be084efe3c55a113d99e3f46a318098e52948fc"
+      },
+      "aiosignal-1.4.0-py3-none-any.whl": {
+        "bytes": 7490,
+        "sha256": "053243f8b92b990551949e63930a839ff0cf0b0ebbe0597b0f3fb19e1a0fe82e"
+      },
+      "annotated_doc-0.0.7-py3-none-any.whl": {
+        "bytes": 5286,
+        "sha256": "6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6"
+      },
+      "annotated_types-0.8.0-py3-none-any.whl": {
+        "bytes": 13427,
+        "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+      },
+      "anyio-4.16.0-py3-none-any.whl": {
+        "bytes": 134521,
+        "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026"
+      },
+      "asgiref-3.13.0-py3-none-any.whl": {
+        "bytes": 27593,
+        "sha256": "f9596a2434512686473d50f96ff6207fbba49ae1a785dfac614df4aeb085674d"
+      },
+      "attrs-26.1.0-py3-none-any.whl": {
+        "bytes": 67548,
+        "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309"
+      },
+      "backoff-2.2.1-py3-none-any.whl": {
+        "bytes": 15148,
+        "sha256": "63579f9a0628e06278f7e47b7d7d5b6ce20dc65c5e96a6f3ca99a6adca0396e8"
+      },
+      "bcrypt-5.0.0-cp39-abi3-win_amd64.whl": {
+        "bytes": 150912,
+        "sha256": "64ee8434b0da054d830fa8e89e1c8bf30061d539044a39524ff7dec90481e5c2"
+      },
+      "build-1.6.1-py3-none-any.whl": {
+        "bytes": 31179,
+        "sha256": "ecd351a4be9d35a9eaaba244a7687143c9c7d4aea6ac964e7e7ddab20cbcf4e7"
+      },
+      "certifi-2026.10.23-py3-none-any.whl": {
+        "bytes": 135082,
+        "sha256": "e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1"
+      },
+      "cffi-2.1.1-cp311-cp311-win_amd64.whl": {
+        "bytes": 185096,
+        "sha256": "42f6930c31dc7f50732c9ae793c2786c7b6b044195967bbdde40bb9be81c4cc0"
+      },
+      "charset_normalizer-3.5.2-cp311-cp311-win_amd64.whl": {
+        "bytes": 214932,
+        "sha256": "87e50a3e7cb90af586b6c5faf23e302a970415ac73bd7bd90a515a04b427ef96"
+      },
+      "chroma_hnswlib-0.7.6-cp311-cp311-win_amd64.whl": {
+        "bytes": 151888,
+        "sha256": "0540b0ac96e47d0aa39e88ea4714358ae05d64bbe6bf33c52f316c664190a6a3"
+      },
+      "chromadb-0.5.23-py3-none-any.whl": {
+        "bytes": 628347,
+        "sha256": "ffe5bdd7276d12cb682df0d38a13aa37573e6a3678e71889ac45f539ae05ad7e"
+      },
+      "clarabel-0.11.1-cp39-abi3-win_amd64.whl": {
+        "bytes": 887310,
+        "sha256": "557d5148a4377ae1980b65d00605ae870a8f34f95f0f6a41e04aa6d3edf67148"
+      },
+      "click-8.5.1-py3-none-any.whl": {
+        "bytes": 126163,
+        "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
+      },
+      "cloudpickle-3.1.3-py3-none-any.whl": {
+        "bytes": 22399,
+        "sha256": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb"
+      },
+      "colorama-0.4.6-py2.py3-none-any.whl": {
+        "bytes": 25335,
+        "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+      },
+      "contourpy-1.3.3-cp311-cp311-win_amd64.whl": {
+        "bytes": 225234,
+        "sha256": "3519428f6be58431c56581f1694ba8e50626f2dd550af225f82fb5f5814d2a42"
+      },
+      "cryptography-50.0.2-cp311-abi3-win_amd64.whl": {
+        "bytes": 3824692,
+        "sha256": "7afa5a6602a9f29af1f3a2965f831bae7c9d5d597b7cbb716d41ab3b7d89879c"
+      },
+      "cvxpy-1.6.5-cp311-cp311-win_amd64.whl": {
+        "bytes": 1097721,
+        "sha256": "9752baf15c2339c24d4d8bd974563c14f7cc8020a338d31dbcb80149fcbb7971"
+      },
+      "cycler-0.12.1-py3-none-any.whl": {
+        "bytes": 8321,
+        "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30"
+      },
+      "dill-0.4.1-py3-none-any.whl": {
+        "bytes": 120019,
+        "sha256": "1e1ce33e978ae97fcfcff5638477032b801c46c7c65cf717f95fbc2248f79a9d"
+      },
+      "distro-1.9.0-py3-none-any.whl": {
+        "bytes": 20277,
+        "sha256": "7bffd925d65168f85027d8da9af6bddab658135b840670a223589bc0c8ef02b2"
+      },
+      "durationpy-0.11-py3-none-any.whl": {
+        "bytes": 4133,
+        "sha256": "a739fe2b8972c250ff72f8e2c488d18cf25f7b852f49ee76048775d5171df30c"
+      },
+      "eclipse_sumo-1.28.0-py3-none-win_amd64.whl": {
+        "bytes": 158043683,
+        "sha256": "c8c898237d0a98f7f87ae762195a62114baca7b54394a430a06bbfc166145aa8"
+      },
+      "ecos-2.0.14-cp311-cp311-win_amd64.whl": {
+        "bytes": 72199,
+        "sha256": "7495b3031ccc2d4cec72cdb40aed8a2d1fdd734fe40519b7e6047aead5e811cf"
+      },
+      "fastapi-0.165.0-py3-none-any.whl": {
+        "bytes": 159475,
+        "sha256": "896f48462042bb4f162147eb8fac7e858753dc1f486765709baf105d70e4fc5b"
+      },
+      "filelock-4.2.12-py3-none-any.whl": {
+        "bytes": 222442,
+        "sha256": "21decfec02f116ed4c954433cdb31f28c3b346b784543177b6d7059da2702ee9"
+      },
+      "flatbuffers-25.12.19-py2.py3-none-any.whl": {
+        "bytes": 26661,
+        "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4"
+      },
+      "fonttools-4.68.0-cp311-cp311-win_amd64.whl": {
+        "bytes": 1681821,
+        "sha256": "35425bba603cf9d72c9f3c173ea6c98632164f3bdfb1ce1a3dcc928979c6ec6d"
+      },
+      "frozenlist-1.8.0-cp311-cp311-win_amd64.whl": {
+        "bytes": 44064,
+        "sha256": "ac913f8403b36a2c8610bbfd25b8013488533e71e62b4b4adce9c86c8cea905b"
+      },
+      "fsspec-2026.9.0-py3-none-any.whl": {
+        "bytes": 221738,
+        "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f"
+      },
+      "google_auth-2.62.2-py3-none-any.whl": {
+        "bytes": 270150,
+        "sha256": "e9bcdb0679b6a4369ac327c5c59f06d92f7b4cd2624e7100294c14632f55a36b"
+      },
+      "googleapis_common_protos-1.75.0-py3-none-any.whl": {
+        "bytes": 300631,
+        "sha256": "961ed60399c457ceb0ee8f285a84c870aabc9c6a832b9d37bb281b5bebde43ed"
+      },
+      "grpcio-1.85.3-cp311-cp311-win_amd64.whl": {
+        "bytes": 5615323,
+        "sha256": "fd039b47f6ac0bd6744250725fd5753d5c27151bcedc2e800983641f7304ba60"
+      },
+      "grpcio_status-1.71.2-py3-none-any.whl": {
+        "bytes": 14424,
+        "sha256": "803c98cb6a8b7dc6dbb785b1111aed739f241ab5e9da0bba96888aa74704cfd3"
+      },
+      "h11-0.16.0-py3-none-any.whl": {
+        "bytes": 37515,
+        "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+      },
+      "httpcore-1.0.9-py3-none-any.whl": {
+        "bytes": 78784,
+        "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55"
+      },
+      "httplib2-0.32.1-py3-none-any.whl": {
+        "bytes": 92277,
+        "sha256": "82e7a6ab08fcb27879864ddf63dbb529fb032ca336c331cb1597d6dd8b47c92e"
+      },
+      "httptools-0.9.0-cp311-cp311-win_amd64.whl": {
+        "bytes": 92421,
+        "sha256": "c4fa57d3c31889722f64bfa785545a5e603a893b6f29ac1a41bfa830abeaefd5"
+      },
+      "httpx-0.28.1-py3-none-any.whl": {
+        "bytes": 73517,
+        "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad"
+      },
+      "huggingface_hub-0.36.2-py3-none-any.whl": {
+        "bytes": 566395,
+        "sha256": "48f0c8eac16145dfce371e9d2d7772854a4f591bcb56c9cf548accf531d54270"
+      },
+      "idna-3.20-py3-none-any.whl": {
+        "bytes": 69583,
+        "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+      },
+      "importlib_resources-7.1.0-py3-none-any.whl": {
+        "bytes": 37232,
+        "sha256": "1bd7b48b4088eddb2cd16382150bb515af0bd2c70128194392725f82ad2c96a1"
+      },
+      "iniconfig-2.3.1-py3-none-any.whl": {
+        "bytes": 7552,
+        "sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7"
+      },
+      "jinja2-3.1.6-py3-none-any.whl": {
+        "bytes": 134899,
+        "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+      },
+      "jiter-0.19.0-cp311-cp311-win_amd64.whl": {
+        "bytes": 226786,
+        "sha256": "7b9107bb4ec6889f943c948d69cee0f0ef64f5c5a7f6a8a6a6c5f23e8ff5f557"
+      },
+      "joblib-1.6.0-py3-none-any.whl": {
+        "bytes": 306115,
+        "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba"
+      },
+      "kiwisolver-1.5.1-cp311-cp311-win_amd64.whl": {
+        "bytes": 70744,
+        "sha256": "1a7587dc335f2c0f5bd577fd0540bd16c66006bdb60f759a1059f025e6c4f071"
+      },
+      "kubernetes-36.0.3-py2.py3-none-any.whl": {
+        "bytes": 4618066,
+        "sha256": "8fde9241c4b298e6374a069dcf728359b4e72c2fb29489a975ba4e1c047cf10f"
+      },
+      "libsumo-1.28.0-cp311-cp311-win_amd64.whl": {
+        "bytes": 77946852,
+        "sha256": "f3a2ffc1bcbf0b5c0d2a93f8d766e959893259b7e1068e33c7ece81b58a0fb5f"
+      },
+      "markdown_it_py-4.3.0-py3-none-any.whl": {
+        "bytes": 96951,
+        "sha256": "7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa"
+      },
+      "markupsafe-3.0.4-cp311-cp311-win_amd64.whl": {
+        "bytes": 14328,
+        "sha256": "fdb4ca07ab75ffadab4a8b135ad59cdbb3156b99310f3d565370da74a15d6bd3"
+      },
+      "matplotlib-3.10.1-cp311-cp311-win_amd64.whl": {
+        "bytes": 8061281,
+        "sha256": "11b65088c6f3dae784bc72e8d039a2580186285f87448babb9ddb2ad0082993a"
+      },
+      "mdurl-0.1.2-py3-none-any.whl": {
+        "bytes": 9979,
+        "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8"
+      },
+      "mmh3-5.3.1-cp311-cp311-win_amd64.whl": {
+        "bytes": 41702,
+        "sha256": "dbb93d9ce4ce756952329aa4c583c54140f95dabe226f2b6937b17cb1ab4d817"
+      },
+      "monotonic-1.6-py2.py3-none-any.whl": {
+        "bytes": 8154,
+        "sha256": "68687e19a14f11f26d140dd5c86f3dba4bf5df58003000ed467e0e2a69bca96c"
+      },
+      "mpmath-1.3.0-py3-none-any.whl": {
+        "bytes": 536198,
+        "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+      },
+      "multidict-7.2.1-cp311-cp311-win_amd64.whl": {
+        "bytes": 94895,
+        "sha256": "a789e3d27fc5665cc0477f10a35a89383313e4c9cf8b5e6af7ea71f039cdcc0e"
+      },
+      "narwhals-2.29.0-py3-none-any.whl": {
+        "bytes": 501718,
+        "sha256": "1c69b3dc30240f6e848c5a673cafc86affa44184ecce721e25b7194663ad10dc"
+      },
+      "networkx-3.6.1-py3-none-any.whl": {
+        "bytes": 2068504,
+        "sha256": "d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762"
+      },
+      "numpy-1.26.4-cp311-cp311-win_amd64.whl": {
+        "bytes": 15811913,
+        "sha256": "cd25bcecc4974d09257ffcd1f098ee778f7834c3ad767fe5db785be9a4aa9cb2"
+      },
+      "oauthlib-4.0.1-py3-none-any.whl": {
+        "bytes": 161934,
+        "sha256": "498a298876e996301950a5b053d12c31628bb7b895db03666430c69ce182eb61"
+      },
+      "onnxruntime-1.32.0-cp311-cp311-win_amd64.whl": {
+        "bytes": 16695880,
+        "sha256": "d7e0c45cc5f456ad7805e6dd256a7662736cda9c2fd17becae194eb3c2f6df72"
+      },
+      "openai-1.109.1-py3-none-any.whl": {
+        "bytes": 948627,
+        "sha256": "6bcaf57086cf59159b8e27447e4e7dd019db5d29a438072fbd49c290c7e65315"
+      },
+      "opentelemetry_api-1.45.2-py3-none-any.whl": {
+        "bytes": 60335,
+        "sha256": "2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34"
+      },
+      "opentelemetry_exporter_otlp_common-0.66b2-py3-none-any.whl": {
+        "bytes": 12385,
+        "sha256": "ace86efb75489f925f1ef809856ae5f0c7db534e4afdc624530222228b1236a5"
+      },
+      "opentelemetry_exporter_otlp_proto_common-1.45.2-py3-none-any.whl": {
+        "bytes": 15392,
+        "sha256": "af483b24217028892f017096731b794b196b785025d2e6808874720fd0b05a80"
+      },
+      "opentelemetry_exporter_otlp_proto_grpc-1.45.2-py3-none-any.whl": {
+        "bytes": 19490,
+        "sha256": "8a48d60835e90536846bd82de487bfbd81bccb5a1b3d0fb82edeea17db07395c"
+      },
+      "opentelemetry_instrumentation-0.66b2-py3-none-any.whl": {
+        "bytes": 36902,
+        "sha256": "fa9ccfdab147a14af8107d19ef0a7b5015675273c5adced7a1fc38f28b42ec4c"
+      },
+      "opentelemetry_instrumentation_asgi-0.66b2-py3-none-any.whl": {
+        "bytes": 15810,
+        "sha256": "9c5ec36e6b898f18e6b07b5077c2a3bafa9abf69de98e729797b9efa465f8aa3"
+      },
+      "opentelemetry_instrumentation_fastapi-0.66b2-py3-none-any.whl": {
+        "bytes": 14217,
+        "sha256": "401eb9fe58cc86015ac0a6682dcaf1b4bcea32c428969853d02171d6650d1774"
+      },
+      "opentelemetry_proto-1.45.2-py3-none-any.whl": {
+        "bytes": 72484,
+        "sha256": "03a7ca1b43f89fd5b965d5975902bb2515c0c86e2428b456836e9a6149c6235a"
+      },
+      "opentelemetry_sdk-1.45.2-py3-none-any.whl": {
+        "bytes": 141756,
+        "sha256": "ff974ea70ee4f1d51e2ec152db37c2b626c7bf82bb3f7d86114fd8704e7199c6"
+      },
+      "opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl": {
+        "bytes": 206280,
+        "sha256": "4cbe61e5f9275d57ab31708446e7938ef4291ebbe6a7fca6f7a629c5acae87d8"
+      },
+      "opentelemetry_util_http-0.66b2-py3-none-any.whl": {
+        "bytes": 8383,
+        "sha256": "c4bb5d6744e60353bcaa3e325bc529a1515346b51cb4d9c8e5b730579337e06d"
+      },
+      "orjson-3.13.0-cp311-cp311-win_amd64.whl": {
+        "bytes": 121287,
+        "sha256": "a0377d6962fa431c93ecd78fdea771bb62ec545b24ee0c5d4e32acf2260af259"
+      },
+      "osqp-1.1.3-cp311-cp311-win_amd64.whl": {
+        "bytes": 314758,
+        "sha256": "fb3734923e7606d8a5c14e41e1e710352aa6696e9f3f94e770def85d4633abf4"
+      },
+      "overrides-7.7.0-py3-none-any.whl": {
+        "bytes": 17832,
+        "sha256": "c7ed9d062f78b8e4c1a7b70bd8796b35ead4d9f510227ef9c5dc7626c60d7e49"
+      },
+      "packaging-26.3-py3-none-any.whl": {
+        "bytes": 129956,
+        "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+      },
+      "pandas-2.2.3-cp311-cp311-win_amd64.whl": {
+        "bytes": 11617166,
+        "sha256": "3fc6873a41186404dad67245896a6e440baacc92f5b716ccd1bc9ed2995ab2c5"
+      },
+      "pillow-13.0.0-cp311-cp311-win_amd64.whl": {
+        "bytes": 7278471,
+        "sha256": "d7710eb676e9bb68965cb045be0d333b4c0d7f9dfbaa7fbf121385b1588683d3"
+      },
+      "plotly-6.0.1-py3-none-any.whl": {
+        "bytes": 14805757,
+        "sha256": "4714db20fea57a435692c548a4eb4fae454f7daddf15f8d8ba7e1045681d7768"
+      },
+      "pluggy-1.7.0-py3-none-any.whl": {
+        "bytes": 27082,
+        "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec"
+      },
+      "posthog-3.21.0-py2.py3-none-any.whl": {
+        "bytes": 79571,
+        "sha256": "1e07626bb5219369dd36826881fa61711713e8175d3557db4657e64ecb351467"
+      },
+      "propcache-0.5.4-cp311-cp311-win_amd64.whl": {
+        "bytes": 46268,
+        "sha256": "e904d4d01f36bd6e197590be1533c44e06058771e0746dd073a8ebb3ef880858"
+      },
+      "proto_plus-1.28.2-py3-none-any.whl": {
+        "bytes": 50693,
+        "sha256": "b874236fcac2358f601e4330bcb76cb8b89c851303ccf4078408b3d4774d1c52"
+      },
+      "protobuf-5.29.6-cp310-abi3-win_amd64.whl": {
+        "bytes": 435175,
+        "sha256": "7e6ad413275be172f67fdee0f43484b6de5a904cc1c3ea9804cb6fe2ff366eda"
+      },
+      "psutil-6.1.1-cp37-abi3-win_amd64.whl": {
+        "bytes": 254444,
+        "sha256": "f35cfccb065fff93529d2afb4a2e89e363fe63ca1e4a5da22b603a85833c2649"
+      },
+      "pyasn1-0.6.5-py3-none-any.whl": {
+        "bytes": 84807,
+        "sha256": "4017b0fce125096b8573b39c989fdb1a4b19cf761e683398184550fea0e66587"
+      },
+      "pyasn1_modules-0.4.2-py3-none-any.whl": {
+        "bytes": 181259,
+        "sha256": "29253a9207ce32b64c3ac6600edc75368f98473906e8fd1043bd6b5b1de2c14a"
+      },
+      "pycparser-3.12-py3-none-any.whl": {
+        "bytes": 62600,
+        "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+      },
+      "pydantic-2.10.6-py3-none-any.whl": {
+        "bytes": 431696,
+        "sha256": "427d664bf0b8a2b34ff5dd0f5a18df00591adcee7198fbd71981054cef37b584"
+      },
+      "pydantic_core-2.27.2-cp311-cp311-win_amd64.whl": {
+        "bytes": 1982484,
+        "sha256": "08e125dbdc505fa69ca7d9c499639ab6407cfa909214d500897d02afb816e7cc"
+      },
+      "pygments-2.21.0-py3-none-any.whl": {
+        "bytes": 1250147,
+        "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+      },
+      "pyparsing-3.3.3-py3-none-any.whl": {
+        "bytes": 126420,
+        "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4"
+      },
+      "pypika-0.51.1-py2.py3-none-any.whl": {
+        "bytes": 60585,
+        "sha256": "77985b4d7ce71b9905255bf12468cf598349e98837c037541cfc240e528aec46"
+      },
+      "pyproject_hooks-1.3.3-py3-none-any.whl": {
+        "bytes": 10724,
+        "sha256": "5fc53fdac9f7bd63fbcdc868fb5f90b4784d78a53a3d3388cd738b807441a20b"
+      },
+      "pytest-8.3.5-py3-none-any.whl": {
+        "bytes": 343634,
+        "sha256": "c69214aa47deac29fad6c2a4f590b9c4a9fdb16a403176fe154b79c0b4d4d820"
+      },
+      "python_dateutil-4.0.0-py3-none-any.whl": {
+        "bytes": 92853,
+        "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c"
+      },
+      "python_dotenv-1.2.4-py3-none-any.whl": {
+        "bytes": 23266,
+        "sha256": "42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc"
+      },
+      "pytz-2026.6-py2.py3-none-any.whl": {
+        "bytes": 506321,
+        "sha256": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3"
+      },
+      "pyyaml-6.0.3-cp311-cp311-win_amd64.whl": {
+        "bytes": 158763,
+        "sha256": "9f3bfb4965eb874431221a3ff3fdcddc7e74e3b07799e0e84ca4a0f867d449bf"
+      },
+      "regex-2026.11.19-cp311-cp311-win_amd64.whl": {
+        "bytes": 281815,
+        "sha256": "a45335075dd7fe5ea3127a6e0ee7beb95e719a9e0f6a64f5159e270c064b33c2"
+      },
+      "requests-2.34.2-py3-none-any.whl": {
+        "bytes": 73075,
+        "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0"
+      },
+      "requests_oauthlib-2.0.0-py2.py3-none-any.whl": {
+        "bytes": 24179,
+        "sha256": "7dd8a5c40426b779b0868c404bdef9768deccf22749cde15852df527e6269b36"
+      },
+      "rich-15.0.0-py3-none-any.whl": {
+        "bytes": 310654,
+        "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb"
+      },
+      "safetensors-0.8.0-cp310-abi3-win_amd64.whl": {
+        "bytes": 355540,
+        "sha256": "096ec1a98435df7beb08853bb5aa9081a84f23d0adc67ed1a0a10550f608373f"
+      },
+      "scikit_learn-1.9.1-cp311-cp311-win_amd64.whl": {
+        "bytes": 8329877,
+        "sha256": "220fa18152852a5ce29c49e1eaba9d44ec44631cd2e5cf65f5a40eafa5ab3412"
+      },
+      "scipy-1.17.1-cp311-cp311-win_amd64.whl": {
+        "bytes": 36607512,
+        "sha256": "d30e57c72013c2a4fe441c2fcb8e77b14e152ad48b5464858e07e2ad9fbfceff"
+      },
+      "scs-3.3.2-cp311-cp311-win_amd64.whl": {
+        "bytes": 12859059,
+        "sha256": "b56623df907bbb115bf99166becbe44a197c0a2ceab2559b0dd0e663ffacb95e"
+      },
+      "seaborn-0.13.2-py3-none-any.whl": {
+        "bytes": 294914,
+        "sha256": "636f8336facf092165e27924f223d3c62ca560b1f2bb5dff7ab7fad265361987"
+      },
+      "sentence_transformers-3.4.1-py3-none-any.whl": {
+        "bytes": 275896,
+        "sha256": "e026dc6d56801fd83f74ad29a30263f401b4b522165c19386d8bc10dcca805da"
+      },
+      "setuptools-84.2.1-py3-none-any.whl": {
+        "bytes": 876263,
+        "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+      },
+      "shellingham-1.5.4-py2.py3-none-any.whl": {
+        "bytes": 9755,
+        "sha256": "7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686"
+      },
+      "six-1.17.0-py2.py3-none-any.whl": {
+        "bytes": 11050,
+        "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+      },
+      "sniffio-1.3.1-py3-none-any.whl": {
+        "bytes": 10235,
+        "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2"
+      },
+      "starlette-1.10.0-py3-none-any.whl": {
+        "bytes": 80571,
+        "sha256": "478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4"
+      },
+      "sumo_data-1.28.0-py3-none-win_amd64.whl": {
+        "bytes": 116048875,
+        "sha256": "48120c1b0174fe7af69a5711d936fc4d3b6d41f28e48326602d7d6d6b6efcc42"
+      },
+      "sumolib-1.28.0-py2.py3-none-any.whl": {
+        "bytes": 236390,
+        "sha256": "eda134defdcc39b966756cc00828ecbabfc35e0631326971f2fe1dea8acd9239"
+      },
+      "sympy-1.14.0-py3-none-any.whl": {
+        "bytes": 6299353,
+        "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5"
+      },
+      "tenacity-9.2.1-py3-none-any.whl": {
+        "bytes": 32310,
+        "sha256": "9e56f17539296baab7beabb08b92f6ee3d7be92d8be72d763360677c2ad6580e"
+      },
+      "threadpoolctl-3.8.0-py3-none-any.whl": {
+        "bytes": 32091,
+        "sha256": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da"
+      },
+      "tokenizers-0.20.3-cp311-none-win_amd64.whl": {
+        "bytes": 2381616,
+        "sha256": "88301aa0801f225725b6df5dea3d77c80365ff2362ca7e252583f2b4809c4cc0"
+      },
+      "torch-2.7.1+cpu-cp311-cp311-win_amd64.whl": {
+        "bytes": 216031210,
+        "sha256": "7b977eccbc85ae2bd19d6998de7b1f1f4bd3c04eaffd3015deb7934389783399"
+      },
+      "tqdm-4.70.1-py3-none-any.whl": {
+        "bytes": 80199,
+        "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73"
+      },
+      "traci-1.28.0-py2.py3-none-any.whl": {
+        "bytes": 139433,
+        "sha256": "cbc88b5b38b60c0dba4939f9171615a97bd12dd113c5bc7730d76dfe2db73881"
+      },
+      "transformers-4.46.3-py3-none-any.whl": {
+        "bytes": 10034536,
+        "sha256": "a12ef6f52841fd190a3e5602145b542d03507222f2c64ebb7ee92e8788093aef"
+      },
+      "typer-0.29.2-py3-none-any.whl": {
+        "bytes": 121041,
+        "sha256": "f30731f8ca758368b836b3714872e58e395cef8fcaff918c853b1969ed5274e7"
+      },
+      "typing_extensions-4.16.0-py3-none-any.whl": {
+        "bytes": 45571,
+        "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+      },
+      "typing_inspection-0.4.5-py3-none-any.whl": {
+        "bytes": 14874,
+        "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39"
+      },
+      "tzdata-2026.6-py2.py3-none-any.whl": {
+        "bytes": 348210,
+        "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+      },
+      "uritemplate-4.2.0-py3-none-any.whl": {
+        "bytes": 11488,
+        "sha256": "962201ba1c4edcab02e60f9a0d3821e82dfc5d2d6662a21abd533879bdb8a686"
+      },
+      "urllib3-2.8.0-py3-none-any.whl": {
+        "bytes": 135717,
+        "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+      },
+      "uvicorn-0.54.0-py3-none-any.whl": {
+        "bytes": 87427,
+        "sha256": "505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf"
+      },
+      "uxsim-1.15.1-cp311-cp311-win_amd64.whl": {
+        "bytes": 5809434,
+        "sha256": "ca4413bfaee525b6612fe9b65122d9b4e2126195c3fa4a41e351e6935d9ffd96"
+      },
+      "watchfiles-1.3.0-cp310-abi3-win_amd64.whl": {
+        "bytes": 290643,
+        "sha256": "1acabde19b67e673274e89a04d613b7fb1f122e2c4b8ec9a581e59c149264b61"
+      },
+      "websocket_client-1.9.2-py3-none-any.whl": {
+        "bytes": 95786,
+        "sha256": "e1a673830a9c7bfa47b1cd3d5e4178f4c9651d80a4eab02c9c23a1c3ec6250ce"
+      },
+      "websockets-17.4-cp311-cp311-win_amd64.whl": {
+        "bytes": 219556,
+        "sha256": "e4beaef2f4796558e738e15ca0b8802e35f419a9fa374a978e41706f43c48b26"
+      },
+      "wrapt-2.5.2-cp311-cp311-win_amd64.whl": {
+        "bytes": 106052,
+        "sha256": "04703a2a4eea122c3a6b3af89e72bbbaa20779e5c7199c3d06e3fcb6601bc7d4"
+      },
+      "yarl-1.25.1-cp311-cp311-win_amd64.whl": {
+        "bytes": 102894,
+        "sha256": "d7306dee25b8a0e737363f347362b875094b4dc4e367311470656ae420fdbf8e"
+      }
+    }
+  },
+  "retrieval": {
+    "path": "models/retrieval-models.zip",
+    "bytes": 100564206,
+    "sha256": "c84552c6283c720ea63f07a01af46a06f4294a89023634990909efc49d125cce",
+    "files": {
+      "hub/models--cross-encoder--ms-marco-TinyBERT-L-2-v2/snapshots/81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc/config.json": {
+        "bytes": 787,
+        "sha256": "2144195e107cd7ea61556478e7add12986ebfbc3085f924fc0b90c2410604879"
+      },
+      "hub/models--cross-encoder--ms-marco-TinyBERT-L-2-v2/snapshots/81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc/pytorch_model.bin": {
+        "bytes": 17565609,
+        "sha256": "17110c74b1e615554fa3a9242c36210dd36defe6946e819c2e80872b3508aae9"
+      },
+      "hub/models--cross-encoder--ms-marco-TinyBERT-L-2-v2/snapshots/81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc/special_tokens_map.json": {
+        "bytes": 132,
+        "sha256": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6"
+      },
+      "hub/models--cross-encoder--ms-marco-TinyBERT-L-2-v2/snapshots/81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc/tokenizer.json": {
+        "bytes": 711396,
+        "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+      },
+      "hub/models--cross-encoder--ms-marco-TinyBERT-L-2-v2/snapshots/81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc/tokenizer_config.json": {
+        "bytes": 1330,
+        "sha256": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8"
+      },
+      "hub/models--cross-encoder--ms-marco-TinyBERT-L-2-v2/snapshots/81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc/vocab.txt": {
+        "bytes": 231508,
+        "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling/config.json": {
+        "bytes": 190,
+        "sha256": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23"
+      },
+      "hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md": {
+        "bytes": 10502,
+        "sha256": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0"
+      },
+      "hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json": {
+        "bytes": 612,
+        "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41"
+      },
+      "hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json": {
+        "bytes": 116,
+        "sha256": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3"
+      },
+      "hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/model.safetensors": {
+        "bytes": 90868376,
+        "sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+      },
+      "hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json": {
+        "bytes": 349,
+        "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+      },
+      "hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json": {
+        "bytes": 53,
+        "sha256": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7"
+      },
+      "hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/special_tokens_map.json": {
+        "bytes": 112,
+        "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+      },
+      "hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json": {
+        "bytes": 466247,
+        "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+      },
+      "hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json": {
+        "bytes": 350,
+        "sha256": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b"
+      },
+      "hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/vocab.txt": {
+        "bytes": 231508,
+        "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      }
+    }
+  },
+  "taxi": {
+    "path": "data/nanjing-taxi-2019.zip",
+    "bytes": 238129400,
+    "sha256": "da6ecd5fd545ad13e24c10702c1bece750be36951285edd98e5de7190a4e69ba",
+    "files": {
+      "nanjing_taxis_2019-10-17.csv": {
+        "bytes": 468247494,
+        "sha256": "ccd75f4c50e43140e6b62312756f49fc221fbc68b72601d26064bb9e592df2bd"
+      },
+      "nanjing_taxis_2019-10-18.csv": {
+        "bytes": 464487366,
+        "sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2"
+      }
+    }
+  }
+}

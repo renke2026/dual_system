@@ -1,0 +1,45 @@
+{
+  "scope": "37-node SUMO joint simulation, seed 42 only, all 320 assigned EVs, ten complete workdays per arm. Every scheduled trip departure, origin, destination, deadline and the prescribed opening SoC is identical across both arms and days. Experienced departure, driving, recharging, queues and arrivals remain endogenous.",
+  "source": "scheduled_source; exact same seven candidate-01 case input files and local Qwen weights. Billed overnight energy is retained in learning feedback.",
+  "contrasts": "Full carries episodes, distilled rules, energy strategy, price anchor and preference changes. Daily reset begins each morning with original preferences and a clean memory partition while retaining the same within-day dual-system. Both arms honor the same activity timetable. There is no feasible overnight timetable change in this study.",
+  "primary_evaluation_days": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "early_adjacent_day_transitions": [
+    2,
+    3,
+    4
+  ],
+  "late_adjacent_day_transitions": [
+    8,
+    9,
+    10
+  ],
+  "closing_battery_cny_per_kwh": 0.6706,
+  "metric_definitions": {
+    "hourly_energy": "Sum over all 320 assigned vehicle minute meters (kW/60); per-car kWh per hour. Includes zero charge.",
+    "within_driver_daily_change": "For each driver, mean over 24 hours of absolute differences in hourly charging energy against the preceding day (kWh per car-hour). Report all, share with positive metered energy, and the subset with positive energy on the common day 1.",
+    "cost": "Session metered cost including the observed part of open sessions + fixed reference tariff times (prescribed opening battery minus actual closing battery) in kWh, all assigned drivers. Zero-energy days retained.",
+    "timeliness": "Count of all preassigned trips arriving by their original latest arrival time, divided by all preassigned trips. Missed or unfinished trips count in denominator.",
+    "heterogeneity": "For each of all 320 drivers, average full-minus-reset adjusted cost across days 8–10. Report by occupation and with one-fen financial reporting precision for improved/tied/worsened counts."
+  },
+  "scope_of_claim": "Charging responses to experience, performance and finite-horizon persistence on the fixed repeated workday. All assigned drivers and the pre-existing day-one charging subgroup are reported. No inference of universal convergence.",
+  "jobs_sha256": "b4414cebb394bd29fd45806673f5dd8f8c1b0777bfc91908d30879d4957680dc",
+  "previous_registration_sha256": "f15d4050564180110882ea90fc27b50a9bba9c935f435c5b9e13b62a7ab7f6d5",
+  "registered_localtime": "2026-11-27T22:07:28+08:00",
+  "registration_reason": "The first complete pair showed a cumulative schedule error before any fixed-timetable rerun. By day 10, 665 of 1015 scheduled legs left earlier on paper (186.743842 minutes earlier on average across all assigned legs, maximum 915 minutes). The fleet source contains a single departure and latest arrival per leg, no observed activity-flexibility windows. Fix the exogenous timetable rather than invent permitted shifts. Preserve the original runs and outcomes for diagnosis.",
+  "diagnostic": {
+    "run_directory": "runs_metered",
+    "results": "results/summary.json",
+    "summary_sha256": "d26420fe1910b86760931d7444b4dac9f4dd41f243dd37162342ddd8f3170c87",
+    "source": "metered_source"
+  }
+}

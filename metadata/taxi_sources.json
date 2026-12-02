@@ -1,0 +1,10 @@
+{
+  "nanjing_taxis_2019-10-17.csv": {
+    "bytes": 468247494,
+    "sha256": "ccd75f4c50e43140e6b62312756f49fc221fbc68b72601d26064bb9e592df2bd"
+  },
+  "nanjing_taxis_2019-10-18.csv": {
+    "bytes": 464487366,
+    "sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2"
+  }
+}

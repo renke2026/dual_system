@@ -1,0 +1,212 @@
+{
+  "seed": 42,
+  "calibration_seed": 42,
+  "reference": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed42\\attempt_1\\results\\20261124_232332_438609\\run_manifest.json",
+  "nominal_exposure_source": "D:\\dual-system1120\\table5_320_candidate01\\table7_components\\rule_runs\\system1_only_seed42\\attempt_1\\results\\20261125_150220_371501\\run_manifest.json",
+  "variants": {
+    "full_day2": "Full Model (Ours)",
+    "no_retrieval": "No Memory (no retrieval)",
+    "no_negative_bias": "No Neg.-Utility Bias",
+    "fixed_personality": "Fixed Personality (no evolution)",
+    "no_distillation": "No Reflection (memory w/o distillation)",
+    "system1_only": "System 1 Only (Pure-Rule)"
+  },
+  "archive_sha256": {
+    "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed123\\attempt_1\\results\\20261124_233927_939307\\run_manifest.json": "ecbe84c4294e8427e116568260100b53a00be4558c85dbace589259bd096e3f7",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_components\\rule_runs\\system1_only_seed42\\attempt_1\\results\\20261125_150220_371501\\run_manifest.json": "41a3030b7693437f2e218dc227e82d5fc586894f904c6b806b9fe34108c678e0",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_components\\rule_runs\\system1_only_seed42\\attempt_1\\results\\20261125_150220_371501\\charging_events.csv": "a8edf823af42c242aabbd3f9a60105734cbddc8fdccc131e6e7c102984713c33",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_recurrent\\run.py": "d0490b584d1c815a8f24f162eaea658303ade26a357c9b49f73d6610122963d2",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_recurrent\\observations.py": "a363022e83ca5f2765f0d49226d1971e3c002c47d69ba374668a8e5bd4c31b2a",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_recurrent\\summary.py": "6049e37a78157a901c205a8e5143cdb0fd24d86004796cfa6337ef5bae74555b",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_recurrent\\protocol.json": "adbbc99721e86febf68214220dd37679c38c7b3235159dd6be4537c80311489e",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\protocol.json": "0e88166bedd2d152fdded8d1ecd4eda7342459fcbc4e3120003faf6e7d5a0263",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\run.py": "18f164b0e00495eee9d0dcb573bf9d781af4eea1ba112508b55324a606fe409c",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\observations.py": "8206ed343be522a821ada6b0666cab1854f60c25d987035a250d40ccb2daa5a8",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\summary.py": "11228bc5ccd00fe94d6b549b6114e30ce32a0444c2122aa44fae7dd25d99a211",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\runs\\training\\attempt_1\\results\\20261125_183121_989202\\run_manifest.json": "bb029827d52198d03d2cbc7d7c9af2cd7de27bc1b7e760394844ad14825b91d8",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\runs\\training\\attempt_1\\results\\20261125_183121_989202\\api_replies.jsonl": "e935cd93eff2efbe87e0b6edc5e428332d06b97f22cf885b2733d4ca58440365",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\runs\\training\\attempt_1\\results\\20261125_183121_989202\\memory_identities.jsonl": "f156b8e009696fa99765d920ab5bb50adc24c7390c8a11900994a84e0a14e222",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\runs\\training\\attempt_1\\results\\20261125_183121_989202\\raw_memories.csv": "530df3132c5fe556af263cd861341b37e58b48558f412739bc6103d3dca0d203",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\protocol.json": "af30291d9eeafe59a4fdf789c300a10f3bb6a3a2f2cc2b1b8053399d6a69e3d5",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\observations.py": "6fb54b73a7cb4686ecd6465964b52bbf80d9743444f60022cd14c104c67c3513",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\run.py": "0d9c345b03b013cd187b1240e562faa3f73f6ae817b7b6ff73f2aaa1e0d16dc0",
+    "D:\\dual-system1120\\table5_320_candidate01\\table5_data.json": "86468ff465021d61d1a2306dbbfb26ecd7ea6e08c109246a2e5a50cdfde99c53",
+    "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline_seeds\\run.py": "2ff09d059f4c53818a83ecdb1541a8a06845467984537dce8968e152a3a6bbd7",
+    "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed42\\attempt_1\\results\\20261124_232332_438609\\run_manifest.json": "de8df4967f8a40f10fe96e0b031ac126eacbb8bcb3fa4fe26fa52dbe72f4c8e6"
+  },
+  "policy_vehicles": [
+    "agent_fleet_COMMUTER_00086",
+    "agent_fleet_COMMUTER_00173",
+    "agent_fleet_COMMUTER_00189",
+    "agent_fleet_COMMUTER_00332",
+    "agent_fleet_COMMUTER_00426",
+    "agent_fleet_COMMUTER_00468",
+    "agent_fleet_COMMUTER_00471",
+    "agent_fleet_COMMUTER_00541",
+    "agent_fleet_COMMUTER_00648",
+    "agent_fleet_COMMUTER_00720",
+    "agent_fleet_COMMUTER_00805",
+    "agent_fleet_COMMUTER_00811",
+    "agent_fleet_COMMUTER_00819",
+    "agent_fleet_COMMUTER_00907",
+    "agent_fleet_GIG_WORKER_00015",
+    "agent_fleet_GIG_WORKER_00016",
+    "agent_fleet_GIG_WORKER_00017",
+    "agent_fleet_GIG_WORKER_00048",
+    "agent_fleet_GIG_WORKER_00057",
+    "agent_fleet_GIG_WORKER_00069",
+    "agent_fleet_GIG_WORKER_00087",
+    "agent_fleet_GIG_WORKER_00096",
+    "agent_fleet_GIG_WORKER_00102",
+    "agent_fleet_GIG_WORKER_00124",
+    "agent_fleet_GIG_WORKER_00136",
+    "agent_fleet_GIG_WORKER_00138"
+  ],
+  "planned_trips": 84,
+  "interruptions": [
+    {
+      "station": "CS8",
+      "start_minute": 150,
+      "end_minute": 210,
+      "nominal_occupied_connector_minutes": 120,
+      "nominal_overlap_vehicle_ids": [
+        "agent_fleet_GIG_WORKER_00069",
+        "agent_fleet_GIG_WORKER_00096"
+      ]
+    },
+    {
+      "station": "CS1",
+      "start_minute": 30,
+      "end_minute": 90,
+      "nominal_occupied_connector_minutes": 163,
+      "nominal_overlap_vehicle_ids": [
+        "agent_fleet_GIG_WORKER_00057",
+        "agent_fleet_GIG_WORKER_00087",
+        "agent_fleet_GIG_WORKER_00138"
+      ]
+    },
+    {
+      "station": "CS10",
+      "start_minute": 915,
+      "end_minute": 975,
+      "nominal_occupied_connector_minutes": 126,
+      "nominal_overlap_vehicle_ids": [
+        "agent_fleet_COMMUTER_00468",
+        "agent_fleet_GIG_WORKER_00017",
+        "agent_fleet_GIG_WORKER_00124"
+      ]
+    },
+    {
+      "station": "CS7",
+      "start_minute": 525,
+      "end_minute": 585,
+      "nominal_occupied_connector_minutes": 97,
+      "nominal_overlap_vehicle_ids": [
+        "agent_fleet_COMMUTER_00720",
+        "agent_fleet_GIG_WORKER_00136"
+      ]
+    },
+    {
+      "station": "CS6",
+      "start_minute": 690,
+      "end_minute": 750,
+      "nominal_occupied_connector_minutes": 155,
+      "nominal_overlap_vehicle_ids": [
+        "agent_fleet_COMMUTER_00086",
+        "agent_fleet_COMMUTER_00332",
+        "agent_fleet_COMMUTER_00471",
+        "agent_fleet_COMMUTER_00907"
+      ]
+    },
+    {
+      "station": "CS9",
+      "start_minute": 1005,
+      "end_minute": 1065,
+      "nominal_occupied_connector_minutes": 78,
+      "nominal_overlap_vehicle_ids": [
+        "agent_fleet_COMMUTER_00426",
+        "agent_fleet_COMMUTER_00819",
+        "agent_fleet_GIG_WORKER_00016"
+      ]
+    },
+    {
+      "station": "CS3",
+      "start_minute": 885,
+      "end_minute": 945,
+      "nominal_occupied_connector_minutes": 128,
+      "nominal_overlap_vehicle_ids": [
+        "agent_fleet_COMMUTER_00189",
+        "agent_fleet_GIG_WORKER_00048",
+        "agent_fleet_GIG_WORKER_00102"
+      ]
+    },
+    {
+      "station": "CS5",
+      "start_minute": 1245,
+      "end_minute": 1305,
+      "nominal_occupied_connector_minutes": 100,
+      "nominal_overlap_vehicle_ids": [
+        "agent_fleet_COMMUTER_00173",
+        "agent_fleet_GIG_WORKER_00015"
+      ]
+    },
+    {
+      "station": "CS2",
+      "start_minute": 1035,
+      "end_minute": 1095,
+      "nominal_occupied_connector_minutes": 78,
+      "nominal_overlap_vehicle_ids": [
+        "agent_fleet_COMMUTER_00541",
+        "agent_fleet_COMMUTER_00648",
+        "agent_fleet_COMMUTER_00811"
+      ]
+    },
+    {
+      "station": "CS4",
+      "start_minute": 600,
+      "end_minute": 660,
+      "nominal_occupied_connector_minutes": 36,
+      "nominal_overlap_vehicle_ids": [
+        "agent_fleet_COMMUTER_00805"
+      ]
+    }
+  ],
+  "power_fraction": 0.0,
+  "durations": {
+    "history_days": 1,
+    "evaluation_days": 1,
+    "controller_steps_per_day": 1440
+  },
+  "closing_battery_cny_per_kwh": 0.6706,
+  "critical_lateness_minutes": 30,
+  "primary_scores": {
+    "critical_miss_pct": "Trip is more than 30 minutes late on the original deadline or does not arrive by 24:00.",
+    "mean_lateness_min": "Positive arrival lateness over arrived original trips, with non-arrivals reported separately.",
+    "normalized_charging_cost_cny_per_driver": "Metered spending plus the opening minus terminal battery stock at the minimum public fast-charge base tariff, per vehicle."
+  },
+  "revision": {
+    "purpose": "Paired rerun of the recurring interruption case after correcting observation and reflection inputs",
+    "billing": "Energy-weighted concurrent tariffs for open public fast chargers or the vehicle’s permitted powered slow connectors",
+    "eta": "Nominal anchored route time plus positive live step delay along that same route",
+    "rules": "Reference to an observed adverse episode and a scenario-conditional lesson",
+    "fixed": [
+      "vehicles",
+      "seed",
+      "interruption schedule",
+      "metrics",
+      "evaluation horizon"
+    ]
+  },
+  "deadline_revision": {
+    "activation_day": 2,
+    "proposal": "Check energy and the existing full-target timing criterion for optional detours; retain safe partial and rescue options when needed. Supply the prior elapsed no-delivery visits already retrieved by the policy to the same decision prompt.",
+    "fixed": [
+      "seed",
+      "vehicles",
+      "prices",
+      "interruptions",
+      "primary metrics",
+      "common first day"
+    ]
+  }
+}

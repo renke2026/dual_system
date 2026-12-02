@@ -1,0 +1,863 @@
+{
+  "outcomes": {
+    "full": {
+      "vehicle_days": 2880,
+      "scheduled": 9135,
+      "completed": 9135,
+      "on_time": 8890,
+      "on_time_pct": 97.31800766283524,
+      "adjusted_cost": 8.157716205442002,
+      "paid": 9.626371527777776,
+      "mean_energy_kwh": 10.90533136574074,
+      "active_vehicle_days": 1526,
+      "distinct_charging_drivers": 170
+    },
+    "daily_reset": {
+      "vehicle_days": 2880,
+      "scheduled": 9135,
+      "completed": 9135,
+      "on_time": 8926,
+      "on_time_pct": 97.71209633278599,
+      "adjusted_cost": 8.21408599376344,
+      "paid": 9.759517361111111,
+      "mean_energy_kwh": 11.033868807870368,
+      "active_vehicle_days": 1529,
+      "distinct_charging_drivers": 170
+    }
+  },
+  "late_cost": {
+    "all": {
+      "n": 320,
+      "mean": 0.08727458908048853,
+      "median": 0.0,
+      "q25": -1.5765166949677223e-14,
+      "q75": 1.1028215377943223e-14,
+      "counts": {
+        "lower": 57,
+        "same": 208,
+        "higher": 55
+      }
+    },
+    "COMMUTER": {
+      "n": 163,
+      "mean": 0.09375852257888767,
+      "median": -4.070817756958907e-16,
+      "q25": -1.3433698597964394e-14,
+      "q75": 8.289665250534503e-15,
+      "counts": {
+        "lower": 20,
+        "same": 118,
+        "higher": 25
+      }
+    },
+    "GIG_WORKER": {
+      "n": 157,
+      "mean": 0.08054286194520789,
+      "median": 0.0,
+      "q25": -1.6283271027835628e-14,
+      "q75": 1.2434497875801753e-14,
+      "counts": {
+        "lower": 37,
+        "same": 90,
+        "higher": 30
+      }
+    }
+  },
+  "stability": {
+    "full_all": {
+      "n": 320,
+      "early_mean": 0.19511329571759256,
+      "late_mean": 0.1847682508680555,
+      "early_median": 0.0,
+      "late_median": 0.0,
+      "lower": 53,
+      "higher": 64,
+      "equal": 203
+    },
+    "full_day1_chargers": {
+      "n": 169,
+      "early_mean": 0.369368973263204,
+      "late_mean": 0.3496662420556651,
+      "early_median": 0.01051157407407413,
+      "late_median": 0.01146296296296296,
+      "lower": 53,
+      "higher": 63,
+      "equal": 53
+    },
+    "daily_reset_all": {
+      "n": 320,
+      "early_mean": 0.17778924334490737,
+      "late_mean": 0.18853124999999998,
+      "early_median": 0.0,
+      "late_median": 0.0,
+      "lower": 56,
+      "higher": 56,
+      "equal": 208
+    },
+    "daily_reset_day1_chargers": {
+      "n": 169,
+      "early_mean": 0.3365278736576813,
+      "late_mean": 0.3569059281174665,
+      "early_median": 0.006851851851851838,
+      "late_median": 0.00716435185185185,
+      "lower": 55,
+      "higher": 56,
+      "equal": 58
+    }
+  },
+  "shared_first_day_positive_drivers": 169,
+  "mechanism_diagnostics": {
+    "full": [
+      {
+        "day": 1,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 12,
+        "drivers_with_older_entries_in_buffer": 0
+      },
+      {
+        "day": 2,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 34,
+        "drivers_with_older_entries_in_buffer": 320
+      },
+      {
+        "day": 3,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 31,
+        "drivers_with_older_entries_in_buffer": 320
+      },
+      {
+        "day": 4,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 35,
+        "drivers_with_older_entries_in_buffer": 320
+      },
+      {
+        "day": 5,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 42,
+        "drivers_with_older_entries_in_buffer": 320
+      },
+      {
+        "day": 6,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 54,
+        "drivers_with_older_entries_in_buffer": 320
+      },
+      {
+        "day": 7,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 65,
+        "drivers_with_older_entries_in_buffer": 320
+      },
+      {
+        "day": 8,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 71,
+        "drivers_with_older_entries_in_buffer": 320
+      },
+      {
+        "day": 9,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 75,
+        "drivers_with_older_entries_in_buffer": 320
+      },
+      {
+        "day": 10,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 82,
+        "drivers_with_older_entries_in_buffer": 320
+      }
+    ],
+    "daily_reset": [
+      {
+        "day": 1,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 12,
+        "drivers_with_older_entries_in_buffer": 0
+      },
+      {
+        "day": 2,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 12,
+        "drivers_with_older_entries_in_buffer": 0
+      },
+      {
+        "day": 3,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 12,
+        "drivers_with_older_entries_in_buffer": 0
+      },
+      {
+        "day": 4,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 12,
+        "drivers_with_older_entries_in_buffer": 0
+      },
+      {
+        "day": 5,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 12,
+        "drivers_with_older_entries_in_buffer": 0
+      },
+      {
+        "day": 6,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 12,
+        "drivers_with_older_entries_in_buffer": 0
+      },
+      {
+        "day": 7,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 12,
+        "drivers_with_older_entries_in_buffer": 0
+      },
+      {
+        "day": 8,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 12,
+        "drivers_with_older_entries_in_buffer": 0
+      },
+      {
+        "day": 9,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 12,
+        "drivers_with_older_entries_in_buffer": 0
+      },
+      {
+        "day": 10,
+        "drivers_with_shift": 0,
+        "trips_earlier": 0,
+        "trips_later": 0,
+        "avg_signed_shift_per_planned_trip": 0.0,
+        "avg_abs_shift_per_planned_trip": 0.0,
+        "max_abs_shift_min": 0.0,
+        "drivers_at_either_parameter_bound": 12,
+        "drivers_with_older_entries_in_buffer": 0
+      }
+    ]
+  },
+  "average_energy_difference_by_six_hour_window": {
+    "00–06": 0.0809259259259259,
+    "06–12": -0.07884450231481477,
+    "12–18": -0.15798935185185162,
+    "18–24": 0.02737048611111106
+  },
+  "paired_charging_hours": {
+    "all_vehicle_days": 2880,
+    "both_inactive": 1350,
+    "full_only": 1,
+    "reset_only": 4,
+    "both_active_same_hours": 1149,
+    "both_active_different_hours": 376,
+    "any_changed_vehicle_days": 381,
+    "distinct_drivers_with_any_changed_hours": 85,
+    "distinct_drivers_ever_charging_in_either_arm": 170,
+    "per_day_changed": [
+      50,
+      44,
+      41,
+      40,
+      42,
+      37,
+      45,
+      44,
+      38
+    ],
+    "daily_counts": [
+      {
+        "day": 2,
+        "both_active_different_hours": 49,
+        "full_only": 0,
+        "reset_only": 1
+      },
+      {
+        "day": 3,
+        "both_active_different_hours": 44,
+        "full_only": 0,
+        "reset_only": 0
+      },
+      {
+        "day": 4,
+        "both_active_different_hours": 40,
+        "full_only": 0,
+        "reset_only": 1
+      },
+      {
+        "day": 5,
+        "both_active_different_hours": 40,
+        "full_only": 0,
+        "reset_only": 0
+      },
+      {
+        "day": 6,
+        "both_active_different_hours": 41,
+        "full_only": 1,
+        "reset_only": 0
+      },
+      {
+        "day": 7,
+        "both_active_different_hours": 36,
+        "full_only": 0,
+        "reset_only": 1
+      },
+      {
+        "day": 8,
+        "both_active_different_hours": 44,
+        "full_only": 0,
+        "reset_only": 1
+      },
+      {
+        "day": 9,
+        "both_active_different_hours": 44,
+        "full_only": 0,
+        "reset_only": 0
+      },
+      {
+        "day": 10,
+        "both_active_different_hours": 38,
+        "full_only": 0,
+        "reset_only": 0
+      }
+    ],
+    "within_arm": {
+      "full": {
+        "vehicle_days_with_different_hours": 347,
+        "distinct_drivers": 80,
+        "per_day": [
+          43,
+          48,
+          37,
+          28,
+          33,
+          36,
+          42,
+          47,
+          33
+        ]
+      },
+      "daily_reset": {
+        "vehicle_days_with_different_hours": 332,
+        "distinct_drivers": 73,
+        "per_day": [
+          41,
+          41,
+          37,
+          34,
+          35,
+          32,
+          37,
+          35,
+          40
+        ]
+      }
+    }
+  },
+  "nightly_billing": {
+    "full": {
+      "verified_driver_nights": 3200,
+      "verified_lateness_minutes": 10627,
+      "rounding_error_max_cny": 0.004999999999999893,
+      "with_positive_open_cost": 580,
+      "open_session_cost_cny": 5117.16,
+      "market_cny_per_kwh": [
+        0.8004857503089454,
+        0.8140308297397733,
+        0.8070739114772937,
+        0.793009748555692,
+        0.8098474172220836,
+        0.7980857757256222,
+        0.8063153993718049,
+        0.8060324346785179,
+        0.8203463630714426,
+        0.8181520042223048
+      ]
+    },
+    "daily_reset": {
+      "verified_driver_nights": 3200,
+      "verified_lateness_minutes": 10306,
+      "rounding_error_max_cny": 0.0050000000000000044,
+      "with_positive_open_cost": 579,
+      "open_session_cost_cny": 5166.870000000001,
+      "market_cny_per_kwh": [
+        0.8004857503089454,
+        0.8091007410015548,
+        0.8053585458679594,
+        0.8135132020585046,
+        0.816887019052948,
+        0.7954683289401976,
+        0.807926904253411,
+        0.8102299348913891,
+        0.8051810436061844,
+        0.81707366325529
+      ]
+    }
+  },
+  "exploratory_nightly_evidence": {
+    "full": {
+      "all_interday_nights": {
+        "driver_nights": 2880,
+        "drivers": 320,
+        "recorded_episodes": 1305,
+        "recorded_alerts": 0,
+        "new_rules": 2409,
+        "nights_with_new_rule": 2068,
+        "drivers_with_new_rule": 294,
+        "nights_with_actual_price_sensitivity_change": 1712,
+        "drivers_with_actual_price_sensitivity_change": 235
+      },
+      "night_without_purchase": {
+        "driver_nights": 1355,
+        "drivers": 152,
+        "recorded_episodes": 3,
+        "recorded_alerts": 0,
+        "new_rules": 982,
+        "nights_with_new_rule": 871,
+        "drivers_with_new_rule": 127,
+        "nights_with_actual_price_sensitivity_change": 696,
+        "drivers_with_actual_price_sensitivity_change": 92
+      },
+      "night_without_purchase_or_recorded_episode": {
+        "driver_nights": 1354,
+        "drivers": 151,
+        "recorded_episodes": 0,
+        "recorded_alerts": 0,
+        "new_rules": 981,
+        "nights_with_new_rule": 870,
+        "drivers_with_new_rule": 126,
+        "nights_with_actual_price_sensitivity_change": 696,
+        "drivers_with_actual_price_sensitivity_change": 92
+      },
+      "also_all_activities_on_time_and_no_recorded_grid_alert": {
+        "driver_nights": 1246,
+        "drivers": 142,
+        "recorded_episodes": 0,
+        "recorded_alerts": 0,
+        "new_rules": 863,
+        "nights_with_new_rule": 767,
+        "drivers_with_new_rule": 115,
+        "nights_with_actual_price_sensitivity_change": 606,
+        "drivers_with_actual_price_sensitivity_change": 82
+      },
+      "ten_day_non_purchasers": {
+        "driver_nights": 1350,
+        "drivers": 150,
+        "recorded_episodes": 0,
+        "recorded_alerts": 0,
+        "new_rules": 980,
+        "nights_with_new_rule": 869,
+        "drivers_with_new_rule": 125,
+        "nights_with_actual_price_sensitivity_change": 696,
+        "drivers_with_actual_price_sensitivity_change": 92
+      }
+    },
+    "daily_reset": {
+      "all_interday_nights": {
+        "driver_nights": 2880,
+        "drivers": 320,
+        "recorded_episodes": 1316,
+        "recorded_alerts": 0,
+        "new_rules": 0,
+        "nights_with_new_rule": 0,
+        "drivers_with_new_rule": 0,
+        "nights_with_actual_price_sensitivity_change": 0,
+        "drivers_with_actual_price_sensitivity_change": 0
+      },
+      "night_without_purchase": {
+        "driver_nights": 1352,
+        "drivers": 151,
+        "recorded_episodes": 0,
+        "recorded_alerts": 0,
+        "new_rules": 0,
+        "nights_with_new_rule": 0,
+        "drivers_with_new_rule": 0,
+        "nights_with_actual_price_sensitivity_change": 0,
+        "drivers_with_actual_price_sensitivity_change": 0
+      },
+      "night_without_purchase_or_recorded_episode": {
+        "driver_nights": 1352,
+        "drivers": 151,
+        "recorded_episodes": 0,
+        "recorded_alerts": 0,
+        "new_rules": 0,
+        "nights_with_new_rule": 0,
+        "drivers_with_new_rule": 0,
+        "nights_with_actual_price_sensitivity_change": 0,
+        "drivers_with_actual_price_sensitivity_change": 0
+      },
+      "also_all_activities_on_time_and_no_recorded_grid_alert": {
+        "driver_nights": 1239,
+        "drivers": 142,
+        "recorded_episodes": 0,
+        "recorded_alerts": 0,
+        "new_rules": 0,
+        "nights_with_new_rule": 0,
+        "drivers_with_new_rule": 0,
+        "nights_with_actual_price_sensitivity_change": 0,
+        "drivers_with_actual_price_sensitivity_change": 0
+      },
+      "ten_day_non_purchasers": {
+        "driver_nights": 1350,
+        "drivers": 150,
+        "recorded_episodes": 0,
+        "recorded_alerts": 0,
+        "new_rules": 0,
+        "nights_with_new_rule": 0,
+        "drivers_with_new_rule": 0,
+        "nights_with_actual_price_sensitivity_change": 0,
+        "drivers_with_actual_price_sensitivity_change": 0
+      }
+    }
+  },
+  "earlier_memory_in_decisions": {
+    "full": {
+      "decisions": 1610,
+      "unambiguously_prior": 1474,
+      "drivers": 90,
+      "decisions_with_memory_at_least_two_days_old": 742,
+      "max_confirmed_age_days": 9,
+      "matched_prior_types": {
+        "distilled_rule": {
+          "decisions": 462,
+          "drivers": 76
+        },
+        "recorded_adverse_episode": {
+          "decisions": 411,
+          "drivers": 30
+        },
+        "recorded_charging_visit": {
+          "decisions": 1115,
+          "drivers": 79
+        },
+        "recorded_charging_visit_with_delivery": {
+          "decisions": 822,
+          "drivers": 72
+        },
+        "recorded_charging_visit_without_delivery": {
+          "decisions": 326,
+          "drivers": 26
+        },
+        "recorded_episode": {
+          "decisions": 1179,
+          "drivers": 80
+        }
+      },
+      "distinct_person_rule_pairs_from_quiet_nights_retrieved": 0,
+      "confirmed_charging_visit_max_age_days": 9,
+      "decisions_with_charging_visit_at_least_two_days_old": 593,
+      "days": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "by_day": [
+        {
+          "day": 2,
+          "decisions": 191,
+          "confirmed_prior": 159,
+          "drivers_with_confirmed_prior": 84
+        },
+        {
+          "day": 3,
+          "decisions": 181,
+          "confirmed_prior": 167,
+          "drivers_with_confirmed_prior": 86
+        },
+        {
+          "day": 4,
+          "decisions": 176,
+          "confirmed_prior": 163,
+          "drivers_with_confirmed_prior": 87
+        },
+        {
+          "day": 5,
+          "decisions": 183,
+          "confirmed_prior": 178,
+          "drivers_with_confirmed_prior": 86
+        },
+        {
+          "day": 6,
+          "decisions": 172,
+          "confirmed_prior": 163,
+          "drivers_with_confirmed_prior": 86
+        },
+        {
+          "day": 7,
+          "decisions": 163,
+          "confirmed_prior": 147,
+          "drivers_with_confirmed_prior": 83
+        },
+        {
+          "day": 8,
+          "decisions": 196,
+          "confirmed_prior": 175,
+          "drivers_with_confirmed_prior": 79
+        },
+        {
+          "day": 9,
+          "decisions": 169,
+          "confirmed_prior": 160,
+          "drivers_with_confirmed_prior": 86
+        },
+        {
+          "day": 10,
+          "decisions": 179,
+          "confirmed_prior": 162,
+          "drivers_with_confirmed_prior": 82
+        }
+      ]
+    },
+    "daily_reset": {
+      "decisions": 1521,
+      "unambiguously_prior": 0,
+      "drivers": 0,
+      "decisions_with_memory_at_least_two_days_old": 0,
+      "max_confirmed_age_days": 0,
+      "matched_prior_types": {},
+      "distinct_person_rule_pairs_from_quiet_nights_retrieved": 0,
+      "confirmed_charging_visit_max_age_days": 0,
+      "decisions_with_charging_visit_at_least_two_days_old": 0,
+      "days": [],
+      "by_day": [
+        {
+          "day": 2,
+          "decisions": 176,
+          "confirmed_prior": 0,
+          "drivers_with_confirmed_prior": 0
+        },
+        {
+          "day": 3,
+          "decisions": 183,
+          "confirmed_prior": 0,
+          "drivers_with_confirmed_prior": 0
+        },
+        {
+          "day": 4,
+          "decisions": 170,
+          "confirmed_prior": 0,
+          "drivers_with_confirmed_prior": 0
+        },
+        {
+          "day": 5,
+          "decisions": 161,
+          "confirmed_prior": 0,
+          "drivers_with_confirmed_prior": 0
+        },
+        {
+          "day": 6,
+          "decisions": 167,
+          "confirmed_prior": 0,
+          "drivers_with_confirmed_prior": 0
+        },
+        {
+          "day": 7,
+          "decisions": 165,
+          "confirmed_prior": 0,
+          "drivers_with_confirmed_prior": 0
+        },
+        {
+          "day": 8,
+          "decisions": 162,
+          "confirmed_prior": 0,
+          "drivers_with_confirmed_prior": 0
+        },
+        {
+          "day": 9,
+          "decisions": 166,
+          "confirmed_prior": 0,
+          "drivers_with_confirmed_prior": 0
+        },
+        {
+          "day": 10,
+          "decisions": 171,
+          "confirmed_prior": 0,
+          "drivers_with_confirmed_prior": 0
+        }
+      ]
+    }
+  },
+  "evidence_audit_notes": {
+    "scope": "The first nine nights can influence a subsequent observed workday. This is a descriptive audit added after inspecting the first five nights.",
+    "quiet_night": "No personal metered purchase, no recorded CASE episode, all assigned trips arrived on time and no recorded grid alert that day.",
+    "price_change": "Difference in the actual opening price-sensitivity coefficient on consecutive days.",
+    "prompt_match": "Exact same-owner prior text absent throughout the current day. The last fragment of a truncated 300-character retrieval log is discarded. Counts are lower bounds.",
+    "quiet_rule_match": "Every prior occurrence of this same rule text for its owner was on a quiet night. This identifies the recording context, not the truth value or causal effect of the text."
+  },
+  "guarded_generation": {
+    "full": {
+      "unfinished_actions_blocked": 0,
+      "length_limited_inference_attempts": 4
+    },
+    "daily_reset": {
+      "unfinished_actions_blocked": 0,
+      "length_limited_inference_attempts": 2
+    }
+  },
+  "protocol_sha256": "e41566a9572c5f289f53fbc52fedb76c31dc36e2250a06b41d590ceabbfea51e",
+  "previous_unanchored_diagnostic_sha256": "d26420fe1910b86760931d7444b4dac9f4dd41f243dd37162342ddd8f3170c87",
+  "billing_correction_sha256": "567b761693c86df2d7e9f0c289640fe19a1b13d6f0baa3004fb42c97fc51a1fd",
+  "run_recovery_sha256": "bfefd06ca040d2edbcf5e4be17688bc823ff6e9f0d5b4f0acd774b5e1a1d73cf",
+  "shared_first_day": {
+    "daytime_checkpoint": {
+      "steps": 1440,
+      "replies": 170,
+      "memories": 630
+    },
+    "ledgers": {
+      "activity_outcomes.csv": {
+        "records": 2597,
+        "sha256": "33c5bc0faed21a2da7d4f271913fc50a3e8efd01f3ba551c9312c61601c9fab9"
+      },
+      "charging_events.csv": {
+        "records": 587,
+        "sha256": "32cdb8875f44df0485603598a7358320697c55b58ca05c7133ac8d0b6d8fe7cb"
+      },
+      "grid_intervals.csv": {
+        "records": 1440,
+        "sha256": "db76e589ca095e9cfc9fd0e6c2bb807245992358d63c3655934e9bb6d8508234"
+      },
+      "network_traffic.csv": {
+        "records": 1440,
+        "sha256": "9f96114100b93267d63a8e59d064870d31f9a2eba72dfd4d8d57fd8b0f6db511"
+      },
+      "agent_loads.csv": {
+        "records": 1599840,
+        "sha256": "1472f093de8191394750b3f79838b93e1cdc555c8171c7e50e5e08647bc62075"
+      }
+    }
+  },
+  "sample": {
+    "drivers": 320,
+    "days": 10,
+    "seed": 42,
+    "roles": {
+      "COMMUTER": 163,
+      "GIG_WORKER": 157
+    }
+  },
+  "manifests": {
+    "full": {
+      "path": "D:\\dual-system1120\\table5_320_candidate01\\section54_adaptation\\runs_scheduled\\full\\attempt_2\\results\\20261127_230716_051675\\run_manifest.json",
+      "sha256": "e733fe866411e5f8d3c450b7a4c622a903d2b62f762bafa11a28d6a70c116bf0",
+      "wall_seconds": 10523.797271399992,
+      "local_replies": 4980,
+      "shared_replies": 0,
+      "outcomes_of_raw_validation": {
+        "invalid_schema": 26
+      },
+      "solver_steps": 14400
+    },
+    "daily_reset": {
+      "path": "D:\\dual-system1120\\table5_320_candidate01\\section54_adaptation\\runs_scheduled\\daily_reset\\attempt_2\\results\\20261128_020314_262100\\run_manifest.json",
+      "sha256": "9f4814437f98a0cc8f6654be680bebc63665bf1503bea87149b5132a996be8ac",
+      "wall_seconds": 7830.999108099961,
+      "local_replies": 1521,
+      "shared_replies": 170,
+      "outcomes_of_raw_validation": {
+        "invalid_schema": 6
+      },
+      "solver_steps": 14400
+    }
+  }
+}

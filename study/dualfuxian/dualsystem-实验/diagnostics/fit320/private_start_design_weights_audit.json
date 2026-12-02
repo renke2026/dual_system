@@ -1,0 +1,739 @@
+{
+  "scope": "Design-weighting sensitivity using the pure-rule scenario's already assigned parking access and persona attributes. No selection or reallocation is based on charging fit. The empirical sample has no corresponding access strata.",
+  "reference": {
+    "source": "https://doi.org/10.46830/wrirpt.19.00061",
+    "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+    "figure": "Figure 11 on printed page 35",
+    "observed_year": 2018,
+    "scope": "Nanjing private PEV charging starts, all charging modes combined, daily-average shares",
+    "method": "The Nanjing legend color and 24 line vertices were checked against Figure 11. The vertical axes at 0% and 9% give the percent scale.",
+    "percent_by_hour": [
+      2.712,
+      1.583,
+      0.798,
+      0.503,
+      0.454,
+      0.65,
+      0.994,
+      2.957,
+      4.724,
+      6.295,
+      6.639,
+      6.295,
+      5.902,
+      6.442,
+      5.951,
+      6.786,
+      6.737,
+      7.08,
+      5.461,
+      5.068,
+      4.773,
+      5.362,
+      3.448,
+      2.614
+    ],
+    "peak_hour": 17
+  },
+  "cases": {
+    "paired_rules": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\baseline\\rule\\attempt_1\\results\\20261124_001514_518565\\run_manifest.json",
+      "total_days": 954,
+      "selected_vehicle_days": 163,
+      "counts_by_access_trait": [
+        [
+          [
+            "INSENSITIVE",
+            "ANXIOUS",
+            [
+              false,
+              false
+            ]
+          ],
+          4,
+          34
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "ANXIOUS",
+            [
+              true,
+              false
+            ]
+          ],
+          3,
+          17
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "ANXIOUS",
+            [
+              true,
+              true
+            ]
+          ],
+          34,
+          187
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "CALM",
+            [
+              false,
+              false
+            ]
+          ],
+          7,
+          36
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "CALM",
+            [
+              true,
+              false
+            ]
+          ],
+          2,
+          17
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "CALM",
+            [
+              true,
+              true
+            ]
+          ],
+          32,
+          186
+        ],
+        [
+          [
+            "SENSITIVE",
+            "ANXIOUS",
+            [
+              false,
+              false
+            ]
+          ],
+          6,
+          36
+        ],
+        [
+          [
+            "SENSITIVE",
+            "ANXIOUS",
+            [
+              true,
+              false
+            ]
+          ],
+          1,
+          12
+        ],
+        [
+          [
+            "SENSITIVE",
+            "ANXIOUS",
+            [
+              true,
+              true
+            ]
+          ],
+          34,
+          191
+        ],
+        [
+          [
+            "SENSITIVE",
+            "CALM",
+            [
+              false,
+              false
+            ]
+          ],
+          4,
+          31
+        ],
+        [
+          [
+            "SENSITIVE",
+            "CALM",
+            [
+              true,
+              false
+            ]
+          ],
+          2,
+          13
+        ],
+        [
+          [
+            "SENSITIVE",
+            "CALM",
+            [
+              true,
+              true
+            ]
+          ],
+          34,
+          194
+        ]
+      ],
+      "effective_weighted_days": 159.9708094298963,
+      "chosen_counts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        3,
+        7,
+        3,
+        2,
+        4,
+        4,
+        5,
+        3,
+        5,
+        6,
+        2,
+        4,
+        6,
+        3,
+        4
+      ],
+      "adjusted_counts": [
+        0.0,
+        5.5,
+        0.0,
+        0.0,
+        0.0,
+        5.8125,
+        11.117647058823529,
+        17.43014705882353,
+        16.26050420168067,
+        22.5,
+        42.604166666666664,
+        16.705882352941178,
+        11.3125,
+        23.018382352941178,
+        22.636029411764707,
+        34.71446078431373,
+        17.735294117647058,
+        28.607843137254903,
+        36.9375,
+        14.0,
+        22.860294117647058,
+        34.018382352941174,
+        16.823529411764707,
+        22.647058823529413
+      ],
+      "chosen_total": 71,
+      "total_starts": 408,
+      "raw_fit": {
+        "pearson_r": 0.7436368863503965,
+        "mean_abs_hourly_error_pp": 1.512729380767718,
+        "root_mean_squared_hourly_error_pp": 1.8682481632379428,
+        "simulated_peak_hour": 10,
+        "observed_peak_hour": 17,
+        "simulated_00_to_06_share_percent": 2.816901408450704,
+        "observed_00_to_06_share_percent": 6.6847587500498875
+      },
+      "design_weighted_fit": {
+        "pearson_r": 0.7602177170775873,
+        "mean_abs_hourly_error_pp": 1.523721193917888,
+        "root_mean_squared_hourly_error_pp": 1.842807527287955,
+        "simulated_peak_hour": 10,
+        "observed_peak_hour": 17,
+        "simulated_00_to_06_share_percent": 2.6728199808153597,
+        "observed_00_to_06_share_percent": 6.6847587500498875
+      },
+      "entire_mixed_fleet_fit": {
+        "pearson_r": 0.907605482025523,
+        "mean_abs_hourly_error_pp": 0.8925140874883696,
+        "root_mean_squared_hourly_error_pp": 1.207951744482918,
+        "simulated_peak_hour": 10,
+        "observed_peak_hour": 17,
+        "simulated_00_to_06_share_percent": 5.392156862745098,
+        "observed_00_to_06_share_percent": 6.6847587500498875
+      }
+    },
+    "dual_system": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\v7\\work_energy_by_access\\attempt_1\\results\\20261124_000622_380053\\run_manifest.json",
+      "total_days": 954,
+      "selected_vehicle_days": 163,
+      "counts_by_access_trait": [
+        [
+          [
+            "INSENSITIVE",
+            "ANXIOUS",
+            [
+              false,
+              false
+            ]
+          ],
+          4,
+          34
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "ANXIOUS",
+            [
+              true,
+              false
+            ]
+          ],
+          3,
+          17
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "ANXIOUS",
+            [
+              true,
+              true
+            ]
+          ],
+          34,
+          187
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "CALM",
+            [
+              false,
+              false
+            ]
+          ],
+          7,
+          36
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "CALM",
+            [
+              true,
+              false
+            ]
+          ],
+          2,
+          17
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "CALM",
+            [
+              true,
+              true
+            ]
+          ],
+          32,
+          186
+        ],
+        [
+          [
+            "SENSITIVE",
+            "ANXIOUS",
+            [
+              false,
+              false
+            ]
+          ],
+          6,
+          36
+        ],
+        [
+          [
+            "SENSITIVE",
+            "ANXIOUS",
+            [
+              true,
+              false
+            ]
+          ],
+          1,
+          12
+        ],
+        [
+          [
+            "SENSITIVE",
+            "ANXIOUS",
+            [
+              true,
+              true
+            ]
+          ],
+          34,
+          191
+        ],
+        [
+          [
+            "SENSITIVE",
+            "CALM",
+            [
+              false,
+              false
+            ]
+          ],
+          4,
+          31
+        ],
+        [
+          [
+            "SENSITIVE",
+            "CALM",
+            [
+              true,
+              false
+            ]
+          ],
+          2,
+          13
+        ],
+        [
+          [
+            "SENSITIVE",
+            "CALM",
+            [
+              true,
+              true
+            ]
+          ],
+          34,
+          194
+        ]
+      ],
+      "effective_weighted_days": 159.9708094298963,
+      "chosen_counts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        3,
+        7,
+        4,
+        4,
+        4,
+        4,
+        5,
+        4,
+        5,
+        6,
+        4,
+        2,
+        6,
+        3,
+        4
+      ],
+      "adjusted_counts": [
+        0.0,
+        5.5,
+        0.0,
+        0.0,
+        0.0,
+        5.8125,
+        11.117647058823529,
+        17.43014705882353,
+        16.26050420168067,
+        22.5,
+        42.60416666666667,
+        25.205882352941178,
+        22.791666666666668,
+        23.018382352941178,
+        22.636029411764707,
+        34.71446078431373,
+        23.235294117647058,
+        28.607843137254903,
+        36.9375,
+        25.625,
+        11.235294117647058,
+        34.018382352941174,
+        16.823529411764707,
+        22.647058823529413
+      ],
+      "chosen_total": 75,
+      "total_starts": 414,
+      "raw_fit": {
+        "pearson_r": 0.8165341240229514,
+        "mean_abs_hourly_error_pp": 1.2402089901690814,
+        "root_mean_squared_hourly_error_pp": 1.5344079653465528,
+        "simulated_peak_hour": 10,
+        "observed_peak_hour": 17,
+        "simulated_00_to_06_share_percent": 2.6666666666666665,
+        "observed_00_to_06_share_percent": 6.6847587500498875
+      },
+      "design_weighted_fit": {
+        "pearson_r": 0.8305066688186387,
+        "mean_abs_hourly_error_pp": 1.2766684373698036,
+        "root_mean_squared_hourly_error_pp": 1.5101095425977535,
+        "simulated_peak_hour": 10,
+        "observed_peak_hour": 17,
+        "simulated_00_to_06_share_percent": 2.52105266443395,
+        "observed_00_to_06_share_percent": 6.6847587500498875
+      },
+      "entire_mixed_fleet_fit": {
+        "pearson_r": 0.9219850319259315,
+        "mean_abs_hourly_error_pp": 0.8150551203802833,
+        "root_mean_squared_hourly_error_pp": 1.0987614630883211,
+        "simulated_peak_hour": 10,
+        "observed_peak_hour": 17,
+        "simulated_00_to_06_share_percent": 5.314009661835749,
+        "observed_00_to_06_share_percent": 6.6847587500498875
+      }
+    },
+    "workplace_timing_pilot": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\workplace_timing_calibration\\full_runs\\workplace_timing_full\\attempt_1\\results\\20261124_055438_323734\\run_manifest.json",
+      "total_days": 954,
+      "selected_vehicle_days": 163,
+      "counts_by_access_trait": [
+        [
+          [
+            "INSENSITIVE",
+            "ANXIOUS",
+            [
+              false,
+              false
+            ]
+          ],
+          4,
+          34
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "ANXIOUS",
+            [
+              true,
+              false
+            ]
+          ],
+          3,
+          17
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "ANXIOUS",
+            [
+              true,
+              true
+            ]
+          ],
+          34,
+          187
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "CALM",
+            [
+              false,
+              false
+            ]
+          ],
+          7,
+          36
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "CALM",
+            [
+              true,
+              false
+            ]
+          ],
+          2,
+          17
+        ],
+        [
+          [
+            "INSENSITIVE",
+            "CALM",
+            [
+              true,
+              true
+            ]
+          ],
+          32,
+          186
+        ],
+        [
+          [
+            "SENSITIVE",
+            "ANXIOUS",
+            [
+              false,
+              false
+            ]
+          ],
+          6,
+          36
+        ],
+        [
+          [
+            "SENSITIVE",
+            "ANXIOUS",
+            [
+              true,
+              false
+            ]
+          ],
+          1,
+          12
+        ],
+        [
+          [
+            "SENSITIVE",
+            "ANXIOUS",
+            [
+              true,
+              true
+            ]
+          ],
+          34,
+          191
+        ],
+        [
+          [
+            "SENSITIVE",
+            "CALM",
+            [
+              false,
+              false
+            ]
+          ],
+          4,
+          31
+        ],
+        [
+          [
+            "SENSITIVE",
+            "CALM",
+            [
+              true,
+              false
+            ]
+          ],
+          2,
+          13
+        ],
+        [
+          [
+            "SENSITIVE",
+            "CALM",
+            [
+              true,
+              true
+            ]
+          ],
+          34,
+          194
+        ]
+      ],
+      "effective_weighted_days": 159.9708094298963,
+      "chosen_counts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        3,
+        7,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        6,
+        2,
+        4,
+        6,
+        5,
+        3
+      ],
+      "adjusted_counts": [
+        0.0,
+        5.5,
+        0.0,
+        0.0,
+        0.0,
+        5.8125,
+        11.117647058823529,
+        17.43014705882353,
+        16.26050420168067,
+        22.5,
+        42.60416666666667,
+        30.705882352941178,
+        28.125,
+        23.018382352941178,
+        22.636029411764707,
+        34.71446078431373,
+        28.941176470588236,
+        22.901960784313726,
+        36.9375,
+        14.0,
+        22.860294117647058,
+        34.018382352941174,
+        28.029411764705884,
+        16.941176470588236
+      ],
+      "chosen_total": 78,
+      "total_starts": 415,
+      "raw_fit": {
+        "pearson_r": 0.8109607673146906,
+        "mean_abs_hourly_error_pp": 1.2719994139856854,
+        "root_mean_squared_hourly_error_pp": 1.5573464441437328,
+        "simulated_peak_hour": 10,
+        "observed_peak_hour": 17,
+        "simulated_00_to_06_share_percent": 2.5641025641025643,
+        "observed_00_to_06_share_percent": 6.6847587500498875
+      },
+      "design_weighted_fit": {
+        "pearson_r": 0.8344994836005648,
+        "mean_abs_hourly_error_pp": 1.228716524671383,
+        "root_mean_squared_hourly_error_pp": 1.476810089345114,
+        "simulated_peak_hour": 10,
+        "observed_peak_hour": 17,
+        "simulated_00_to_06_share_percent": 2.4325099608792677,
+        "observed_00_to_06_share_percent": 6.6847587500498875
+      },
+      "entire_mixed_fleet_fit": {
+        "pearson_r": 0.9350288795920556,
+        "mean_abs_hourly_error_pp": 0.6983711675532397,
+        "root_mean_squared_hourly_error_pp": 0.9823302819807417,
+        "simulated_peak_hour": 10,
+        "observed_peak_hour": 17,
+        "simulated_00_to_06_share_percent": 5.301204819277109,
+        "observed_00_to_06_share_percent": 6.6847587500498875
+      }
+    }
+  }
+}

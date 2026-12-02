@@ -1,0 +1,4 @@
+model,invalid_json_pct_mean,invalid_json_pct_std,invalid_json_pct_count,hallucinated_station_pct_mean,hallucinated_station_pct_std,hallucinated_station_pct_count,final_illegal_pct_mean,final_illegal_pct_std,final_illegal_pct_count,total_tokens_m_mean,total_tokens_m_std,total_tokens_m_count,token_reduction_pct_mean,token_reduction_pct_std,token_reduction_pct_count
+Qwen2.5-7B-Instruct,0.000000000,0.000000000,5,0.000000000,0.000000000,5,0.000000000,0.000000000,5,0.626985800,0.021011496,5,99.901022163,0.003316937,5
+Qwen2.5-3B-Instruct,0.000000000,0.000000000,5,0.395622896,0.657158931,5,0.000000000,0.000000000,5,0.677681600,0.013947656,5,99.885369837,0.002359253,5
+Llama-3.1-8B-Instruct,0.000000000,0.000000000,5,0.256410256,0.388795150,5,0.000000000,0.000000000,5,0.736168800,0.018759874,5,99.877677550,0.003117157,5

@@ -1,0 +1,212 @@
+{
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024
+  ],
+  "nominal_source_setpoint_pu": {
+    "b1": 1.0
+  },
+  "setpoints_pu": [
+    0.94,
+    0.93
+  ],
+  "controller_pu": 0.92,
+  "sag_start": "18:00",
+  "sag_end": "19:00",
+  "choose_window": "Peak clock-hour mean total MW in the seed-42 nominal reference",
+  "activation": "Positive withheld EV energy in a one-minute interval",
+  "initial_conditions": "Previous interval at nominal source voltage; one-minute control lag",
+  "scope": "Matched demand feeder replay; charging rescheduling is outside the replay",
+  "base_load_only": {
+    "0.94": {
+      "min_ac_pu": 0.9112496063023594,
+      "max_of_minute_minima_ac_pu": 0.912121648154313,
+      "minutes_below_threshold": 60
+    },
+    "0.93": {
+      "min_ac_pu": 0.9009233434865958,
+      "max_of_minute_minima_ac_pu": 0.901805812518729,
+      "minutes_below_threshold": 60
+    }
+  },
+  "near_threshold": {
+    "source_voltage_pu": 0.949,
+    "target_minimum_without_ev_pu": 0.9205,
+    "source_voltage_increment_pu": 0.001,
+    "base_load_only": {
+      "min_ac_pu": 0.9205368796257412,
+      "max_of_minute_minima_ac_pu": 0.9213997556232655,
+      "minutes_below_threshold": 0
+    }
+  },
+  "input_sources": [
+    {
+      "seed": 42,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed42\\attempt_1\\results\\20261124_232332_438609\\run_manifest.json",
+      "active_site_buses": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b18",
+        "b19",
+        "b22",
+        "b24",
+        "b27",
+        "b30",
+        "b31"
+      ]
+    },
+    {
+      "seed": 123,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed123\\attempt_1\\results\\20261124_233927_939307\\run_manifest.json",
+      "active_site_buses": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b8",
+        "b9",
+        "b10",
+        "b11",
+        "b12",
+        "b14",
+        "b15",
+        "b19",
+        "b20",
+        "b21",
+        "b22",
+        "b24",
+        "b27",
+        "b28",
+        "b30",
+        "b31",
+        "b33"
+      ]
+    },
+    {
+      "seed": 456,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed456\\attempt_1\\results\\20261124_235641_324399\\run_manifest.json",
+      "active_site_buses": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b8",
+        "b9",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b18",
+        "b19",
+        "b20",
+        "b22",
+        "b24",
+        "b27",
+        "b28",
+        "b30",
+        "b31"
+      ]
+    },
+    {
+      "seed": 789,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed789\\attempt_1\\results\\20261125_001236_192644\\run_manifest.json",
+      "active_site_buses": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b18",
+        "b19",
+        "b20",
+        "b22",
+        "b27",
+        "b30",
+        "b31",
+        "b33"
+      ]
+    },
+    {
+      "seed": 1024,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed1024\\attempt_1\\results\\20261125_002911_858052\\run_manifest.json",
+      "active_site_buses": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b15",
+        "b18",
+        "b19",
+        "b20",
+        "b21",
+        "b22",
+        "b24",
+        "b27",
+        "b30",
+        "b31",
+        "b33"
+      ]
+    }
+  ],
+  "tiers": {
+    "off": [
+      false,
+      10.0,
+      0.1
+    ],
+    "mild": [
+      true,
+      5.0,
+      0.3
+    ],
+    "default": [
+      true,
+      10.0,
+      0.1
+    ],
+    "strong": [
+      true,
+      15.0,
+      0.05
+    ],
+    "higher_floor": [
+      true,
+      10.0,
+      0.9
+    ]
+  }
+}

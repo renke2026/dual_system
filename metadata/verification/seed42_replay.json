@@ -1,0 +1,34 @@
+{
+  "method": "Physical SUMO/feeder replay with recorded model replies",
+  "archive": "main-seed42.zip",
+  "source_manifest": "table5_320_candidate01/runs/seed42/attempt_1/results/20261124_232332_438609/run_manifest.json",
+  "source_manifest_sha256": "de8df4967f8a40f10fe96e0b031ac126eacbb8bcb3fa4fe26fa52dbe72f4c8e6",
+  "seed": 42,
+  "completed_steps": 1440,
+  "archived_replies": 661,
+  "reused_replies": 661,
+  "new_local_calls": 0,
+  "new_remote_calls": 0,
+  "files": {
+    "agent_loads.csv": {
+      "archive_sha256": "f4853871b0fe35702aa1200938e2e036b6cdc8b15ff5024a72a62eaf0e84b159",
+      "replay_sha256": "f4853871b0fe35702aa1200938e2e036b6cdc8b15ff5024a72a62eaf0e84b159",
+      "identical": true
+    },
+    "activity_outcomes.csv": {
+      "archive_sha256": "995b8dcabfeffa05053b27144de03344547a4be7381e926a25dfaa0449124628",
+      "replay_sha256": "995b8dcabfeffa05053b27144de03344547a4be7381e926a25dfaa0449124628",
+      "identical": true
+    },
+    "charging_events.csv": {
+      "archive_sha256": "5bbce1faee8d7cbc833c48815afc78cc0b8b6231137bdad71cf3d03d4550b004",
+      "replay_sha256": "5bbce1faee8d7cbc833c48815afc78cc0b8b6231137bdad71cf3d03d4550b004",
+      "identical": true
+    },
+    "grid_intervals.csv": {
+      "archive_sha256": "7a1f8551cca135d2fb13ede12c8ceee4e65c9a9c26606d8310e0391293e33d7a",
+      "replay_sha256": "7a1f8551cca135d2fb13ede12c8ceee4e65c9a9c26606d8310e0391293e33d7a",
+      "identical": true
+    }
+  }
+}

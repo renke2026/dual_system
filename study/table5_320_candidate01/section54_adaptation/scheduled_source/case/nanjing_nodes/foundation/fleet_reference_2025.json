@@ -1,0 +1,36 @@
+{
+  "city_inventory": {
+    "year": 2025,
+    "motor_vehicles": 3817300,
+    "new_energy_vehicles": 592700,
+    "motor_vehicles_source": "https://tjj.nanjing.gov.cn/bmfw/njsj/202604/t20260403_5818444.html",
+    "new_energy_vehicles_source": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202609/t20260901_5902836.html"
+  },
+  "previous_year_vehicle_types": {
+    "year": 2024,
+    "motor_vehicles": 3596900,
+    "civil_autos": 3403309,
+    "passenger_autos": 3190161,
+    "large_passenger_autos": 18612,
+    "motor_vehicles_source": "https://tjj.nanjing.gov.cn/bmfw/njsj/202504/t20250401_5108490.html",
+    "vehicle_types_source": "https://tjj.nanjing.gov.cn/material/njnj_2025/jiaotongyunshu/8-6.html"
+  },
+  "ride_hailing": {
+    "vehicles": 57000,
+    "vehicles_source": "https://jtj.nanjing.gov.cn/njsjtysj/202601/t20260120_5772917.html",
+    "nev_share": 0.867,
+    "bev_share": 0.75,
+    "share_scope": "Jiangsu 2025 ride-hailing survey proportions used as a proxy for Nanjing",
+    "share_source": "https://imgs-b2b.100ec.cn/detail--6651989.html"
+  },
+  "patrol_taxis": {
+    "vehicles": 12000,
+    "nev_share": 0.95,
+    "bev_share": 0.95,
+    "scope": "Rounded Nanjing 2026 H1 operator disclosure, used as the closest available stock prior. Treating the electrified share as BEV is a modeling assumption.",
+    "source": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12520383&stockid=000421"
+  },
+  "national_bev_share_of_nevs": 0.6874,
+  "national_bev_share_source": "https://www.cqspb.gov.cn/bm/qgafj_63641/jfzx/202601/t20260130_15367582.html",
+  "national_bev_share_scope": "Ministry of Public Security 2025 year-end stock, 30.22 million BEVs in 43.97 million NEVs; used to split Nanjing NEVs before removing operating vehicles."
+}

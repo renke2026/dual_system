@@ -1,0 +1,70 @@
+{
+  "scope": "Same complete 37-node pure-rule day with the 320-vehicle evaluation cohort. libsumo uses one thread and neither case calls Qwen. This measures changing the process from efficiency cores to performance cores, not the operating system's default scheduling. These were two serial runs, with other probe work pinned to the complementary core set.",
+  "manifests": [
+    "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\destination_window_probe\\results\\20261124_061318_918892\\run_manifest.json",
+    "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\destination_window_probe_pcores\\results\\20261124_061906_995929\\run_manifest.json"
+  ],
+  "logical_processors": [
+    [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  ],
+  "core_types": [
+    "efficiency",
+    "performance"
+  ],
+  "steps": [
+    1440,
+    1440
+  ],
+  "controller_seconds": [
+    245.27481689996785,
+    124.24551220005378
+  ],
+  "manifest_wall_seconds": [
+    254.47420970001258,
+    129.4995286000194
+  ],
+  "controller_improvement_percent": 49.344366547534435,
+  "inputs_and_source_identical": true,
+  "identical_csvs": [
+    "activity_outcomes.csv",
+    "agent_evolution.csv",
+    "agent_loads.csv",
+    "agent_trajectories.csv",
+    "charging_events.csv",
+    "charging_sessions.csv",
+    "episode_logs.csv",
+    "grid_bus_intervals.csv",
+    "grid_intervals.csv",
+    "grid_stats.csv",
+    "llm_usage.csv",
+    "network_traffic.csv",
+    "raw_memories.csv",
+    "station_stats.csv",
+    "trips.csv"
+  ],
+  "different_csvs": [],
+  "identical_parking_opportunities": true
+}

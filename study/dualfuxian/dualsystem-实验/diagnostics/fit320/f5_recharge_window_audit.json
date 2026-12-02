@@ -1,0 +1,3141 @@
+{
+  "scope": "Offline, first charge only, same scheduled trips and anchored routes. Assumes no queue and uncapped chargers. Arrival uses each trip deadline and the vehicle must return within its parking interval.",
+  "source_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_parked_release\\runs\\full\\attempt_1\\results\\20261124_120803_000182\\run_manifest.json",
+  "operating_cohort_size": 157,
+  "summary": {
+    "best_ge_40": 65,
+    "later_ge_40": 65,
+    "best_ge_60": 3,
+    "later_ge_60": 3,
+    "starts_before_first_trip": 10,
+    "larger_later_than_first_charge": 10
+  },
+  "per_driver": {
+    "agent_fleet_GIG_WORKER_00001": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T22:23:46.419839",
+        "station": "CS8",
+        "max_kwh": 18.4553,
+        "arrival_soc": 0.599438,
+        "available_min": 232.53
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T22:23:46.419839",
+        "station": "CS8",
+        "max_kwh": 18.4553,
+        "arrival_soc": 0.599438,
+        "available_min": 232.53
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00002": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T22:05:16.642666",
+        "station": "CS10",
+        "max_kwh": 29.3665,
+        "arrival_soc": 0.488315,
+        "available_min": 639.72
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T22:05:16.642666",
+        "station": "CS10",
+        "max_kwh": 29.3665,
+        "arrival_soc": 0.488315,
+        "available_min": 639.72
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00003": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T17:30:11.822536",
+        "station": "CS2",
+        "max_kwh": 32.1235,
+        "arrival_soc": 0.421796,
+        "available_min": 788.68
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T17:30:11.822536",
+        "station": "CS2",
+        "max_kwh": 32.1235,
+        "arrival_soc": 0.421796,
+        "available_min": 788.68
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00004": {
+      "best_without_prior_charge": {
+        "after_legs": 9,
+        "first_power": "2025-05-20T15:56:20.562889",
+        "station": "CS10",
+        "max_kwh": 47.5432,
+        "arrival_soc": 0.081534,
+        "available_min": 663.14
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 9,
+        "first_power": "2025-05-20T15:56:20.562889",
+        "station": "CS10",
+        "max_kwh": 47.5432,
+        "arrival_soc": 0.081534,
+        "available_min": 663.14
+      },
+      "previous_first_power": "2025-05-20T04:42:00",
+      "previous_first_charge_kwh": 23.09
+    },
+    "agent_fleet_GIG_WORKER_00005": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T15:41:51.531024",
+        "station": "CS9",
+        "max_kwh": 35.6165,
+        "arrival_soc": 0.117839,
+        "available_min": 90.74
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T15:41:51.531024",
+        "station": "CS9",
+        "max_kwh": 35.6165,
+        "arrival_soc": 0.117839,
+        "available_min": 90.74
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00006": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T14:45:16.756007",
+        "station": "CS2",
+        "max_kwh": 45.7295,
+        "arrival_soc": 0.360681,
+        "available_min": 1024.78
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T14:45:16.756007",
+        "station": "CS2",
+        "max_kwh": 45.7295,
+        "arrival_soc": 0.360681,
+        "available_min": 1024.78
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00007": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T20:50:27.685569",
+        "station": "CS9",
+        "max_kwh": 43.7305,
+        "arrival_soc": 0.164971,
+        "available_min": 640.45
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T20:50:27.685569",
+        "station": "CS9",
+        "max_kwh": 43.7305,
+        "arrival_soc": 0.164971,
+        "available_min": 640.45
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00008": {
+      "best_without_prior_charge": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T13:03:46.823784",
+        "station": "CS2",
+        "max_kwh": 47.5168,
+        "arrival_soc": 0.08663,
+        "available_min": 684.13
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T13:03:46.823784",
+        "station": "CS2",
+        "max_kwh": 47.5168,
+        "arrival_soc": 0.08663,
+        "available_min": 684.13
+      },
+      "previous_first_power": "2025-05-20T06:19:00",
+      "previous_first_charge_kwh": 26.12
+    },
+    "agent_fleet_GIG_WORKER_00009": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T08:12:47.810792",
+        "station": "CS9",
+        "max_kwh": 22.1691,
+        "arrival_soc": 0.646039,
+        "available_min": 970.83
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T08:12:47.810792",
+        "station": "CS9",
+        "max_kwh": 22.1691,
+        "arrival_soc": 0.646039,
+        "available_min": 970.83
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00010": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T19:12:45.760948",
+        "station": "CS2",
+        "max_kwh": 20.2907,
+        "arrival_soc": 0.62934,
+        "available_min": 808.94
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T19:12:45.760948",
+        "station": "CS2",
+        "max_kwh": 20.2907,
+        "arrival_soc": 0.62934,
+        "available_min": 808.94
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00011": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T23:24:50.562889",
+        "station": "CS10",
+        "max_kwh": 35.7591,
+        "arrival_soc": 0.314349,
+        "available_min": 459.64
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T23:24:50.562889",
+        "station": "CS10",
+        "max_kwh": 35.7591,
+        "arrival_soc": 0.314349,
+        "available_min": 459.64
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00012": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T21:27:10.626271",
+        "station": "CS7",
+        "max_kwh": 29.4193,
+        "arrival_soc": 0.508347,
+        "available_min": 672.56
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T21:27:10.626271",
+        "station": "CS7",
+        "max_kwh": 29.4193,
+        "arrival_soc": 0.508347,
+        "available_min": 672.56
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00013": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T15:43:24.810792",
+        "station": "CS9",
+        "max_kwh": 25.6246,
+        "arrival_soc": 0.593275,
+        "available_min": 705.22
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T15:43:24.810792",
+        "station": "CS9",
+        "max_kwh": 25.6246,
+        "arrival_soc": 0.593275,
+        "available_min": 705.22
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00014": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T13:17:09.642666",
+        "station": "CS10",
+        "max_kwh": 15.5975,
+        "arrival_soc": 0.611446,
+        "available_min": 1167.84
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T13:17:09.642666",
+        "station": "CS10",
+        "max_kwh": 15.5975,
+        "arrival_soc": 0.611446,
+        "available_min": 1167.84
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00015": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T18:24:34.863912",
+        "station": "CS2",
+        "max_kwh": 48.7399,
+        "arrival_soc": 0.332432,
+        "available_min": 859.97
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T18:24:34.863912",
+        "station": "CS2",
+        "max_kwh": 48.7399,
+        "arrival_soc": 0.332432,
+        "available_min": 859.97
+      },
+      "previous_first_power": "2025-05-20T20:35:00",
+      "previous_first_charge_kwh": 43.1
+    },
+    "agent_fleet_GIG_WORKER_00016": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T13:53:29.040773",
+        "station": "CS2",
+        "max_kwh": 45.0942,
+        "arrival_soc": 0.185341,
+        "available_min": 1120.72
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T13:53:29.040773",
+        "station": "CS2",
+        "max_kwh": 45.0942,
+        "arrival_soc": 0.185341,
+        "available_min": 1120.72
+      },
+      "previous_first_power": "2025-05-20T11:48:00",
+      "previous_first_charge_kwh": 9.84
+    },
+    "agent_fleet_GIG_WORKER_00017": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T02:05:06.971872",
+        "station": "CS2",
+        "max_kwh": 31.9294,
+        "arrival_soc": 0.283946,
+        "available_min": 1315.56
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T02:05:06.971872",
+        "station": "CS2",
+        "max_kwh": 31.9294,
+        "arrival_soc": 0.283946,
+        "available_min": 1315.56
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00018": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T19:37:45.498232",
+        "station": "CS2",
+        "max_kwh": 25.4456,
+        "arrival_soc": 0.529921,
+        "available_min": 789.33
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T19:37:45.498232",
+        "station": "CS2",
+        "max_kwh": 25.4456,
+        "arrival_soc": 0.529921,
+        "available_min": 789.33
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00019": {
+      "best_without_prior_charge": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T19:45:37.179308",
+        "station": "CS7",
+        "max_kwh": 35.706,
+        "arrival_soc": 0.020018,
+        "available_min": 752.87
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T19:45:37.179308",
+        "station": "CS7",
+        "max_kwh": 35.706,
+        "arrival_soc": 0.020018,
+        "available_min": 752.87
+      },
+      "previous_first_power": "2025-05-20T13:11:00",
+      "previous_first_charge_kwh": 17.69
+    },
+    "agent_fleet_GIG_WORKER_00020": {
+      "best_without_prior_charge": {
+        "after_legs": 0,
+        "first_power": "2025-05-20T00:16:39.495572",
+        "station": "CS2",
+        "max_kwh": 11.8765,
+        "arrival_soc": 0.769211,
+        "available_min": 1353.23
+      },
+      "best_after_one_or_more_legs": null,
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00021": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T17:20:55.337547",
+        "station": "CS2",
+        "max_kwh": 42.1949,
+        "arrival_soc": 0.322288,
+        "available_min": 920.09
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T17:20:55.337547",
+        "station": "CS2",
+        "max_kwh": 42.1949,
+        "arrival_soc": 0.322288,
+        "available_min": 920.09
+      },
+      "previous_first_power": "2025-05-20T20:21:00",
+      "previous_first_charge_kwh": 36.59
+    },
+    "agent_fleet_GIG_WORKER_00022": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T16:53:27.685569",
+        "station": "CS9",
+        "max_kwh": 53.305,
+        "arrival_soc": 0.168594,
+        "available_min": 940.45
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T16:53:27.685569",
+        "station": "CS9",
+        "max_kwh": 53.305,
+        "arrival_soc": 0.168594,
+        "available_min": 940.45
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00023": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T19:50:31.953316",
+        "station": "CS2",
+        "max_kwh": 54.3515,
+        "arrival_soc": 0.274003,
+        "available_min": 477.37
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T19:50:31.953316",
+        "station": "CS2",
+        "max_kwh": 54.3515,
+        "arrival_soc": 0.274003,
+        "available_min": 477.37
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00024": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T19:15:59.419839",
+        "station": "CS8",
+        "max_kwh": 56.2752,
+        "arrival_soc": 0.15641,
+        "available_min": 802.31
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T19:15:59.419839",
+        "station": "CS8",
+        "max_kwh": 56.2752,
+        "arrival_soc": 0.15641,
+        "available_min": 802.31
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00025": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T22:46:02.444035",
+        "station": "CS8",
+        "max_kwh": 44.9781,
+        "arrival_soc": 0.119298,
+        "available_min": 598.1
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T22:46:02.444035",
+        "station": "CS8",
+        "max_kwh": 44.9781,
+        "arrival_soc": 0.119298,
+        "available_min": 598.1
+      },
+      "previous_first_power": "2025-05-20T13:45:00",
+      "previous_first_charge_kwh": 28.84
+    },
+    "agent_fleet_GIG_WORKER_00026": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T14:50:18.779786",
+        "station": "CS8",
+        "max_kwh": 36.0648,
+        "arrival_soc": 0.403386,
+        "available_min": 848.89
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T14:50:18.779786",
+        "station": "CS8",
+        "max_kwh": 36.0648,
+        "arrival_soc": 0.403386,
+        "available_min": 848.89
+      },
+      "previous_first_power": "2025-05-20T16:12:00",
+      "previous_first_charge_kwh": 30.1
+    },
+    "agent_fleet_GIG_WORKER_00027": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T11:50:00.736926",
+        "station": "CS10",
+        "max_kwh": 28.9519,
+        "arrival_soc": 0.272048,
+        "available_min": 1250.63
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T11:50:00.736926",
+        "station": "CS10",
+        "max_kwh": 28.9519,
+        "arrival_soc": 0.272048,
+        "available_min": 1250.63
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00028": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T14:44:46.419839",
+        "station": "CS8",
+        "max_kwh": 50.4127,
+        "arrival_soc": 0.240069,
+        "available_min": 1072.53
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T14:44:46.419839",
+        "station": "CS8",
+        "max_kwh": 50.4127,
+        "arrival_soc": 0.240069,
+        "available_min": 1072.53
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00029": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T06:32:10.236034",
+        "station": "CS9",
+        "max_kwh": 43.7956,
+        "arrival_soc": 0.406182,
+        "available_min": 1215.93
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T06:32:10.236034",
+        "station": "CS9",
+        "max_kwh": 43.7956,
+        "arrival_soc": 0.406182,
+        "available_min": 1215.93
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00030": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T14:52:47.604275",
+        "station": "CS2",
+        "max_kwh": 27.6388,
+        "arrival_soc": 0.364314,
+        "available_min": 1072.59
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T14:52:47.604275",
+        "station": "CS2",
+        "max_kwh": 27.6388,
+        "arrival_soc": 0.364314,
+        "available_min": 1072.59
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00031": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T12:07:07.073008",
+        "station": "CS2",
+        "max_kwh": 33.0324,
+        "arrival_soc": 0.456508,
+        "available_min": 1204.08
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T12:07:07.073008",
+        "station": "CS2",
+        "max_kwh": 33.0324,
+        "arrival_soc": 0.456508,
+        "available_min": 1204.08
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00032": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:06:55.337547",
+        "station": "CS2",
+        "max_kwh": 67.2489,
+        "arrival_soc": 0.074223,
+        "available_min": 799.09
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:06:55.337547",
+        "station": "CS2",
+        "max_kwh": 67.2489,
+        "arrival_soc": 0.074223,
+        "available_min": 799.09
+      },
+      "previous_first_power": "2025-05-20T00:50:00",
+      "previous_first_charge_kwh": 39.18
+    },
+    "agent_fleet_GIG_WORKER_00033": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T20:16:11.723962",
+        "station": "CS9",
+        "max_kwh": 46.3379,
+        "arrival_soc": 0.345389,
+        "available_min": 742.97
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T20:16:11.723962",
+        "station": "CS9",
+        "max_kwh": 46.3379,
+        "arrival_soc": 0.345389,
+        "available_min": 742.97
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00034": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T20:16:54.606672",
+        "station": "CS9",
+        "max_kwh": 50.959,
+        "arrival_soc": 0.029353,
+        "available_min": 756.89
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T20:16:54.606672",
+        "station": "CS9",
+        "max_kwh": 50.959,
+        "arrival_soc": 0.029353,
+        "available_min": 756.89
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00035": {
+      "best_without_prior_charge": {
+        "after_legs": 8,
+        "first_power": "2025-05-20T15:38:25.823784",
+        "station": "CS2",
+        "max_kwh": 23.637,
+        "arrival_soc": 0.542602,
+        "available_min": 488.48
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 8,
+        "first_power": "2025-05-20T15:38:25.823784",
+        "station": "CS2",
+        "max_kwh": 23.637,
+        "arrival_soc": 0.542602,
+        "available_min": 488.48
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00036": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T16:45:47.760948",
+        "station": "CS2",
+        "max_kwh": 19.4076,
+        "arrival_soc": 0.702457,
+        "available_min": 955.91
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T16:45:47.760948",
+        "station": "CS2",
+        "max_kwh": 19.4076,
+        "arrival_soc": 0.702457,
+        "available_min": 955.91
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00037": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T06:31:06.971872",
+        "station": "CS2",
+        "max_kwh": 53.4395,
+        "arrival_soc": 0.203346,
+        "available_min": 900.56
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T06:31:06.971872",
+        "station": "CS2",
+        "max_kwh": 53.4395,
+        "arrival_soc": 0.203346,
+        "available_min": 900.56
+      },
+      "previous_first_power": "2025-05-20T04:01:00",
+      "previous_first_charge_kwh": 33.92
+    },
+    "agent_fleet_GIG_WORKER_00038": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T17:26:58.159776",
+        "station": "CS9",
+        "max_kwh": 40.4358,
+        "arrival_soc": 0.413407,
+        "available_min": 912.21
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T17:26:58.159776",
+        "station": "CS9",
+        "max_kwh": 40.4358,
+        "arrival_soc": 0.413407,
+        "available_min": 912.21
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00039": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T21:13:50.380664",
+        "station": "CS2",
+        "max_kwh": 41.5061,
+        "arrival_soc": 0.20679,
+        "available_min": 688.11
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T21:13:50.380664",
+        "station": "CS2",
+        "max_kwh": 41.5061,
+        "arrival_soc": 0.20679,
+        "available_min": 688.11
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00040": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T16:08:06.094675",
+        "station": "CS10",
+        "max_kwh": 7.968,
+        "arrival_soc": 0.865926,
+        "available_min": 996.86
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T16:08:06.094675",
+        "station": "CS10",
+        "max_kwh": 7.968,
+        "arrival_soc": 0.865926,
+        "available_min": 996.86
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00041": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T19:50:30.495572",
+        "station": "CS2",
+        "max_kwh": 18.7597,
+        "arrival_soc": 0.634531,
+        "available_min": 771.38
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T19:50:30.495572",
+        "station": "CS2",
+        "max_kwh": 18.7597,
+        "arrival_soc": 0.634531,
+        "available_min": 771.38
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00042": {
+      "best_without_prior_charge": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T20:36:59.724462",
+        "station": "CS2",
+        "max_kwh": 47.454,
+        "arrival_soc": 0.0763,
+        "available_min": 678.71
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T20:36:59.724462",
+        "station": "CS2",
+        "max_kwh": 47.454,
+        "arrival_soc": 0.0763,
+        "available_min": 678.71
+      },
+      "previous_first_power": "2025-05-20T14:30:00",
+      "previous_first_charge_kwh": 37.26
+    },
+    "agent_fleet_GIG_WORKER_00043": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T09:18:00.495572",
+        "station": "CS2",
+        "max_kwh": 30.2263,
+        "arrival_soc": 0.50867,
+        "available_min": 1332.88
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T09:18:00.495572",
+        "station": "CS2",
+        "max_kwh": 30.2263,
+        "arrival_soc": 0.50867,
+        "available_min": 1332.88
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00044": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T17:22:07.040773",
+        "station": "CS2",
+        "max_kwh": 39.8501,
+        "arrival_soc": 0.293094,
+        "available_min": 787.09
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T17:22:07.040773",
+        "station": "CS2",
+        "max_kwh": 39.8501,
+        "arrival_soc": 0.293094,
+        "available_min": 787.09
+      },
+      "previous_first_power": "2025-05-20T15:08:00",
+      "previous_first_charge_kwh": 25.07
+    },
+    "agent_fleet_GIG_WORKER_00045": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T18:14:14.574148",
+        "station": "CS2",
+        "max_kwh": 31.3101,
+        "arrival_soc": 0.395639,
+        "available_min": 852.99
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T18:14:14.574148",
+        "station": "CS2",
+        "max_kwh": 31.3101,
+        "arrival_soc": 0.395639,
+        "available_min": 852.99
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00046": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T09:45:34.863912",
+        "station": "CS2",
+        "max_kwh": 17.8801,
+        "arrival_soc": 0.558659,
+        "available_min": 1335.97
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T09:45:34.863912",
+        "station": "CS2",
+        "max_kwh": 17.8801,
+        "arrival_soc": 0.558659,
+        "available_min": 1335.97
+      },
+      "previous_first_power": "2025-05-20T10:47:00",
+      "previous_first_charge_kwh": 10.15
+    },
+    "agent_fleet_GIG_WORKER_00047": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T17:24:00.495572",
+        "station": "CS2",
+        "max_kwh": 43.3057,
+        "arrival_soc": 0.155624,
+        "available_min": 917.88
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T17:24:00.495572",
+        "station": "CS2",
+        "max_kwh": 43.3057,
+        "arrival_soc": 0.155624,
+        "available_min": 917.88
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00048": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T22:40:00.299893",
+        "station": "CS10",
+        "max_kwh": 46.6841,
+        "arrival_soc": 0.319105,
+        "available_min": 477.96
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T22:40:00.299893",
+        "station": "CS10",
+        "max_kwh": 46.6841,
+        "arrival_soc": 0.319105,
+        "available_min": 477.96
+      },
+      "previous_first_power": "2025-05-20T14:57:00",
+      "previous_first_charge_kwh": 30.73
+    },
+    "agent_fleet_GIG_WORKER_00049": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T16:30:40.389876",
+        "station": "CS2",
+        "max_kwh": 30.3844,
+        "arrival_soc": 0.481624,
+        "available_min": 675.86
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T16:30:40.389876",
+        "station": "CS2",
+        "max_kwh": 30.3844,
+        "arrival_soc": 0.481624,
+        "available_min": 675.86
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00050": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T12:52:51.724462",
+        "station": "CS2",
+        "max_kwh": 47.1598,
+        "arrival_soc": 0.090462,
+        "available_min": 1176.84
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T12:52:51.724462",
+        "station": "CS2",
+        "max_kwh": 47.1598,
+        "arrival_soc": 0.090462,
+        "available_min": 1176.84
+      },
+      "previous_first_power": "2025-05-20T00:28:00",
+      "previous_first_charge_kwh": 39.56
+    },
+    "agent_fleet_GIG_WORKER_00051": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T21:27:20.723962",
+        "station": "CS9",
+        "max_kwh": 11.9886,
+        "arrival_soc": 0.741871,
+        "available_min": 671.82
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T21:27:20.723962",
+        "station": "CS9",
+        "max_kwh": 11.9886,
+        "arrival_soc": 0.741871,
+        "available_min": 671.82
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00052": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T17:32:30.236034",
+        "station": "CS9",
+        "max_kwh": 31.0726,
+        "arrival_soc": 0.402223,
+        "available_min": 906.59
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T17:32:30.236034",
+        "station": "CS9",
+        "max_kwh": 31.0726,
+        "arrival_soc": 0.402223,
+        "available_min": 906.59
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00053": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T13:41:34.419839",
+        "station": "CS8",
+        "max_kwh": 35.5908,
+        "arrival_soc": 0.300735,
+        "available_min": 606.73
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T13:41:34.419839",
+        "station": "CS8",
+        "max_kwh": 35.5908,
+        "arrival_soc": 0.300735,
+        "available_min": 606.73
+      },
+      "previous_first_power": "2025-05-20T20:15:00",
+      "previous_first_charge_kwh": 31.4
+    },
+    "agent_fleet_GIG_WORKER_00054": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T20:56:55.236034",
+        "station": "CS9",
+        "max_kwh": 15.6585,
+        "arrival_soc": 0.789802,
+        "available_min": 702.18
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T20:56:55.236034",
+        "station": "CS9",
+        "max_kwh": 15.6585,
+        "arrival_soc": 0.789802,
+        "available_min": 702.18
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00055": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T04:35:03.626271",
+        "station": "CS7",
+        "max_kwh": 22.7175,
+        "arrival_soc": 0.394967,
+        "available_min": 1349.67
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T04:35:03.626271",
+        "station": "CS7",
+        "max_kwh": 22.7175,
+        "arrival_soc": 0.394967,
+        "available_min": 1349.67
+      },
+      "previous_first_power": "2025-05-20T05:03:00",
+      "previous_first_charge_kwh": 17.52
+    },
+    "agent_fleet_GIG_WORKER_00056": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T05:44:01.444035",
+        "station": "CS8",
+        "max_kwh": 23.9228,
+        "arrival_soc": 0.52918,
+        "available_min": 1322.12
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T05:44:01.444035",
+        "station": "CS8",
+        "max_kwh": 23.9228,
+        "arrival_soc": 0.52918,
+        "available_min": 1322.12
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00057": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T20:23:32.236034",
+        "station": "CS9",
+        "max_kwh": 49.6389,
+        "arrival_soc": 0.079512,
+        "available_min": 289.56
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T20:23:32.236034",
+        "station": "CS9",
+        "max_kwh": 49.6389,
+        "arrival_soc": 0.079512,
+        "available_min": 289.56
+      },
+      "previous_first_power": "2025-05-20T14:23:00",
+      "previous_first_charge_kwh": 29.26
+    },
+    "agent_fleet_GIG_WORKER_00058": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T08:10:42.642666",
+        "station": "CS10",
+        "max_kwh": 26.5091,
+        "arrival_soc": 0.471417,
+        "available_min": 1346.29
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T08:10:42.642666",
+        "station": "CS10",
+        "max_kwh": 26.5091,
+        "arrival_soc": 0.471417,
+        "available_min": 1346.29
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00059": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T14:54:08.419839",
+        "station": "CS8",
+        "max_kwh": 14.4121,
+        "arrival_soc": 0.724347,
+        "available_min": 1064.16
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T14:54:08.419839",
+        "station": "CS8",
+        "max_kwh": 14.4121,
+        "arrival_soc": 0.724347,
+        "available_min": 1064.16
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00060": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T17:23:21.736926",
+        "station": "CS10",
+        "max_kwh": 14.7336,
+        "arrival_soc": 0.742365,
+        "available_min": 917.28
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T17:23:21.736926",
+        "station": "CS10",
+        "max_kwh": 14.7336,
+        "arrival_soc": 0.742365,
+        "available_min": 917.28
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00061": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T22:05:49.953316",
+        "station": "CS2",
+        "max_kwh": 49.2562,
+        "arrival_soc": 0.296797,
+        "available_min": 632.07
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T22:05:49.953316",
+        "station": "CS2",
+        "max_kwh": 49.2562,
+        "arrival_soc": 0.296797,
+        "available_min": 632.07
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00062": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T16:31:50.701768",
+        "station": "CS9",
+        "max_kwh": 48.5814,
+        "arrival_soc": 0.085293,
+        "available_min": 846.4
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T16:31:50.701768",
+        "station": "CS9",
+        "max_kwh": 48.5814,
+        "arrival_soc": 0.085293,
+        "available_min": 846.4
+      },
+      "previous_first_power": "2025-05-20T03:22:00",
+      "previous_first_charge_kwh": 26.03
+    },
+    "agent_fleet_GIG_WORKER_00063": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T19:40:55.574148",
+        "station": "CS2",
+        "max_kwh": 45.5728,
+        "arrival_soc": 0.197383,
+        "available_min": 607.31
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T19:40:55.574148",
+        "station": "CS2",
+        "max_kwh": 45.5728,
+        "arrival_soc": 0.197383,
+        "available_min": 607.31
+      },
+      "previous_first_power": "2025-05-20T08:46:00",
+      "previous_first_charge_kwh": 27.85
+    },
+    "agent_fleet_GIG_WORKER_00064": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T18:24:55.562889",
+        "station": "CS10",
+        "max_kwh": 23.6529,
+        "arrival_soc": 0.494758,
+        "available_min": 790.55
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T18:24:55.562889",
+        "station": "CS10",
+        "max_kwh": 23.6529,
+        "arrival_soc": 0.494758,
+        "available_min": 790.55
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00065": {
+      "best_without_prior_charge": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T23:24:47.481024",
+        "station": "CS6",
+        "max_kwh": 61.9789,
+        "arrival_soc": 0.021998,
+        "available_min": 475.02
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T23:24:47.481024",
+        "station": "CS6",
+        "max_kwh": 61.9789,
+        "arrival_soc": 0.021998,
+        "available_min": 475.02
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00066": {
+      "best_without_prior_charge": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T19:05:32.498339",
+        "station": "CS9",
+        "max_kwh": 56.1304,
+        "arrival_soc": 0.211182,
+        "available_min": 781.56
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T19:05:32.498339",
+        "station": "CS9",
+        "max_kwh": 56.1304,
+        "arrival_soc": 0.211182,
+        "available_min": 781.56
+      },
+      "previous_first_power": "2025-05-20T15:12:00",
+      "previous_first_charge_kwh": 48.34
+    },
+    "agent_fleet_GIG_WORKER_00067": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:32:24.475602",
+        "station": "CS5",
+        "max_kwh": 58.2492,
+        "arrival_soc": 0.023218,
+        "available_min": 1027.04
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:32:24.475602",
+        "station": "CS5",
+        "max_kwh": 58.2492,
+        "arrival_soc": 0.023218,
+        "available_min": 1027.04
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00068": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T14:30:30.236034",
+        "station": "CS9",
+        "max_kwh": 17.2303,
+        "arrival_soc": 0.667969,
+        "available_min": 1088.59
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T14:30:30.236034",
+        "station": "CS9",
+        "max_kwh": 17.2303,
+        "arrival_soc": 0.667969,
+        "available_min": 1088.59
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00069": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T17:03:17.052749",
+        "station": "CS7",
+        "max_kwh": 45.621,
+        "arrival_soc": 0.040696,
+        "available_min": 186.99
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T17:03:17.052749",
+        "station": "CS7",
+        "max_kwh": 45.621,
+        "arrival_soc": 0.040696,
+        "available_min": 186.99
+      },
+      "previous_first_power": "2025-05-20T02:20:00",
+      "previous_first_charge_kwh": 38.64
+    },
+    "agent_fleet_GIG_WORKER_00070": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T19:23:24.337547",
+        "station": "CS2",
+        "max_kwh": 44.4503,
+        "arrival_soc": 0.24689,
+        "available_min": 797.61
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T19:23:24.337547",
+        "station": "CS2",
+        "max_kwh": 44.4503,
+        "arrival_soc": 0.24689,
+        "available_min": 797.61
+      },
+      "previous_first_power": "2025-05-20T14:42:00",
+      "previous_first_charge_kwh": 25.38
+    },
+    "agent_fleet_GIG_WORKER_00071": {
+      "best_without_prior_charge": {
+        "after_legs": 0,
+        "first_power": "2025-05-20T00:20:39.127148",
+        "station": "CS2",
+        "max_kwh": 25.0289,
+        "arrival_soc": 0.433993,
+        "available_min": 1343.45
+      },
+      "best_after_one_or_more_legs": null,
+      "previous_first_power": "2025-05-20T23:57:00",
+      "previous_first_charge_kwh": 28.97
+    },
+    "agent_fleet_GIG_WORKER_00072": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T17:45:31.648222",
+        "station": "CS9",
+        "max_kwh": 31.1572,
+        "arrival_soc": 0.449291,
+        "available_min": 890.54
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T17:45:31.648222",
+        "station": "CS9",
+        "max_kwh": 31.1572,
+        "arrival_soc": 0.449291,
+        "available_min": 890.54
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00073": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T18:17:42.562889",
+        "station": "CS10",
+        "max_kwh": 30.9525,
+        "arrival_soc": 0.401541,
+        "available_min": 858.77
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T18:17:42.562889",
+        "station": "CS10",
+        "max_kwh": 30.9525,
+        "arrival_soc": 0.401541,
+        "available_min": 858.77
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00074": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T12:48:40.760948",
+        "station": "CS2",
+        "max_kwh": 22.1962,
+        "arrival_soc": 0.436658,
+        "available_min": 1193.03
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T12:48:40.760948",
+        "station": "CS2",
+        "max_kwh": 22.1962,
+        "arrival_soc": 0.436658,
+        "available_min": 1193.03
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00075": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T15:45:43.724462",
+        "station": "CS2",
+        "max_kwh": 34.9324,
+        "arrival_soc": 0.32232,
+        "available_min": 1003.97
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T15:45:43.724462",
+        "station": "CS2",
+        "max_kwh": 34.9324,
+        "arrival_soc": 0.32232,
+        "available_min": 1003.97
+      },
+      "previous_first_power": "2025-05-20T13:45:00",
+      "previous_first_charge_kwh": 17.94
+    },
+    "agent_fleet_GIG_WORKER_00076": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T14:08:48.642666",
+        "station": "CS10",
+        "max_kwh": 16.3776,
+        "arrival_soc": 0.682012,
+        "available_min": 1116.19
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T14:08:48.642666",
+        "station": "CS10",
+        "max_kwh": 16.3776,
+        "arrival_soc": 0.682012,
+        "available_min": 1116.19
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00077": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T11:31:08.419839",
+        "station": "CS8",
+        "max_kwh": 24.9283,
+        "arrival_soc": 0.522813,
+        "available_min": 1140.16
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T11:31:08.419839",
+        "station": "CS8",
+        "max_kwh": 24.9283,
+        "arrival_soc": 0.522813,
+        "available_min": 1140.16
+      },
+      "previous_first_power": "2025-05-20T12:08:00",
+      "previous_first_charge_kwh": 17.25
+    },
+    "agent_fleet_GIG_WORKER_00078": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T20:39:45.784264",
+        "station": "CS10",
+        "max_kwh": 52.3485,
+        "arrival_soc": 0.228141,
+        "available_min": 623.65
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T20:39:45.784264",
+        "station": "CS10",
+        "max_kwh": 52.3485,
+        "arrival_soc": 0.228141,
+        "available_min": 623.65
+      },
+      "previous_first_power": "2025-05-20T08:12:00",
+      "previous_first_charge_kwh": 3.35
+    },
+    "agent_fleet_GIG_WORKER_00079": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T10:12:07.236034",
+        "station": "CS9",
+        "max_kwh": 34.9663,
+        "arrival_soc": 0.202582,
+        "available_min": 1334.98
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T10:12:07.236034",
+        "station": "CS9",
+        "max_kwh": 34.9663,
+        "arrival_soc": 0.202582,
+        "available_min": 1334.98
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00080": {
+      "best_without_prior_charge": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T19:42:50.701768",
+        "station": "CS9",
+        "max_kwh": 37.7931,
+        "arrival_soc": 0.327151,
+        "available_min": 617.4
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T19:42:50.701768",
+        "station": "CS9",
+        "max_kwh": 37.7931,
+        "arrival_soc": 0.327151,
+        "available_min": 617.4
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00081": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T12:22:21.187540",
+        "station": "CS2",
+        "max_kwh": 40.5871,
+        "arrival_soc": 0.097292,
+        "available_min": 1103.69
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T12:22:21.187540",
+        "station": "CS2",
+        "max_kwh": 40.5871,
+        "arrival_soc": 0.097292,
+        "available_min": 1103.69
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00082": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T19:07:15.685569",
+        "station": "CS9",
+        "max_kwh": 50.4746,
+        "arrival_soc": 0.271694,
+        "available_min": 752.65
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T19:07:15.685569",
+        "station": "CS9",
+        "max_kwh": 50.4746,
+        "arrival_soc": 0.271694,
+        "available_min": 752.65
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00083": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T02:50:53.310422",
+        "station": "CS9",
+        "max_kwh": 15.7505,
+        "arrival_soc": 0.699495,
+        "available_min": 1348.43
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T02:50:53.310422",
+        "station": "CS9",
+        "max_kwh": 15.7505,
+        "arrival_soc": 0.699495,
+        "available_min": 1348.43
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00084": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T12:07:43.965500",
+        "station": "CS2",
+        "max_kwh": 23.1714,
+        "arrival_soc": 0.578287,
+        "available_min": 1229.69
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T12:07:43.965500",
+        "station": "CS2",
+        "max_kwh": 23.1714,
+        "arrival_soc": 0.578287,
+        "available_min": 1229.69
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00085": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T15:14:02.444035",
+        "station": "CS8",
+        "max_kwh": 32.5807,
+        "arrival_soc": 0.362588,
+        "available_min": 1028.1
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T15:14:02.444035",
+        "station": "CS8",
+        "max_kwh": 32.5807,
+        "arrival_soc": 0.362588,
+        "available_min": 1028.1
+      },
+      "previous_first_power": "2025-05-20T13:35:00",
+      "previous_first_charge_kwh": 21.27
+    },
+    "agent_fleet_GIG_WORKER_00086": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T13:08:55.337547",
+        "station": "CS2",
+        "max_kwh": 41.3843,
+        "arrival_soc": 0.241188,
+        "available_min": 1172.09
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T13:08:55.337547",
+        "station": "CS2",
+        "max_kwh": 41.3843,
+        "arrival_soc": 0.241188,
+        "available_min": 1172.09
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00087": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T15:15:17.274191",
+        "station": "CS9",
+        "max_kwh": 53.5255,
+        "arrival_soc": 0.040093,
+        "available_min": 165.62
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T15:15:17.274191",
+        "station": "CS9",
+        "max_kwh": 53.5255,
+        "arrival_soc": 0.040093,
+        "available_min": 165.62
+      },
+      "previous_first_power": "2025-05-20T00:42:00",
+      "previous_first_charge_kwh": 37.28
+    },
+    "agent_fleet_GIG_WORKER_00088": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T13:36:58.724462",
+        "station": "CS2",
+        "max_kwh": 36.8188,
+        "arrival_soc": 0.123275,
+        "available_min": 862.72
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T13:36:58.724462",
+        "station": "CS2",
+        "max_kwh": 36.8188,
+        "arrival_soc": 0.123275,
+        "available_min": 862.72
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00089": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T16:27:21.498339",
+        "station": "CS9",
+        "max_kwh": 17.9931,
+        "arrival_soc": 0.635841,
+        "available_min": 968.74
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T16:27:21.498339",
+        "station": "CS9",
+        "max_kwh": 17.9931,
+        "arrival_soc": 0.635841,
+        "available_min": 968.74
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00090": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:48:42.945079",
+        "station": "CS2",
+        "max_kwh": 43.4324,
+        "arrival_soc": 0.17909,
+        "available_min": 742.24
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:48:42.945079",
+        "station": "CS2",
+        "max_kwh": 43.4324,
+        "arrival_soc": 0.17909,
+        "available_min": 742.24
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00091": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T12:56:07.073008",
+        "station": "CS2",
+        "max_kwh": 28.8759,
+        "arrival_soc": 0.388036,
+        "available_min": 1050.08
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T12:56:07.073008",
+        "station": "CS2",
+        "max_kwh": 28.8759,
+        "arrival_soc": 0.388036,
+        "available_min": 1050.08
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00092": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T17:23:06.404736",
+        "station": "CS2",
+        "max_kwh": 46.0821,
+        "arrival_soc": 0.202723,
+        "available_min": 806.38
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T17:23:06.404736",
+        "station": "CS2",
+        "max_kwh": 46.0821,
+        "arrival_soc": 0.202723,
+        "available_min": 806.38
+      },
+      "previous_first_power": "2025-05-20T00:09:00",
+      "previous_first_charge_kwh": 27.12
+    },
+    "agent_fleet_GIG_WORKER_00093": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T08:12:41.771052",
+        "station": "CS2",
+        "max_kwh": 38.116,
+        "arrival_soc": 0.26118,
+        "available_min": 368.44
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T08:12:41.771052",
+        "station": "CS2",
+        "max_kwh": 38.116,
+        "arrival_soc": 0.26118,
+        "available_min": 368.44
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00094": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T10:41:03.626271",
+        "station": "CS7",
+        "max_kwh": 33.7139,
+        "arrival_soc": 0.312511,
+        "available_min": 1293.67
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T10:41:03.626271",
+        "station": "CS7",
+        "max_kwh": 33.7139,
+        "arrival_soc": 0.312511,
+        "available_min": 1293.67
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00095": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T23:14:43.194089",
+        "station": "CS1",
+        "max_kwh": 46.7275,
+        "arrival_soc": 0.024971,
+        "available_min": 119.1
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T23:14:43.194089",
+        "station": "CS1",
+        "max_kwh": 46.7275,
+        "arrival_soc": 0.024971,
+        "available_min": 119.1
+      },
+      "previous_first_power": "2025-05-20T02:49:00",
+      "previous_first_charge_kwh": 35.72
+    },
+    "agent_fleet_GIG_WORKER_00096": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T15:58:42.823784",
+        "station": "CS2",
+        "max_kwh": 47.7197,
+        "arrival_soc": 0.085775,
+        "available_min": 382.19
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T15:58:42.823784",
+        "station": "CS2",
+        "max_kwh": 47.7197,
+        "arrival_soc": 0.085775,
+        "available_min": 382.19
+      },
+      "previous_first_power": "2025-05-20T10:44:00",
+      "previous_first_charge_kwh": 8.25
+    },
+    "agent_fleet_GIG_WORKER_00097": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T19:28:06.971872",
+        "station": "CS2",
+        "max_kwh": 26.3073,
+        "arrival_soc": 0.471535,
+        "available_min": 781.56
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T19:28:06.971872",
+        "station": "CS2",
+        "max_kwh": 26.3073,
+        "arrival_soc": 0.471535,
+        "available_min": 781.56
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00098": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T20:00:03.991015",
+        "station": "CS9",
+        "max_kwh": 40.6219,
+        "arrival_soc": 0.20392,
+        "available_min": 242.08
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T20:00:03.991015",
+        "station": "CS9",
+        "max_kwh": 40.6219,
+        "arrival_soc": 0.20392,
+        "available_min": 242.08
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00099": {
+      "best_without_prior_charge": {
+        "after_legs": 8,
+        "first_power": "2025-05-20T21:05:25.462475",
+        "station": "CS2",
+        "max_kwh": 42.2997,
+        "arrival_soc": 0.347788,
+        "available_min": 608.98
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 8,
+        "first_power": "2025-05-20T21:05:25.462475",
+        "station": "CS2",
+        "max_kwh": 42.2997,
+        "arrival_soc": 0.347788,
+        "available_min": 608.98
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00100": {
+      "best_without_prior_charge": {
+        "after_legs": 8,
+        "first_power": "2025-05-20T14:08:23.634455",
+        "station": "CS10",
+        "max_kwh": 32.0381,
+        "arrival_soc": 0.427532,
+        "available_min": 894.43
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 8,
+        "first_power": "2025-05-20T14:08:23.634455",
+        "station": "CS10",
+        "max_kwh": 32.0381,
+        "arrival_soc": 0.427532,
+        "available_min": 894.43
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00101": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T17:55:14.588195",
+        "station": "CS10",
+        "max_kwh": 26.8825,
+        "arrival_soc": 0.484123,
+        "available_min": 892.29
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T17:55:14.588195",
+        "station": "CS10",
+        "max_kwh": 26.8825,
+        "arrival_soc": 0.484123,
+        "available_min": 892.29
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00102": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T17:39:36.945079",
+        "station": "CS2",
+        "max_kwh": 31.2142,
+        "arrival_soc": 0.192587,
+        "available_min": 612.34
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T17:39:36.945079",
+        "station": "CS2",
+        "max_kwh": 31.2142,
+        "arrival_soc": 0.192587,
+        "available_min": 612.34
+      },
+      "previous_first_power": "2025-05-20T14:41:00",
+      "previous_first_charge_kwh": 17.61
+    },
+    "agent_fleet_GIG_WORKER_00103": {
+      "best_without_prior_charge": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T16:03:35.724462",
+        "station": "CS2",
+        "max_kwh": 57.1427,
+        "arrival_soc": 0.221297,
+        "available_min": 684.11
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T16:03:35.724462",
+        "station": "CS2",
+        "max_kwh": 57.1427,
+        "arrival_soc": 0.221297,
+        "available_min": 684.11
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00104": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T17:31:34.470980",
+        "station": "CS10",
+        "max_kwh": 57.5176,
+        "arrival_soc": 0.147264,
+        "available_min": 844.64
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T17:31:34.470980",
+        "station": "CS10",
+        "max_kwh": 57.5176,
+        "arrival_soc": 0.147264,
+        "available_min": 844.64
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00105": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T22:33:08.419839",
+        "station": "CS8",
+        "max_kwh": 38.963,
+        "arrival_soc": 0.328261,
+        "available_min": 583.16
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T22:33:08.419839",
+        "station": "CS8",
+        "max_kwh": 38.963,
+        "arrival_soc": 0.328261,
+        "available_min": 583.16
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00106": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T05:56:37.389876",
+        "station": "CS2",
+        "max_kwh": 59.9751,
+        "arrival_soc": 0.190874,
+        "available_min": 353.91
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T05:56:37.389876",
+        "station": "CS2",
+        "max_kwh": 59.9751,
+        "arrival_soc": 0.190874,
+        "available_min": 353.91
+      },
+      "previous_first_power": "2025-05-20T02:02:00",
+      "previous_first_charge_kwh": 50.31
+    },
+    "agent_fleet_GIG_WORKER_00107": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T20:04:03.991015",
+        "station": "CS9",
+        "max_kwh": 45.6364,
+        "arrival_soc": 0.123504,
+        "available_min": 697.08
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T20:04:03.991015",
+        "station": "CS9",
+        "max_kwh": 45.6364,
+        "arrival_soc": 0.123504,
+        "available_min": 697.08
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00108": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T12:05:55.236034",
+        "station": "CS9",
+        "max_kwh": 20.4782,
+        "arrival_soc": 0.508034,
+        "available_min": 1012.18
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T12:05:55.236034",
+        "station": "CS9",
+        "max_kwh": 20.4782,
+        "arrival_soc": 0.508034,
+        "available_min": 1012.18
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00109": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T17:23:44.435467",
+        "station": "CS10",
+        "max_kwh": 31.0325,
+        "arrival_soc": 0.484897,
+        "available_min": 899.46
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T17:23:44.435467",
+        "station": "CS10",
+        "max_kwh": 31.0325,
+        "arrival_soc": 0.484897,
+        "available_min": 899.46
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00110": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T18:49:55.236034",
+        "station": "CS9",
+        "max_kwh": 34.1961,
+        "arrival_soc": 0.245654,
+        "available_min": 829.18
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T18:49:55.236034",
+        "station": "CS9",
+        "max_kwh": 34.1961,
+        "arrival_soc": 0.245654,
+        "available_min": 829.18
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00111": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T21:10:45.588195",
+        "station": "CS10",
+        "max_kwh": 15.4704,
+        "arrival_soc": 0.698104,
+        "available_min": 588.77
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T21:10:45.588195",
+        "station": "CS10",
+        "max_kwh": 15.4704,
+        "arrival_soc": 0.698104,
+        "available_min": 588.77
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00112": {
+      "best_without_prior_charge": {
+        "after_legs": 10,
+        "first_power": "2025-05-20T16:49:55.236034",
+        "station": "CS9",
+        "max_kwh": 43.9413,
+        "arrival_soc": 0.252934,
+        "available_min": 714.18
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 10,
+        "first_power": "2025-05-20T16:49:55.236034",
+        "station": "CS9",
+        "max_kwh": 43.9413,
+        "arrival_soc": 0.252934,
+        "available_min": 714.18
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00113": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T16:40:18.648222",
+        "station": "CS9",
+        "max_kwh": 25.6275,
+        "arrival_soc": 0.643563,
+        "available_min": 955.75
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T16:40:18.648222",
+        "station": "CS9",
+        "max_kwh": 25.6275,
+        "arrival_soc": 0.643563,
+        "available_min": 955.75
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00114": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T15:33:11.822536",
+        "station": "CS2",
+        "max_kwh": 16.864,
+        "arrival_soc": 0.689626,
+        "available_min": 1024.68
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T15:33:11.822536",
+        "station": "CS2",
+        "max_kwh": 16.864,
+        "arrival_soc": 0.689626,
+        "available_min": 1024.68
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00115": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T03:09:14.784626",
+        "station": "CS2",
+        "max_kwh": 47.4979,
+        "arrival_soc": 0.279984,
+        "available_min": 1118.8
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T03:09:14.784626",
+        "station": "CS2",
+        "max_kwh": 47.4979,
+        "arrival_soc": 0.279984,
+        "available_min": 1118.8
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00116": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:28:16.736926",
+        "station": "CS10",
+        "max_kwh": 31.6508,
+        "arrival_soc": 0.509177,
+        "available_min": 1032.36
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:28:16.736926",
+        "station": "CS10",
+        "max_kwh": 31.6508,
+        "arrival_soc": 0.509177,
+        "available_min": 1032.36
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00117": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T21:51:51.724462",
+        "station": "CS2",
+        "max_kwh": 23.7699,
+        "arrival_soc": 0.651427,
+        "available_min": 253.84
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T21:51:51.724462",
+        "station": "CS2",
+        "max_kwh": 23.7699,
+        "arrival_soc": 0.651427,
+        "available_min": 253.84
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00118": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T19:08:33.601202",
+        "station": "CS2",
+        "max_kwh": 17.9002,
+        "arrival_soc": 0.562168,
+        "available_min": 806.7
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T19:08:33.601202",
+        "station": "CS2",
+        "max_kwh": 17.9002,
+        "arrival_soc": 0.562168,
+        "available_min": 806.7
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00119": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T16:14:34.419839",
+        "station": "CS8",
+        "max_kwh": 39.4395,
+        "arrival_soc": 0.232951,
+        "available_min": 983.73
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T16:14:34.419839",
+        "station": "CS8",
+        "max_kwh": 39.4395,
+        "arrival_soc": 0.232951,
+        "available_min": 983.73
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00120": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T10:11:10.241443",
+        "station": "CS10",
+        "max_kwh": 40.9171,
+        "arrival_soc": 0.238368,
+        "available_min": 1350.19
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T10:11:10.241443",
+        "station": "CS10",
+        "max_kwh": 40.9171,
+        "arrival_soc": 0.238368,
+        "available_min": 1350.19
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00121": {
+      "best_without_prior_charge": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T23:52:49.724462",
+        "station": "CS2",
+        "max_kwh": 44.8328,
+        "arrival_soc": 0.124371,
+        "available_min": 495.87
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T23:52:49.724462",
+        "station": "CS2",
+        "max_kwh": 44.8328,
+        "arrival_soc": 0.124371,
+        "available_min": 495.87
+      },
+      "previous_first_power": "2025-05-20T14:27:00",
+      "previous_first_charge_kwh": 19.32
+    },
+    "agent_fleet_GIG_WORKER_00122": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T19:29:04.792702",
+        "station": "CS2",
+        "max_kwh": 48.9775,
+        "arrival_soc": 0.322296,
+        "available_min": 783.87
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T19:29:04.792702",
+        "station": "CS2",
+        "max_kwh": 48.9775,
+        "arrival_soc": 0.322296,
+        "available_min": 783.87
+      },
+      "previous_first_power": "2025-05-20T21:28:00",
+      "previous_first_charge_kwh": 42.24
+    },
+    "agent_fleet_GIG_WORKER_00123": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T16:35:25.462475",
+        "station": "CS2",
+        "max_kwh": 27.0951,
+        "arrival_soc": 0.508698,
+        "available_min": 812.98
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T16:35:25.462475",
+        "station": "CS2",
+        "max_kwh": 27.0951,
+        "arrival_soc": 0.508698,
+        "available_min": 812.98
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00124": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T10:39:43.101170",
+        "station": "CS1",
+        "max_kwh": 35.5498,
+        "arrival_soc": 0.034132,
+        "available_min": 1165.53
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T10:39:43.101170",
+        "station": "CS1",
+        "max_kwh": 35.5498,
+        "arrival_soc": 0.034132,
+        "available_min": 1165.53
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00125": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T11:00:37.271322",
+        "station": "CS2",
+        "max_kwh": 42.3709,
+        "arrival_soc": 0.205276,
+        "available_min": 1277.2
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T11:00:37.271322",
+        "station": "CS2",
+        "max_kwh": 42.3709,
+        "arrival_soc": 0.205276,
+        "available_min": 1277.2
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00126": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T17:46:16.810792",
+        "station": "CS9",
+        "max_kwh": 30.0949,
+        "arrival_soc": 0.527876,
+        "available_min": 886.35
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T17:46:16.810792",
+        "station": "CS9",
+        "max_kwh": 30.0949,
+        "arrival_soc": 0.527876,
+        "available_min": 886.35
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00127": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:30:08.680322",
+        "station": "CS2",
+        "max_kwh": 41.071,
+        "arrival_soc": 0.410533,
+        "available_min": 1029.31
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:30:08.680322",
+        "station": "CS2",
+        "max_kwh": 41.071,
+        "arrival_soc": 0.410533,
+        "available_min": 1029.31
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00128": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T11:42:45.945079",
+        "station": "CS2",
+        "max_kwh": 36.2692,
+        "arrival_soc": 0.311831,
+        "available_min": 1201.19
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T11:42:45.945079",
+        "station": "CS2",
+        "max_kwh": 36.2692,
+        "arrival_soc": 0.311831,
+        "available_min": 1201.19
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00129": {
+      "best_without_prior_charge": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T20:45:44.127148",
+        "station": "CS2",
+        "max_kwh": 35.6694,
+        "arrival_soc": 0.293982,
+        "available_min": 718.37
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T20:45:44.127148",
+        "station": "CS2",
+        "max_kwh": 35.6694,
+        "arrival_soc": 0.293982,
+        "available_min": 718.37
+      },
+      "previous_first_power": "2025-05-20T22:10:00",
+      "previous_first_charge_kwh": 30.69
+    },
+    "agent_fleet_GIG_WORKER_00130": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T21:53:26.574148",
+        "station": "CS2",
+        "max_kwh": 26.7,
+        "arrival_soc": 0.531447,
+        "available_min": 640.79
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T21:53:26.574148",
+        "station": "CS2",
+        "max_kwh": 26.7,
+        "arrival_soc": 0.531447,
+        "available_min": 640.79
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00131": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T13:33:58.711662",
+        "station": "CS2",
+        "max_kwh": 30.832,
+        "arrival_soc": 0.39731,
+        "available_min": 661.37
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T13:33:58.711662",
+        "station": "CS2",
+        "max_kwh": 30.832,
+        "arrival_soc": 0.39731,
+        "available_min": 661.37
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00132": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T14:07:58.711662",
+        "station": "CS2",
+        "max_kwh": 27.4415,
+        "arrival_soc": 0.399568,
+        "available_min": 1024.37
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T14:07:58.711662",
+        "station": "CS2",
+        "max_kwh": 27.4415,
+        "arrival_soc": 0.399568,
+        "available_min": 1024.37
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00133": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T08:28:11.419839",
+        "station": "CS8",
+        "max_kwh": 37.8936,
+        "arrival_soc": 0.342074,
+        "available_min": 1020.11
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T08:28:11.419839",
+        "station": "CS8",
+        "max_kwh": 37.8936,
+        "arrival_soc": 0.342074,
+        "available_min": 1020.11
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00134": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T17:18:50.380664",
+        "station": "CS2",
+        "max_kwh": 37.4075,
+        "arrival_soc": 0.225481,
+        "available_min": 913.11
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T17:18:50.380664",
+        "station": "CS2",
+        "max_kwh": 37.4075,
+        "arrival_soc": 0.225481,
+        "available_min": 913.11
+      },
+      "previous_first_power": "2025-05-20T13:43:00",
+      "previous_first_charge_kwh": 31.45
+    },
+    "agent_fleet_GIG_WORKER_00135": {
+      "best_without_prior_charge": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T21:02:40.450059",
+        "station": "CS4",
+        "max_kwh": 60.2818,
+        "arrival_soc": 0.025987,
+        "available_min": 576.39
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T21:02:40.450059",
+        "station": "CS4",
+        "max_kwh": 60.2818,
+        "arrival_soc": 0.025987,
+        "available_min": 576.39
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00136": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:16:15.321435",
+        "station": "CS1",
+        "max_kwh": 40.2982,
+        "arrival_soc": 0.023181,
+        "available_min": 313.49
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:16:15.321435",
+        "station": "CS1",
+        "max_kwh": 40.2982,
+        "arrival_soc": 0.023181,
+        "available_min": 313.49
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00137": {
+      "best_without_prior_charge": {
+        "after_legs": 8,
+        "first_power": "2025-05-20T20:45:07.798314",
+        "station": "CS2",
+        "max_kwh": 23.1102,
+        "arrival_soc": 0.459249,
+        "available_min": 714.39
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 8,
+        "first_power": "2025-05-20T20:45:07.798314",
+        "station": "CS2",
+        "max_kwh": 23.1102,
+        "arrival_soc": 0.459249,
+        "available_min": 714.39
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00138": {
+      "best_without_prior_charge": {
+        "after_legs": 1,
+        "first_power": "2025-05-20T02:47:52.435467",
+        "station": "CS10",
+        "max_kwh": 40.8843,
+        "arrival_soc": 0.197414,
+        "available_min": 963.32
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 1,
+        "first_power": "2025-05-20T02:47:52.435467",
+        "station": "CS10",
+        "max_kwh": 40.8843,
+        "arrival_soc": 0.197414,
+        "available_min": 963.32
+      },
+      "previous_first_power": "2025-05-20T00:16:00",
+      "previous_first_charge_kwh": 30.28
+    },
+    "agent_fleet_GIG_WORKER_00139": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T20:15:47.498339",
+        "station": "CS9",
+        "max_kwh": 19.0936,
+        "arrival_soc": 0.681992,
+        "available_min": 693.31
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T20:15:47.498339",
+        "station": "CS9",
+        "max_kwh": 19.0936,
+        "arrival_soc": 0.681992,
+        "available_min": 693.31
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00140": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T07:37:53.470980",
+        "station": "CS10",
+        "max_kwh": 21.3583,
+        "arrival_soc": 0.580009,
+        "available_min": 1123.32
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T07:37:53.470980",
+        "station": "CS10",
+        "max_kwh": 21.3583,
+        "arrival_soc": 0.580009,
+        "available_min": 1123.32
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00141": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:11:09.419839",
+        "station": "CS8",
+        "max_kwh": 40.9092,
+        "arrival_soc": 0.159432,
+        "available_min": 752.14
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:11:09.419839",
+        "station": "CS8",
+        "max_kwh": 40.9092,
+        "arrival_soc": 0.159432,
+        "available_min": 752.14
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00142": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T12:51:24.337547",
+        "station": "CS2",
+        "max_kwh": 45.1308,
+        "arrival_soc": 0.156735,
+        "available_min": 1086.61
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T12:51:24.337547",
+        "station": "CS2",
+        "max_kwh": 45.1308,
+        "arrival_soc": 0.156735,
+        "available_min": 1086.61
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00143": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T19:28:09.419839",
+        "station": "CS8",
+        "max_kwh": 46.1173,
+        "arrival_soc": 0.245817,
+        "available_min": 697.14
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T19:28:09.419839",
+        "station": "CS8",
+        "max_kwh": 46.1173,
+        "arrival_soc": 0.245817,
+        "available_min": 697.14
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00144": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:46:58.945079",
+        "station": "CS2",
+        "max_kwh": 37.5409,
+        "arrival_soc": 0.277183,
+        "available_min": 748.98
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T15:46:58.945079",
+        "station": "CS2",
+        "max_kwh": 37.5409,
+        "arrival_soc": 0.277183,
+        "available_min": 748.98
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00145": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T05:06:02.035640",
+        "station": "CS2",
+        "max_kwh": 40.1461,
+        "arrival_soc": 0.05241,
+        "available_min": 849.22
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T05:06:02.035640",
+        "station": "CS2",
+        "max_kwh": 40.1461,
+        "arrival_soc": 0.05241,
+        "available_min": 849.22
+      },
+      "previous_first_power": "2025-05-20T00:51:00",
+      "previous_first_charge_kwh": 28.47
+    },
+    "agent_fleet_GIG_WORKER_00146": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T18:45:27.444035",
+        "station": "CS8",
+        "max_kwh": 25.5925,
+        "arrival_soc": 0.32506,
+        "available_min": 838.69
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T18:45:27.444035",
+        "station": "CS8",
+        "max_kwh": 25.5925,
+        "arrival_soc": 0.32506,
+        "available_min": 838.69
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00147": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T22:04:16.838575",
+        "station": "CS9",
+        "max_kwh": 33.1722,
+        "arrival_soc": 0.15009,
+        "available_min": 613.62
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T22:04:16.838575",
+        "station": "CS9",
+        "max_kwh": 33.1722,
+        "arrival_soc": 0.15009,
+        "available_min": 613.62
+      },
+      "previous_first_power": "2025-05-20T22:31:00",
+      "previous_first_charge_kwh": 31.11
+    },
+    "agent_fleet_GIG_WORKER_00148": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T13:39:49.785089",
+        "station": "CS2",
+        "max_kwh": 43.0287,
+        "arrival_soc": 0.388939,
+        "available_min": 881.84
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T13:39:49.785089",
+        "station": "CS2",
+        "max_kwh": 43.0287,
+        "arrival_soc": 0.388939,
+        "available_min": 881.84
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00149": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T17:56:32.236034",
+        "station": "CS9",
+        "max_kwh": 37.5173,
+        "arrival_soc": 0.284796,
+        "available_min": 877.56
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T17:56:32.236034",
+        "station": "CS9",
+        "max_kwh": 37.5173,
+        "arrival_soc": 0.284796,
+        "available_min": 877.56
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00150": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T23:06:45.760948",
+        "station": "CS2",
+        "max_kwh": 13.1697,
+        "arrival_soc": 0.656043,
+        "available_min": 574.94
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T23:06:45.760948",
+        "station": "CS2",
+        "max_kwh": 13.1697,
+        "arrival_soc": 0.656043,
+        "available_min": 574.94
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00151": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T19:53:21.435467",
+        "station": "CS10",
+        "max_kwh": 45.279,
+        "arrival_soc": 0.23549,
+        "available_min": 155.84
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T19:53:21.435467",
+        "station": "CS10",
+        "max_kwh": 45.279,
+        "arrival_soc": 0.23549,
+        "available_min": 155.84
+      },
+      "previous_first_power": "2025-05-20T20:35:00",
+      "previous_first_charge_kwh": 40.57
+    },
+    "agent_fleet_GIG_WORKER_00152": {
+      "best_without_prior_charge": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T10:46:51.724462",
+        "station": "CS2",
+        "max_kwh": 28.5911,
+        "arrival_soc": 0.230941,
+        "available_min": 1302.84
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 2,
+        "first_power": "2025-05-20T10:46:51.724462",
+        "station": "CS2",
+        "max_kwh": 28.5911,
+        "arrival_soc": 0.230941,
+        "available_min": 1302.84
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00153": {
+      "best_without_prior_charge": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T18:15:55.562889",
+        "station": "CS10",
+        "max_kwh": 21.7188,
+        "arrival_soc": 0.62687,
+        "available_min": 775.55
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 5,
+        "first_power": "2025-05-20T18:15:55.562889",
+        "station": "CS10",
+        "max_kwh": 21.7188,
+        "arrival_soc": 0.62687,
+        "available_min": 775.55
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    },
+    "agent_fleet_GIG_WORKER_00154": {
+      "best_without_prior_charge": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T16:55:23.058779",
+        "station": "CS2",
+        "max_kwh": 39.1385,
+        "arrival_soc": 0.232339,
+        "available_min": 945.71
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 6,
+        "first_power": "2025-05-20T16:55:23.058779",
+        "station": "CS2",
+        "max_kwh": 39.1385,
+        "arrival_soc": 0.232339,
+        "available_min": 945.71
+      },
+      "previous_first_power": "2025-05-20T15:48:00",
+      "previous_first_charge_kwh": 29.21
+    },
+    "agent_fleet_GIG_WORKER_00155": {
+      "best_without_prior_charge": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T06:45:10.857872",
+        "station": "CS4",
+        "max_kwh": 50.3461,
+        "arrival_soc": 0.024937,
+        "available_min": 294.52
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 3,
+        "first_power": "2025-05-20T06:45:10.857872",
+        "station": "CS4",
+        "max_kwh": 50.3461,
+        "arrival_soc": 0.024937,
+        "available_min": 294.52
+      },
+      "previous_first_power": "2025-05-20T00:20:00",
+      "previous_first_charge_kwh": 37.46
+    },
+    "agent_fleet_GIG_WORKER_00156": {
+      "best_without_prior_charge": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T20:53:47.419839",
+        "station": "CS8",
+        "max_kwh": 40.0328,
+        "arrival_soc": 0.314634,
+        "available_min": 614.51
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 7,
+        "first_power": "2025-05-20T20:53:47.419839",
+        "station": "CS8",
+        "max_kwh": 40.0328,
+        "arrival_soc": 0.314634,
+        "available_min": 614.51
+      },
+      "previous_first_power": "2025-05-20T16:13:00",
+      "previous_first_charge_kwh": 16.75
+    },
+    "agent_fleet_GIG_WORKER_00157": {
+      "best_without_prior_charge": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T20:56:26.574148",
+        "station": "CS2",
+        "max_kwh": 15.2536,
+        "arrival_soc": 0.767465,
+        "available_min": 697.79
+      },
+      "best_after_one_or_more_legs": {
+        "after_legs": 4,
+        "first_power": "2025-05-20T20:56:26.574148",
+        "station": "CS2",
+        "max_kwh": 15.2536,
+        "arrival_soc": 0.767465,
+        "available_min": 697.79
+      },
+      "previous_first_power": null,
+      "previous_first_charge_kwh": null
+    }
+  }
+}

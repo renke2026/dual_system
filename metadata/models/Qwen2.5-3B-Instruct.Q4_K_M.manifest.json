@@ -1,0 +1,10 @@
+{
+  "model": "Qwen2.5-3B-Instruct",
+  "gguf": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\.cache\\local_models\\Qwen2.5-3B-Instruct.Q4_K_M.gguf",
+  "gguf_size": 2104932768,
+  "gguf_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "precision": "Q4_K_M",
+  "source": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/main/qwen2.5-3b-instruct-q4_k_m.gguf",
+  "mirror": "https://modelscope.cn/models/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/master/qwen2.5-3b-instruct-q4_k_m.gguf",
+  "runtime_tag": "b12556"
+}

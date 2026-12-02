@@ -1,0 +1,36 @@
+{
+  "jobs_sha256": "7b38629f89cae36a6ab74793ac30be87709745b6b9f91b3d6685877ccd68a7c2",
+  "jobs": {
+    "full": {
+      "status": "completed",
+      "attempt": 1,
+      "output": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_parked_fast_recheck\\runs\\full\\attempt_1",
+      "started_at": 1795515504.481569,
+      "pid": 30796,
+      "exit_code": 0,
+      "finished_at": 1795516539.147533
+    },
+    "rule": {
+      "status": "completed",
+      "attempt": 1,
+      "output": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_parked_fast_recheck\\runs\\rule\\attempt_1",
+      "started_at": 1795515504.4871995,
+      "pid": 22372,
+      "exit_code": 0,
+      "finished_at": 1795515877.900313
+    },
+    "mnl": {
+      "status": "completed",
+      "attempt": 1,
+      "output": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_parked_fast_recheck\\runs\\mnl\\attempt_1",
+      "started_at": 1795515877.9028108,
+      "pid": 30776,
+      "exit_code": 0,
+      "finished_at": 1795516270.6893027
+    }
+  },
+  "coordinator_pid": null,
+  "api_budget": 4,
+  "effective_api_budget": 4,
+  "precision": "Q4_K_M"
+}

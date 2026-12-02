@@ -1,0 +1,107 @@
+{
+  "mode": "extrapolation",
+  "estimated_daily_api_calls": 460800,
+  "estimated_input_tokens": 544144800,
+  "estimated_output_tokens": 89316000,
+  "estimated_total_tokens": 633460800,
+  "estimated_wall_s": 523423.90398983366,
+  "remote_api_cost_usd": 0.0,
+  "source_manifest": "D:\\dual-system1120\\table5_320_candidate01\\pure_probe_retry1\\results\\20261125_005406_016169\\run_manifest.json",
+  "probe_requests": 192,
+  "probe_batches": [
+    {
+      "time": "00:01",
+      "calls": 24,
+      "batch_wall_s": 29.073729399999138,
+      "state_counts": {
+        "IDLE": 24
+      },
+      "prompt_tokens": 32367,
+      "completion_tokens": 4865
+    },
+    {
+      "time": "00:02",
+      "calls": 24,
+      "batch_wall_s": 25.835023499967065,
+      "state_counts": {
+        "IDLE": 11,
+        "DRIVING_TO_CHARGE": 11,
+        "CHARGING": 2
+      },
+      "prompt_tokens": 24392,
+      "completion_tokens": 4633
+    },
+    {
+      "time": "08:30",
+      "calls": 24,
+      "batch_wall_s": 27.321393899968825,
+      "state_counts": {
+        "IDLE": 24
+      },
+      "prompt_tokens": 30953,
+      "completion_tokens": 4524
+    },
+    {
+      "time": "08:31",
+      "calls": 24,
+      "batch_wall_s": 26.85185310000088,
+      "state_counts": {
+        "IDLE": 17,
+        "DRIVING_TO_CHARGE": 5,
+        "CHARGING": 2
+      },
+      "prompt_tokens": 27542,
+      "completion_tokens": 4541
+    },
+    {
+      "time": "13:00",
+      "calls": 24,
+      "batch_wall_s": 26.914527199987788,
+      "state_counts": {
+        "IDLE": 24
+      },
+      "prompt_tokens": 30617,
+      "completion_tokens": 4678
+    },
+    {
+      "time": "13:01",
+      "calls": 24,
+      "batch_wall_s": 26.043532599986065,
+      "state_counts": {
+        "IDLE": 19,
+        "DRIVING_TO_CHARGE": 3,
+        "CHARGING": 2
+      },
+      "prompt_tokens": 28039,
+      "completion_tokens": 4384
+    },
+    {
+      "time": "18:00",
+      "calls": 24,
+      "batch_wall_s": 28.694683599984273,
+      "state_counts": {
+        "IDLE": 21,
+        "DRIVING": 3
+      },
+      "prompt_tokens": 27829,
+      "completion_tokens": 4933
+    },
+    {
+      "time": "18:01",
+      "calls": 24,
+      "batch_wall_s": 27.304059999994934,
+      "state_counts": {
+        "IDLE": 14,
+        "CHARGING": 4,
+        "DRIVING": 2,
+        "DRIVING_TO_CHARGE": 4
+      },
+      "prompt_tokens": 24988,
+      "completion_tokens": 4657
+    }
+  ],
+  "extrapolation_factor": 2400.0,
+  "sampled_model_batch_wall_s": 218.03880329988897,
+  "physical_overhead_wall_s": 130.7760701001389,
+  "actual_request_attempts": 192
+}

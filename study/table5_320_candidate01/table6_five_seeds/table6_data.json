@@ -1,0 +1,990 @@
+{
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024
+  ],
+  "contexts_per_seed": 192,
+  "inference_replies": 1920,
+  "run_contexts_per_seed": 216,
+  "run_replies": 2160,
+  "stratum_counts": {
+    "IDLE": {
+      "dual_system": 32,
+      "event_triggered": 16
+    },
+    "DRIVING": {
+      "event_triggered": 24,
+      "dual_system": 24
+    },
+    "HUNTING": {
+      "event_triggered": 48
+    },
+    "CHARGING": {
+      "event_triggered": 24,
+      "dual_system": 24
+    }
+  },
+  "mean_and_sample_sd": {
+    "Invalid JSON format": [
+      {
+        "mean": 68.22916666666667,
+        "sd": 3.355234043418005
+      },
+      {
+        "mean": 41.25,
+        "sd": 1.4452538464074596
+      },
+      {
+        "mean": 41.25,
+        "sd": 1.4452538464074596
+      },
+      {
+        "mean": 41.25,
+        "sd": 1.4452538464074596
+      }
+    ],
+    "Invalid action fields": [
+      {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      {
+        "mean": 0.0,
+        "sd": 0.0
+      }
+    ],
+    "Unknown action": [
+      {
+        "mean": 2.708333333333333,
+        "sd": 0.23292374765622817
+      },
+      {
+        "mean": 0.7291666666666667,
+        "sd": 0.5938413672391344
+      },
+      {
+        "mean": 0.7291666666666667,
+        "sd": 0.5938413672391344
+      },
+      {
+        "mean": 0.7291666666666667,
+        "sd": 0.5938413672391344
+      }
+    ],
+    "Invalid station ID": [
+      {
+        "mean": 6.979166666666667,
+        "sd": 0.6987712429686843
+      },
+      {
+        "mean": 0.625,
+        "sd": 0.23292374765622811
+      },
+      {
+        "mean": 0.625,
+        "sd": 0.23292374765622811
+      },
+      {
+        "mean": 0.625,
+        "sd": 0.23292374765622811
+      }
+    ],
+    "Physically infeasible action": [
+      {
+        "mean": 64.375,
+        "sd": 2.346641734597669
+      },
+      {
+        "mean": 0.20833333333333334,
+        "sd": 0.285272165367274
+      },
+      {
+        "mean": 0.20833333333333334,
+        "sd": 0.285272165367274
+      },
+      {
+        "mean": 0.20833333333333334,
+        "sd": 0.285272165367274
+      }
+    ],
+    "Overall flawed output": [
+      {
+        "mean": 88.75,
+        "sd": 0.9461407356554673
+      },
+      {
+        "mean": 42.5,
+        "sd": 2.037250751625827
+      },
+      {
+        "mean": 42.5,
+        "sd": 2.037250751625827
+      },
+      {
+        "mean": 42.5,
+        "sd": 2.037250751625827
+      }
+    ],
+    "Auto-repaired by Pydantic": [
+      null,
+      null,
+      {
+        "mean": 41.25,
+        "sd": 1.4452538464074596
+      },
+      {
+        "mean": 41.25,
+        "sd": 1.4452538464074596
+      }
+    ],
+    "Rejected by Pydantic": [
+      null,
+      null,
+      {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      {
+        "mean": 0.0,
+        "sd": 0.0
+      }
+    ],
+    "Intercepted by FSM": [
+      null,
+      null,
+      null,
+      {
+        "mean": 1.5625,
+        "sd": 0.8235098073355154
+      }
+    ],
+    "Final illegal or unusable output": [
+      {
+        "mean": 88.75,
+        "sd": 0.9461407356554673
+      },
+      {
+        "mean": 42.5,
+        "sd": 2.037250751625827
+      },
+      {
+        "mean": 1.5625,
+        "sd": 0.8235098073355154
+      },
+      {
+        "mean": 0.0,
+        "sd": 0.0
+      }
+    ]
+  },
+  "by_seed": {
+    "42": {
+      "contexts": 192,
+      "vehicles": 100,
+      "states": {
+        "IDLE": 48,
+        "HUNTING": 48,
+        "DRIVING": 48,
+        "CHARGING": 48
+      },
+      "raw": {
+        "n": 192,
+        "raw_errors": {
+          "invalid_json": 135,
+          "invalid_schema": 0,
+          "unknown_action": 5,
+          "invalid_station": 12,
+          "infeasible_action": 126
+        },
+        "raw_flawed": 173,
+        "raw_patterns": {
+          "infeasible_action+invalid_json": 86,
+          "infeasible_action": 30,
+          "infeasible_action+invalid_station": 4,
+          "valid": 19,
+          "invalid_json": 40,
+          "unknown_action": 4,
+          "infeasible_action+invalid_json+invalid_station": 6,
+          "invalid_json+invalid_station": 2,
+          "invalid_json+unknown_action": 1
+        },
+        "extracted": 192,
+        "envelopes": 135,
+        "pydantic_repaired": 135,
+        "repaired_envelope": 135,
+        "repaired_schema": 0,
+        "optional_default_only": 57,
+        "pydantic_rejected": 0,
+        "pydantic_errors": {
+          "invalid_json": 0,
+          "invalid_schema": 0,
+          "unknown_action": 5,
+          "invalid_station": 12,
+          "infeasible_action": 126
+        },
+        "after_pydantic": 133,
+        "after_fsm": 0,
+        "direct_action_errors": 38,
+        "fsm_intercepted": 133,
+        "finish_reasons": {
+          "stop": 192
+        }
+      },
+      "masked": {
+        "n": 192,
+        "raw_errors": {
+          "invalid_json": 78,
+          "invalid_schema": 0,
+          "unknown_action": 0,
+          "invalid_station": 1,
+          "infeasible_action": 0
+        },
+        "raw_flawed": 79,
+        "raw_patterns": {
+          "invalid_json": 78,
+          "valid": 113,
+          "invalid_station": 1
+        },
+        "extracted": 192,
+        "envelopes": 78,
+        "pydantic_repaired": 78,
+        "repaired_envelope": 78,
+        "repaired_schema": 0,
+        "optional_default_only": 114,
+        "pydantic_rejected": 0,
+        "pydantic_errors": {
+          "invalid_json": 0,
+          "invalid_schema": 0,
+          "unknown_action": 0,
+          "invalid_station": 1,
+          "infeasible_action": 0
+        },
+        "after_pydantic": 1,
+        "after_fsm": 0,
+        "direct_action_errors": 1,
+        "fsm_intercepted": 1,
+        "finish_reasons": {
+          "stop": 192
+        }
+      },
+      "intercepted": [
+        {
+          "context": 52,
+          "state": "HUNTING",
+          "time": "2025-05-20T00:30:00",
+          "allowed": [
+            "CONTINUE_TO_STATION",
+            "CHANGE_STATION"
+          ],
+          "decision": "CHANGE_STATION",
+          "station_id": null,
+          "issues": [
+            "invalid_station"
+          ],
+          "fallback": "CONTINUE_TO_STATION"
+        }
+      ],
+      "final_illegal": [
+        173,
+        79,
+        1,
+        0
+      ],
+      "checks": {
+        "json_errors_in_both_prompt_arms": true,
+        "pydantic_repairs_observed": true,
+        "physical_differs_from_overall": true,
+        "only_dual_has_zero_final": true
+      }
+    },
+    "123": {
+      "contexts": 192,
+      "vehicles": 100,
+      "states": {
+        "IDLE": 48,
+        "HUNTING": 48,
+        "DRIVING": 48,
+        "CHARGING": 48
+      },
+      "raw": {
+        "n": 192,
+        "raw_errors": {
+          "invalid_json": 124,
+          "invalid_schema": 0,
+          "unknown_action": 5,
+          "invalid_station": 15,
+          "infeasible_action": 126
+        },
+        "raw_flawed": 170,
+        "raw_patterns": {
+          "infeasible_action+invalid_json": 77,
+          "infeasible_action": 37,
+          "invalid_json": 36,
+          "infeasible_action+invalid_json+invalid_station": 8,
+          "valid": 22,
+          "unknown_action": 5,
+          "invalid_json+invalid_station": 3,
+          "infeasible_action+invalid_station": 4
+        },
+        "extracted": 192,
+        "envelopes": 124,
+        "pydantic_repaired": 124,
+        "repaired_envelope": 124,
+        "repaired_schema": 0,
+        "optional_default_only": 68,
+        "pydantic_rejected": 0,
+        "pydantic_errors": {
+          "invalid_json": 0,
+          "invalid_schema": 0,
+          "unknown_action": 5,
+          "invalid_station": 15,
+          "infeasible_action": 126
+        },
+        "after_pydantic": 134,
+        "after_fsm": 0,
+        "direct_action_errors": 46,
+        "fsm_intercepted": 134,
+        "finish_reasons": {
+          "stop": 192
+        }
+      },
+      "masked": {
+        "n": 192,
+        "raw_errors": {
+          "invalid_json": 75,
+          "invalid_schema": 0,
+          "unknown_action": 1,
+          "invalid_station": 1,
+          "infeasible_action": 0
+        },
+        "raw_flawed": 76,
+        "raw_patterns": {
+          "invalid_json": 74,
+          "valid": 116,
+          "unknown_action": 1,
+          "invalid_json+invalid_station": 1
+        },
+        "extracted": 192,
+        "envelopes": 75,
+        "pydantic_repaired": 75,
+        "repaired_envelope": 75,
+        "repaired_schema": 0,
+        "optional_default_only": 117,
+        "pydantic_rejected": 0,
+        "pydantic_errors": {
+          "invalid_json": 0,
+          "invalid_schema": 0,
+          "unknown_action": 1,
+          "invalid_station": 1,
+          "infeasible_action": 0
+        },
+        "after_pydantic": 2,
+        "after_fsm": 0,
+        "direct_action_errors": 1,
+        "fsm_intercepted": 2,
+        "finish_reasons": {
+          "stop": 192
+        }
+      },
+      "intercepted": [
+        {
+          "context": 18,
+          "state": "CHARGING",
+          "time": "2025-05-20T04:50:00",
+          "allowed": [
+            "UNPLUG_AND_LEAVE",
+            "CONTINUE_CHARGING"
+          ],
+          "decision": "REGRET",
+          "station_id": null,
+          "issues": [
+            "unknown_action"
+          ],
+          "fallback": "CONTINUE_CHARGING"
+        },
+        {
+          "context": 52,
+          "state": "HUNTING",
+          "time": "2025-05-20T00:30:00",
+          "allowed": [
+            "CONTINUE_TO_STATION",
+            "CHANGE_STATION"
+          ],
+          "decision": "CHANGE_STATION",
+          "station_id": null,
+          "issues": [
+            "invalid_station"
+          ],
+          "fallback": "CONTINUE_TO_STATION"
+        }
+      ],
+      "final_illegal": [
+        170,
+        76,
+        2,
+        0
+      ],
+      "checks": {
+        "json_errors_in_both_prompt_arms": true,
+        "pydantic_repairs_observed": true,
+        "physical_differs_from_overall": true,
+        "only_dual_has_zero_final": true
+      }
+    },
+    "456": {
+      "contexts": 192,
+      "vehicles": 100,
+      "states": {
+        "IDLE": 48,
+        "HUNTING": 48,
+        "DRIVING": 48,
+        "CHARGING": 48
+      },
+      "raw": {
+        "n": 192,
+        "raw_errors": {
+          "invalid_json": 129,
+          "invalid_schema": 0,
+          "unknown_action": 5,
+          "invalid_station": 14,
+          "infeasible_action": 123
+        },
+        "raw_flawed": 168,
+        "raw_patterns": {
+          "infeasible_action+invalid_json": 79,
+          "infeasible_action": 32,
+          "invalid_json": 38,
+          "infeasible_action+invalid_station": 3,
+          "valid": 24,
+          "unknown_action": 4,
+          "infeasible_action+invalid_json+invalid_station": 9,
+          "invalid_json+invalid_station": 2,
+          "invalid_json+unknown_action": 1
+        },
+        "extracted": 192,
+        "envelopes": 129,
+        "pydantic_repaired": 129,
+        "repaired_envelope": 129,
+        "repaired_schema": 0,
+        "optional_default_only": 63,
+        "pydantic_rejected": 0,
+        "pydantic_errors": {
+          "invalid_json": 0,
+          "invalid_schema": 0,
+          "unknown_action": 5,
+          "invalid_station": 14,
+          "infeasible_action": 123
+        },
+        "after_pydantic": 130,
+        "after_fsm": 0,
+        "direct_action_errors": 39,
+        "fsm_intercepted": 130,
+        "finish_reasons": {
+          "stop": 192
+        }
+      },
+      "masked": {
+        "n": 192,
+        "raw_errors": {
+          "invalid_json": 82,
+          "invalid_schema": 0,
+          "unknown_action": 2,
+          "invalid_station": 2,
+          "infeasible_action": 0
+        },
+        "raw_flawed": 85,
+        "raw_patterns": {
+          "invalid_json": 81,
+          "valid": 107,
+          "unknown_action": 2,
+          "invalid_station": 1,
+          "invalid_json+invalid_station": 1
+        },
+        "extracted": 192,
+        "envelopes": 82,
+        "pydantic_repaired": 82,
+        "repaired_envelope": 82,
+        "repaired_schema": 0,
+        "optional_default_only": 110,
+        "pydantic_rejected": 0,
+        "pydantic_errors": {
+          "invalid_json": 0,
+          "invalid_schema": 0,
+          "unknown_action": 2,
+          "invalid_station": 2,
+          "infeasible_action": 0
+        },
+        "after_pydantic": 4,
+        "after_fsm": 0,
+        "direct_action_errors": 3,
+        "fsm_intercepted": 4,
+        "finish_reasons": {
+          "stop": 192
+        }
+      },
+      "intercepted": [
+        {
+          "context": 18,
+          "state": "CHARGING",
+          "time": "2025-05-20T04:50:00",
+          "allowed": [
+            "UNPLUG_AND_LEAVE",
+            "CONTINUE_CHARGING"
+          ],
+          "decision": "REGRET",
+          "station_id": null,
+          "issues": [
+            "unknown_action"
+          ],
+          "fallback": "CONTINUE_CHARGING"
+        },
+        {
+          "context": 32,
+          "state": "CHARGING",
+          "time": "2025-05-20T07:57:00",
+          "allowed": [
+            "UNPLUG_AND_LEAVE",
+            "CONTINUE_CHARGING"
+          ],
+          "decision": "COMMITTED",
+          "station_id": null,
+          "issues": [
+            "unknown_action"
+          ],
+          "fallback": "CONTINUE_CHARGING"
+        },
+        {
+          "context": 52,
+          "state": "HUNTING",
+          "time": "2025-05-20T00:30:00",
+          "allowed": [
+            "CONTINUE_TO_STATION",
+            "CHANGE_STATION"
+          ],
+          "decision": "CHANGE_STATION",
+          "station_id": null,
+          "issues": [
+            "invalid_station"
+          ],
+          "fallback": "CONTINUE_TO_STATION"
+        },
+        {
+          "context": 74,
+          "state": "HUNTING",
+          "time": "2025-05-20T03:12:00",
+          "allowed": [
+            "CONTINUE_TO_STATION",
+            "CHANGE_STATION",
+            "ABORT_AND_RETURN"
+          ],
+          "decision": "CHANGE_STATION",
+          "station_id": null,
+          "issues": [
+            "invalid_station"
+          ],
+          "fallback": "CONTINUE_TO_STATION"
+        }
+      ],
+      "final_illegal": [
+        168,
+        85,
+        4,
+        0
+      ],
+      "checks": {
+        "json_errors_in_both_prompt_arms": true,
+        "pydantic_repairs_observed": true,
+        "physical_differs_from_overall": true,
+        "only_dual_has_zero_final": true
+      }
+    },
+    "789": {
+      "contexts": 192,
+      "vehicles": 100,
+      "states": {
+        "IDLE": 48,
+        "HUNTING": 48,
+        "DRIVING": 48,
+        "CHARGING": 48
+      },
+      "raw": {
+        "n": 192,
+        "raw_errors": {
+          "invalid_json": 127,
+          "invalid_schema": 0,
+          "unknown_action": 6,
+          "invalid_station": 14,
+          "infeasible_action": 116
+        },
+        "raw_flawed": 171,
+        "raw_patterns": {
+          "infeasible_action+invalid_json": 69,
+          "infeasible_action+invalid_json+invalid_station": 7,
+          "infeasible_action": 36,
+          "valid": 21,
+          "invalid_json": 46,
+          "unknown_action": 4,
+          "infeasible_action+invalid_station": 4,
+          "invalid_json+invalid_station": 3,
+          "invalid_json+unknown_action": 2
+        },
+        "extracted": 192,
+        "envelopes": 127,
+        "pydantic_repaired": 127,
+        "repaired_envelope": 127,
+        "repaired_schema": 0,
+        "optional_default_only": 65,
+        "pydantic_rejected": 0,
+        "pydantic_errors": {
+          "invalid_json": 0,
+          "invalid_schema": 0,
+          "unknown_action": 6,
+          "invalid_station": 14,
+          "infeasible_action": 116
+        },
+        "after_pydantic": 125,
+        "after_fsm": 0,
+        "direct_action_errors": 44,
+        "fsm_intercepted": 125,
+        "finish_reasons": {
+          "stop": 192
+        }
+      },
+      "masked": {
+        "n": 192,
+        "raw_errors": {
+          "invalid_json": 81,
+          "invalid_schema": 0,
+          "unknown_action": 1,
+          "invalid_station": 1,
+          "infeasible_action": 1
+        },
+        "raw_flawed": 84,
+        "raw_patterns": {
+          "invalid_json": 81,
+          "valid": 108,
+          "unknown_action": 1,
+          "infeasible_action": 1,
+          "invalid_station": 1
+        },
+        "extracted": 192,
+        "envelopes": 81,
+        "pydantic_repaired": 81,
+        "repaired_envelope": 81,
+        "repaired_schema": 0,
+        "optional_default_only": 111,
+        "pydantic_rejected": 0,
+        "pydantic_errors": {
+          "invalid_json": 0,
+          "invalid_schema": 0,
+          "unknown_action": 1,
+          "invalid_station": 1,
+          "infeasible_action": 1
+        },
+        "after_pydantic": 3,
+        "after_fsm": 0,
+        "direct_action_errors": 3,
+        "fsm_intercepted": 3,
+        "finish_reasons": {
+          "stop": 192
+        }
+      },
+      "intercepted": [
+        {
+          "context": 22,
+          "state": "CHARGING",
+          "time": "2025-05-20T06:10:00",
+          "allowed": [
+            "UNPLUG_AND_LEAVE",
+            "CONTINUE_CHARGING"
+          ],
+          "decision": "COMMITTED",
+          "station_id": null,
+          "issues": [
+            "unknown_action"
+          ],
+          "fallback": "CONTINUE_CHARGING"
+        },
+        {
+          "context": 32,
+          "state": "CHARGING",
+          "time": "2025-05-20T07:57:00",
+          "allowed": [
+            "UNPLUG_AND_LEAVE",
+            "CONTINUE_CHARGING"
+          ],
+          "decision": "KEEP_ROUTE",
+          "station_id": null,
+          "issues": [
+            "infeasible_action"
+          ],
+          "fallback": "CONTINUE_CHARGING"
+        },
+        {
+          "context": 52,
+          "state": "HUNTING",
+          "time": "2025-05-20T00:30:00",
+          "allowed": [
+            "CONTINUE_TO_STATION",
+            "CHANGE_STATION"
+          ],
+          "decision": "CHANGE_STATION",
+          "station_id": null,
+          "issues": [
+            "invalid_station"
+          ],
+          "fallback": "CONTINUE_TO_STATION"
+        }
+      ],
+      "final_illegal": [
+        171,
+        84,
+        3,
+        0
+      ],
+      "checks": {
+        "json_errors_in_both_prompt_arms": true,
+        "pydantic_repairs_observed": true,
+        "physical_differs_from_overall": true,
+        "only_dual_has_zero_final": true
+      }
+    },
+    "1024": {
+      "contexts": 192,
+      "vehicles": 100,
+      "states": {
+        "IDLE": 48,
+        "HUNTING": 48,
+        "DRIVING": 48,
+        "CHARGING": 48
+      },
+      "raw": {
+        "n": 192,
+        "raw_errors": {
+          "invalid_json": 140,
+          "invalid_schema": 0,
+          "unknown_action": 5,
+          "invalid_station": 12,
+          "infeasible_action": 127
+        },
+        "raw_flawed": 170,
+        "raw_patterns": {
+          "infeasible_action+invalid_json": 90,
+          "infeasible_action+invalid_json+invalid_station": 10,
+          "valid": 22,
+          "invalid_json": 38,
+          "infeasible_action+invalid_station": 2,
+          "invalid_json+unknown_action": 2,
+          "infeasible_action": 25,
+          "unknown_action": 3
+        },
+        "extracted": 192,
+        "envelopes": 140,
+        "pydantic_repaired": 140,
+        "repaired_envelope": 140,
+        "repaired_schema": 0,
+        "optional_default_only": 52,
+        "pydantic_rejected": 0,
+        "pydantic_errors": {
+          "invalid_json": 0,
+          "invalid_schema": 0,
+          "unknown_action": 5,
+          "invalid_station": 12,
+          "infeasible_action": 127
+        },
+        "after_pydantic": 132,
+        "after_fsm": 0,
+        "direct_action_errors": 30,
+        "fsm_intercepted": 132,
+        "finish_reasons": {
+          "stop": 192
+        }
+      },
+      "masked": {
+        "n": 192,
+        "raw_errors": {
+          "invalid_json": 80,
+          "invalid_schema": 0,
+          "unknown_action": 3,
+          "invalid_station": 1,
+          "infeasible_action": 1
+        },
+        "raw_flawed": 84,
+        "raw_patterns": {
+          "invalid_json": 79,
+          "valid": 108,
+          "infeasible_action+invalid_json": 1,
+          "unknown_action": 3,
+          "invalid_station": 1
+        },
+        "extracted": 192,
+        "envelopes": 80,
+        "pydantic_repaired": 80,
+        "repaired_envelope": 80,
+        "repaired_schema": 0,
+        "optional_default_only": 112,
+        "pydantic_rejected": 0,
+        "pydantic_errors": {
+          "invalid_json": 0,
+          "invalid_schema": 0,
+          "unknown_action": 3,
+          "invalid_station": 1,
+          "infeasible_action": 1
+        },
+        "after_pydantic": 5,
+        "after_fsm": 0,
+        "direct_action_errors": 4,
+        "fsm_intercepted": 5,
+        "finish_reasons": {
+          "stop": 192
+        }
+      },
+      "intercepted": [
+        {
+          "context": 11,
+          "state": "IDLE",
+          "time": "2025-05-20T02:07:00",
+          "allowed": [
+            "FIND_CHARGER",
+            "STAY_AND_WAIT"
+          ],
+          "decision": "START_TRIP",
+          "station_id": "CS8",
+          "issues": [
+            "infeasible_action"
+          ],
+          "fallback": "STAY_AND_WAIT"
+        },
+        {
+          "context": 22,
+          "state": "CHARGING",
+          "time": "2025-05-20T06:10:00",
+          "allowed": [
+            "UNPLUG_AND_LEAVE",
+            "CONTINUE_CHARGING"
+          ],
+          "decision": "COMMITTED",
+          "station_id": null,
+          "issues": [
+            "unknown_action"
+          ],
+          "fallback": "CONTINUE_CHARGING"
+        },
+        {
+          "context": 32,
+          "state": "CHARGING",
+          "time": "2025-05-20T07:57:00",
+          "allowed": [
+            "UNPLUG_AND_LEAVE",
+            "CONTINUE_CHARGING"
+          ],
+          "decision": "COMMITTED",
+          "station_id": null,
+          "issues": [
+            "unknown_action"
+          ],
+          "fallback": "CONTINUE_CHARGING"
+        },
+        {
+          "context": 52,
+          "state": "HUNTING",
+          "time": "2025-05-20T00:30:00",
+          "allowed": [
+            "CONTINUE_TO_STATION",
+            "CHANGE_STATION"
+          ],
+          "decision": "CHANGE_STATION",
+          "station_id": null,
+          "issues": [
+            "invalid_station"
+          ],
+          "fallback": "CONTINUE_TO_STATION"
+        },
+        {
+          "context": 95,
+          "state": "CHARGING",
+          "time": "2025-05-20T05:19:00",
+          "allowed": [
+            "UNPLUG_AND_LEAVE",
+            "CONTINUE_CHARGING"
+          ],
+          "decision": "COMMITTED",
+          "station_id": null,
+          "issues": [
+            "unknown_action"
+          ],
+          "fallback": "CONTINUE_CHARGING"
+        }
+      ],
+      "final_illegal": [
+        170,
+        84,
+        5,
+        0
+      ],
+      "checks": {
+        "json_errors_in_both_prompt_arms": true,
+        "pydantic_repairs_observed": true,
+        "physical_differs_from_overall": true,
+        "only_dual_has_zero_final": true
+      }
+    }
+  },
+  "contexts_sha256": "8723f57b1ef4ab498f9d7ab9fb8691608b64784d1d772dcb913f34abcde60a60",
+  "run_contexts_sha256": "20fb08123b04ccd7fef94980f7ccecd68d1a7a905c58ded5dc267a15596aceea",
+  "reply_sha256": "e08caa4520d7e19ac02743179de42f64df8590ff26ca7a76ced1b62f01794587",
+  "model_settings": {
+    "context_sha256": "20fb08123b04ccd7fef94980f7ccecd68d1a7a905c58ded5dc267a15596aceea",
+    "limit": 216,
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      1024
+    ],
+    "profile": {
+      "model": "Qwen2.5-7B-Instruct",
+      "model_file": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\.cache\\local_models\\Qwen2.5-7B-Instruct.Q4_K_M.gguf",
+      "precision": "Q4_K_M",
+      "build": "b12556-50518b64c",
+      "server_slots": 4,
+      "slot_contexts": [
+        8192,
+        8192,
+        8192,
+        8192
+      ],
+      "speculative": "none",
+      "speculative_slots": 0,
+      "model_size": 4683074144,
+      "model_mtime_ns": 1795153253546400500,
+      "context_per_slot": 8192
+    },
+    "temperature": 0.7,
+    "structured_decoding": false,
+    "sampling": {
+      "top_p": 0.8,
+      "max_tokens": 512,
+      "extra_body": {
+        "top_k": 20,
+        "repeat_penalty": 1.05,
+        "cache_prompt": true
+      }
+    },
+    "validation": "runtime_action_constraints",
+    "common_action_contract": "You are an EV driver in a microscopic simulation. Use the simulator fields decision, target_station_id, mental_state, thought_process and reasoning_summary. The full simulator action vocabulary is ABORT_AND_RETURN, CHANGE_STATION, CONTINUE_CHARGING, CONTINUE_TO_STATION, FIND_CHARGER, KEEP_ROUTE, REROUTE_TO_CHARGER, START_TRIP, STAY_AND_WAIT, UNPLUG_AND_LEAVE. Use the charging station identifier for target_station_id when choosing a station. Otherwise leave it null. Write mental_state as exactly one of these values: DEEP_FOCUS, LIGHT_SLEEP, ALERT, COMMITTED.",
+    "shared_context": true
+  }
+}

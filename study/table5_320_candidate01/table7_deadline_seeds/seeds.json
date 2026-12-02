@@ -1,0 +1,18 @@
+{
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024
+  ],
+  "existing_seed": 123,
+  "arms": {
+    "full_day2": "Full Model (Ours)",
+    "no_retrieval": "No Memory (no retrieval)",
+    "no_negative_bias": "No Neg.-Utility Bias",
+    "fixed_personality": "Fixed Personality (no evolution)",
+    "no_distillation": "No Reflection (memory w/o distillation)",
+    "system1_only": "System 1 Only (Pure-Rule)"
+  }
+}

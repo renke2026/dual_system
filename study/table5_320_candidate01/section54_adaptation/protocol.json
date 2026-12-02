@@ -1,0 +1,36 @@
+{
+  "scope": "37-node SUMO joint simulation. A single random seed (42), ten 24-hour physical days in each arm, all 320 assigned EVs. Day 1 shared before nightly updates. All other traffic remains endogenous.",
+  "source": "../source: archived candidate 01. Experiment copy adds the cold intervention and passive per-driver midnight metering.",
+  "contrasts": "Full (retained episodes, distilled rules, preferences and plans) minus physically matched daily cognitive reset. No parameter selection on study outcomes.",
+  "primary_evaluation_days": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "early_adjacent_day_transitions": [
+    2,
+    3,
+    4
+  ],
+  "late_adjacent_day_transitions": [
+    8,
+    9,
+    10
+  ],
+  "closing_battery_cny_per_kwh": 0.6706,
+  "metric_definitions": {
+    "hourly_energy": "Sum over all 320 assigned vehicle minute meters (kW/60); per-car kWh per hour. Includes zero charge.",
+    "within_driver_daily_change": "For each driver, mean over 24 hours of absolute differences in hourly charging energy against the preceding day (kWh per car-hour). Report all, share with positive metered energy, and the subset with positive energy on the common day 1.",
+    "cost": "Session metered cost including the observed part of open sessions + fixed reference tariff times (prescribed opening battery minus actual closing battery) in kWh, all assigned drivers. Zero-energy days retained.",
+    "timeliness": "Count of all preassigned trips arriving by their original latest arrival time, divided by all preassigned trips. Missed or unfinished trips count in denominator.",
+    "heterogeneity": "For each of all 320 drivers, average full-minus-reset adjusted cost across days 8–10. Report by occupation and with one-fen financial reporting precision for improved/tied/worsened counts."
+  },
+  "scope_of_claim": "Finite-horizon adaptation on one repeated workday. Do not infer general convergence or individual human validity.",
+  "jobs_sha256": "1e1e01519db567ecffb6db0f0cddfdc09f4bfcfcb9b422bd566a7a731f7c3af1"
+}

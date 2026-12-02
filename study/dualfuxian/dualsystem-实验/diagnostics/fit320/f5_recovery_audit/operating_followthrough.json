@@ -1,0 +1,686 @@
+{
+  "source": "diagnostics\\fit320\\f5_refill_choice\\runs\\full\\attempt_1\\results\\20261124_142116_377536\\run_manifest.json",
+  "summary": {
+    "predeparture_decisions": 40,
+    "earlier_charge": 33,
+    "later_plan_shown_in_empty_queue_replay": 39,
+    "needed_appointment_before_shift_end": 8,
+    "actually_chose_wait_with_candidate": 7,
+    "later_plan_at_least_60_kwh": 1
+  },
+  "records": [
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00004",
+      "time": "04:33",
+      "decision": "STAY_AND_WAIT",
+      "soc": 0.5188251419570457,
+      "safe_next_trip": true,
+      "next_trip_index": 2,
+      "forecast": {
+        "trips_before_window": 7,
+        "station": "CS7",
+        "projected_arrival_soc": 0.1593295938871571,
+        "energy_kwh": 43.51620588177365,
+        "estimated_start": "2025-05-20T23:26:55.180170",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00004",
+      "time": "09:13",
+      "decision": "FIND_CHARGER",
+      "soc": 0.43010595460880185,
+      "safe_next_trip": true,
+      "next_trip_index": 4,
+      "forecast": {
+        "trips_before_window": 5,
+        "station": "CS7",
+        "projected_arrival_soc": 0.1593295938871572,
+        "energy_kwh": 43.516205881773644,
+        "estimated_start": "2025-05-20T23:26:55.180170",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00008",
+      "time": "06:05",
+      "decision": "FIND_CHARGER",
+      "soc": 0.49328764465837877,
+      "safe_next_trip": true,
+      "next_trip_index": 4,
+      "forecast": {
+        "trips_before_window": 3,
+        "station": "CS6",
+        "projected_arrival_soc": 0.2433015458703619,
+        "energy_kwh": 39.366152635634684,
+        "estimated_start": "2025-05-20T17:33:17.018090",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00019",
+      "time": "13:00",
+      "decision": "FIND_CHARGER",
+      "soc": 0.5142840770525348,
+      "safe_next_trip": true,
+      "next_trip_index": 3,
+      "forecast": {
+        "trips_before_window": 4,
+        "station": "CS8",
+        "projected_arrival_soc": 0.05650314633671265,
+        "energy_kwh": 34.37663838759736,
+        "estimated_start": "2025-05-20T22:59:33.173122",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00025",
+      "time": "13:34",
+      "decision": "FIND_CHARGER",
+      "soc": 0.4322885719217122,
+      "safe_next_trip": true,
+      "next_trip_index": 0,
+      "forecast": {
+        "trips_before_window": 3,
+        "station": "CS1",
+        "projected_arrival_soc": 0.17417967617290875,
+        "energy_kwh": 42.17522253807643,
+        "estimated_start": "2025-05-20T23:38:18.255737",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00032",
+      "time": "00:32",
+      "decision": "FIND_CHARGER",
+      "soc": 0.4525335671514202,
+      "safe_next_trip": true,
+      "next_trip_index": 0,
+      "forecast": {
+        "trips_before_window": 5,
+        "station": "CS8",
+        "projected_arrival_soc": 0.12225748560679567,
+        "energy_kwh": 63.75960759568802,
+        "estimated_start": "2025-05-20T15:02:01.936521",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00037",
+      "time": "03:53",
+      "decision": "FIND_CHARGER",
+      "soc": 0.4628122912584788,
+      "safe_next_trip": true,
+      "next_trip_index": 3,
+      "forecast": {
+        "trips_before_window": 1,
+        "station": "CS10",
+        "projected_arrival_soc": 0.38045337258259415,
+        "energy_kwh": 39.23920301523187,
+        "estimated_start": "2025-05-20T10:05:22.152815",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": false
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00042",
+      "time": "14:21",
+      "decision": "FIND_CHARGER",
+      "soc": 0.30158504804159797,
+      "safe_next_trip": true,
+      "next_trip_index": 5,
+      "forecast": {
+        "trips_before_window": 2,
+        "station": "CS9",
+        "projected_arrival_soc": 0.12572973577491722,
+        "energy_kwh": 44.914660319492036,
+        "estimated_start": "2025-05-20T20:53:26.624745",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00044",
+      "time": "14:58",
+      "decision": "FIND_CHARGER",
+      "soc": 0.5152670770117592,
+      "safe_next_trip": true,
+      "next_trip_index": 3,
+      "forecast": {
+        "trips_before_window": 1,
+        "station": "CS9",
+        "projected_arrival_soc": 0.38641460689528867,
+        "energy_kwh": 32.53896111794925,
+        "estimated_start": "2025-05-20T23:25:10.391152",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00048",
+      "time": "14:48",
+      "decision": "FIND_CHARGER",
+      "soc": 0.511732027858813,
+      "safe_next_trip": true,
+      "next_trip_index": 2,
+      "forecast": {
+        "trips_before_window": 2,
+        "station": "CS7",
+        "projected_arrival_soc": 0.3697369171825318,
+        "energy_kwh": 41.061760315904465,
+        "estimated_start": "2025-05-20T23:13:15.338022",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00050",
+      "time": "00:01",
+      "decision": "FIND_CHARGER",
+      "soc": 0.32533800000117874,
+      "safe_next_trip": true,
+      "next_trip_index": 0,
+      "forecast": {
+        "trips_before_window": 2,
+        "station": "CS9",
+        "projected_arrival_soc": 0.13943765328795632,
+        "energy_kwh": 44.62043174146109,
+        "estimated_start": "2025-05-20T14:01:18.624745",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00057",
+      "time": "14:13",
+      "decision": "FIND_CHARGER",
+      "soc": 0.441745197250351,
+      "safe_next_trip": true,
+      "next_trip_index": 5,
+      "forecast": {
+        "trips_before_window": 1,
+        "station": "CS1",
+        "projected_arrival_soc": 0.32978926775166406,
+        "energy_kwh": 35.09688764889597,
+        "estimated_start": "2025-05-20T21:05:39.658458",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00062",
+      "time": "03:07",
+      "decision": "FIND_CHARGER",
+      "soc": 0.5087535075443405,
+      "safe_next_trip": true,
+      "next_trip_index": 0,
+      "forecast": {
+        "trips_before_window": 5,
+        "station": "CS2",
+        "projected_arrival_soc": 0.17418335054045497,
+        "energy_kwh": 43.860332047888,
+        "estimated_start": "2025-05-20T18:32:23.280382",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00063",
+      "time": "08:27",
+      "decision": "FIND_CHARGER",
+      "soc": 0.5105380019231534,
+      "safe_next_trip": true,
+      "next_trip_index": 2,
+      "forecast": {
+        "trips_before_window": 3,
+        "station": "CS8",
+        "projected_arrival_soc": 0.2588352111762476,
+        "energy_kwh": 42.083525541205994,
+        "estimated_start": "2025-05-20T20:59:02.173122",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00066",
+      "time": "14:59",
+      "decision": "FIND_CHARGER",
+      "soc": 0.3429031413563957,
+      "safe_next_trip": true,
+      "next_trip_index": 6,
+      "forecast": {
+        "trips_before_window": 1,
+        "station": "CS2",
+        "projected_arrival_soc": 0.2721745712277399,
+        "energy_kwh": 51.64082963409221,
+        "estimated_start": "2025-05-20T18:49:58.544052",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00069",
+      "time": "02:06",
+      "decision": "FIND_CHARGER",
+      "soc": 0.23683169444454805,
+      "safe_next_trip": true,
+      "next_trip_index": 0,
+      "forecast": {
+        "trips_before_window": 2,
+        "station": "CS7",
+        "projected_arrival_soc": 0.04069595423935909,
+        "energy_kwh": 45.62101759277045,
+        "estimated_start": "2025-05-20T17:11:17.052749",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": false
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00070",
+      "time": "14:26",
+      "decision": "FIND_CHARGER",
+      "soc": 0.585161559893916,
+      "safe_next_trip": true,
+      "next_trip_index": 2,
+      "forecast": {
+        "trips_before_window": 3,
+        "station": "CS8",
+        "projected_arrival_soc": 0.30600764972034267,
+        "energy_kwh": 40.23793359867365,
+        "estimated_start": "2025-05-20T23:02:30.936521",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00075",
+      "time": "13:42",
+      "decision": "FIND_CHARGER",
+      "soc": 0.5807683535956212,
+      "safe_next_trip": true,
+      "next_trip_index": 5,
+      "forecast": {
+        "trips_before_window": 1,
+        "station": "CS9",
+        "projected_arrival_soc": 0.371583717091769,
+        "energy_kwh": 30.747473159070854,
+        "estimated_start": "2025-05-20T21:49:10.624745",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00078",
+      "time": "10:31",
+      "decision": "FIND_CHARGER",
+      "soc": 0.36401163069810694,
+      "safe_next_trip": true,
+      "next_trip_index": 4,
+      "forecast": {
+        "trips_before_window": 2,
+        "station": "CS7",
+        "projected_arrival_soc": 0.3120484968780295,
+        "energy_kwh": 45.70399768652527,
+        "estimated_start": "2025-05-20T23:03:36.180042",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00085",
+      "time": "13:20",
+      "decision": "FIND_CHARGER",
+      "soc": 0.5640906902035474,
+      "safe_next_trip": true,
+      "next_trip_index": 2,
+      "forecast": {
+        "trips_before_window": 1,
+        "station": "CS1",
+        "projected_arrival_soc": 0.41742342564313095,
+        "energy_kwh": 27.443152885104297,
+        "estimated_start": "2025-05-20T16:26:18.255737",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00087",
+      "time": "00:30",
+      "decision": "FIND_CHARGER",
+      "soc": 0.35910489391423345,
+      "safe_next_trip": true,
+      "next_trip_index": 0,
+      "forecast": {
+        "trips_before_window": 4,
+        "station": "CS7",
+        "projected_arrival_soc": 0.10810204443237571,
+        "energy_kwh": 49.73325256061635,
+        "estimated_start": "2025-05-20T16:10:00.820026",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": false
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00092",
+      "time": "00:01",
+      "decision": "STAY_AND_WAIT",
+      "soc": 0.49441809471932163,
+      "safe_next_trip": true,
+      "next_trip_index": 0,
+      "forecast": {
+        "trips_before_window": 5,
+        "station": "CS9",
+        "projected_arrival_soc": 0.265135178330233,
+        "energy_kwh": 42.474718625747144,
+        "estimated_start": "2025-05-20T22:18:36.687422",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00092",
+      "time": "00:16",
+      "decision": "STAY_AND_WAIT",
+      "soc": 0.49441809471932163,
+      "safe_next_trip": true,
+      "next_trip_index": 0,
+      "forecast": {
+        "trips_before_window": 5,
+        "station": "CS9",
+        "projected_arrival_soc": 0.265135178330233,
+        "energy_kwh": 42.474718625747144,
+        "estimated_start": "2025-05-20T22:18:36.687422",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00092",
+      "time": "00:31",
+      "decision": "FIND_CHARGER",
+      "soc": 0.49441809471932163,
+      "safe_next_trip": true,
+      "next_trip_index": 0,
+      "forecast": {
+        "trips_before_window": 5,
+        "station": "CS9",
+        "projected_arrival_soc": 0.265135178330233,
+        "energy_kwh": 42.474718625747144,
+        "estimated_start": "2025-05-20T22:18:36.687422",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00095",
+      "time": "02:32",
+      "decision": "FIND_CHARGER",
+      "soc": 0.320731060150211,
+      "safe_next_trip": true,
+      "next_trip_index": 2,
+      "forecast": {
+        "trips_before_window": 2,
+        "station": "CS1",
+        "projected_arrival_soc": 0.1604107023112419,
+        "energy_kwh": 40.239055095056976,
+        "estimated_start": "2025-05-20T10:53:01.740494",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": false
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00096",
+      "time": "10:33",
+      "decision": "FIND_CHARGER",
+      "soc": 0.338820597307495,
+      "safe_next_trip": true,
+      "next_trip_index": 2,
+      "forecast": {
+        "trips_before_window": 2,
+        "station": "CS6",
+        "projected_arrival_soc": 0.22414418327571292,
+        "energy_kwh": 40.49720275461057,
+        "estimated_start": "2025-05-20T18:24:13.018090",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": false
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00098",
+      "time": "14:58",
+      "decision": "STAY_AND_WAIT",
+      "soc": 0.5451483852290718,
+      "safe_next_trip": true,
+      "next_trip_index": 3,
+      "forecast": {
+        "trips_before_window": 2,
+        "station": "CS1",
+        "projected_arrival_soc": 0.3246130002819868,
+        "energy_kwh": 33.553280008729054,
+        "estimated_start": "2025-05-20T20:16:25.899075",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00098",
+      "time": "17:20",
+      "decision": "FIND_CHARGER",
+      "soc": 0.4676740404340142,
+      "safe_next_trip": true,
+      "next_trip_index": 4,
+      "forecast": {
+        "trips_before_window": 1,
+        "station": "CS1",
+        "projected_arrival_soc": 0.3246130002819869,
+        "energy_kwh": 33.55328000872905,
+        "estimated_start": "2025-05-20T20:16:25.899075",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00102",
+      "time": "14:29",
+      "decision": "STAY_AND_WAIT",
+      "soc": 0.5419822109960032,
+      "safe_next_trip": true,
+      "next_trip_index": 5,
+      "forecast": {
+        "trips_before_window": 1,
+        "station": "CS10",
+        "projected_arrival_soc": 0.3158190186799086,
+        "energy_kwh": 25.86271984554719,
+        "estimated_start": "2025-05-20T17:49:52.126022",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00106",
+      "time": "01:46",
+      "decision": "FIND_CHARGER",
+      "soc": 0.34443182503620107,
+      "safe_next_trip": true,
+      "next_trip_index": 0,
+      "forecast": {
+        "trips_before_window": 2,
+        "station": "CS8",
+        "projected_arrival_soc": 0.23783672117770596,
+        "energy_kwh": 56.49401804332881,
+        "estimated_start": "2025-05-20T08:50:43.155372",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": false
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00121",
+      "time": "14:09",
+      "decision": "FIND_CHARGER",
+      "soc": 0.601916435600261,
+      "safe_next_trip": true,
+      "next_trip_index": 3,
+      "forecast": {
+        "trips_before_window": 4,
+        "station": "CS9",
+        "projected_arrival_soc": 0.17396751645974012,
+        "energy_kwh": 42.29338929260114,
+        "estimated_start": "2025-05-20T23:49:16.624745",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00121",
+      "time": "20:32",
+      "decision": "FIND_CHARGER",
+      "soc": 0.7578445076061839,
+      "safe_next_trip": true,
+      "next_trip_index": 6,
+      "forecast": {
+        "trips_before_window": 1,
+        "station": "CS9",
+        "projected_arrival_soc": 0.4953224125484593,
+        "energy_kwh": 22.304640416221115,
+        "estimated_start": "2025-05-20T23:49:16.624745",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00134",
+      "time": "13:34",
+      "decision": "FIND_CHARGER",
+      "soc": 0.3560618441708607,
+      "safe_next_trip": true,
+      "next_trip_index": 2,
+      "forecast": {
+        "trips_before_window": 1,
+        "station": "CS9",
+        "projected_arrival_soc": 0.3000260349610411,
+        "energy_kwh": 33.30215229426226,
+        "estimated_start": "2025-05-20T20:36:20.322872",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00138",
+      "time": "00:05",
+      "decision": "FIND_CHARGER",
+      "soc": 0.420276955986636,
+      "safe_next_trip": true,
+      "next_trip_index": 0,
+      "forecast": {
+        "trips_before_window": 1,
+        "station": "CS7",
+        "projected_arrival_soc": 0.2764666053272376,
+        "energy_kwh": 36.684718295306915,
+        "estimated_start": "2025-05-20T04:19:27.052749",
+        "tariff_at_start_cny_kwh": 0.67,
+        "after_last_scheduled_trip": false
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00147",
+      "time": "15:01",
+      "decision": "STAY_AND_WAIT",
+      "soc": 0.4346421292609185,
+      "safe_next_trip": true,
+      "next_trip_index": 2,
+      "forecast": {
+        "trips_before_window": 2,
+        "station": "CS5",
+        "projected_arrival_soc": 0.2028111958264853,
+        "energy_kwh": 31.11448213232009,
+        "estimated_start": "2025-05-20T22:42:00.641213",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00151",
+      "time": "20:21",
+      "decision": "FIND_CHARGER",
+      "soc": 0.34987660811683335,
+      "safe_next_trip": true,
+      "next_trip_index": 5,
+      "forecast": null
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00155",
+      "time": "00:05",
+      "decision": "FIND_CHARGER",
+      "soc": 0.32555194302103674,
+      "safe_next_trip": true,
+      "next_trip_index": 0,
+      "forecast": {
+        "trips_before_window": 3,
+        "station": "CS10",
+        "projected_arrival_soc": 0.05747396374475672,
+        "energy_kwh": 48.66616122868235,
+        "estimated_start": "2025-05-20T09:37:35.649654",
+        "tariff_at_start_cny_kwh": 1.49,
+        "after_last_scheduled_trip": false
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00156",
+      "time": "15:58",
+      "decision": "STAY_AND_WAIT",
+      "soc": 0.6639448997363019,
+      "safe_next_trip": true,
+      "next_trip_index": 4,
+      "forecast": {
+        "trips_before_window": 3,
+        "station": "CS1",
+        "projected_arrival_soc": 0.3626388461599953,
+        "energy_kwh": 35.520835089406795,
+        "estimated_start": "2025-05-20T22:38:58.194089",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00156",
+      "time": "17:34",
+      "decision": "FIND_CHARGER",
+      "soc": 0.5935994232659327,
+      "safe_next_trip": true,
+      "next_trip_index": 5,
+      "forecast": {
+        "trips_before_window": 2,
+        "station": "CS1",
+        "projected_arrival_soc": 0.3626388461599952,
+        "energy_kwh": 35.52083508940681,
+        "estimated_start": "2025-05-20T22:38:58.194089",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00156",
+      "time": "18:43",
+      "decision": "FIND_CHARGER",
+      "soc": 0.5693212644659874,
+      "safe_next_trip": true,
+      "next_trip_index": 6,
+      "forecast": {
+        "trips_before_window": 1,
+        "station": "CS1",
+        "projected_arrival_soc": 0.41185068581039874,
+        "energy_kwh": 31.783979495978567,
+        "estimated_start": "2025-05-20T22:38:58.194089",
+        "tariff_at_start_cny_kwh": 1.04,
+        "after_last_scheduled_trip": true
+      }
+    }
+  ],
+  "scope": "Replay of actual pre-departure System 2 states using their recorded route and SOC, zero queue and nominal rated connector power. Compares the existing future charge forecast with eligibility of the simulator's unreserved parking-recharge execution."
+}

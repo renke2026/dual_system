@@ -1,0 +1,18 @@
+{
+  "time": "2026-11-27T23:07:11.423102+08:00",
+  "protocol_sha256": "e41566a9572c5f289f53fbc52fedb76c31dc36e2250a06b41d590ceabbfea51e",
+  "scope": "Same registered treatments, outcomes, dates, local weights, prompts and sampling. Both arms use the same response-failure and pairing rules.",
+  "prior_failure": {
+    "manifest": "runs_scheduled\\full\\attempt_1\\results\\20261127_221218_212712\\run_manifest.json",
+    "sha256": "198504f8036d29b9c5ffa87226394cf64a2998a8ec6f688fd24d71a38f5cf9fa",
+    "decisions_and_other_live_replies": 1095,
+    "physical_steps": 3874,
+    "failed_day": 3,
+    "reason": "Two successive model replies each reached the unchanged 4096-token limit during a charging decision."
+  },
+  "recovery": "After the ordinary short-JSON retry, the guard saves the genuine unfinished action and token usage, records a truncated-action defect and blocks dispatch. Infrastructure errors remain fatal. No simulated replacement response. The batch runner requires the verified common first-day parent, including after interruption. Both arms restart from their original inputs because the source version changed.",
+  "source_sha256": {
+    "scheduled_source/src/agent/planner.py": "f5013f86b603db9b83cc87417c6cd33853bb1990d8a873fed615d9bf578def73",
+    "scheduled_source/scripts/run_batch.py": "03582c883b98b8717b80cc06b1a4c9e69d2eb438717b04505ef59aa0b0ad2de0"
+  }
+}

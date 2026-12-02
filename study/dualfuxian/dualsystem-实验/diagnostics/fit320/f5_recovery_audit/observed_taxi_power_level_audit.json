@@ -1,0 +1,84 @@
+{
+  "source": "https://doi.org/10.5281/zenodo.13852045",
+  "calculation": "Power-class exposure from original seven-city taxi plots 3-1 and 3-2. Classify all positive first-day vehicle-minute logged powers using original 4 and 20 kW cutoffs. Include vehicles already charging at midnight for active exposure. The data record classes observed for charging, with no claimed correspondence to charger accessibility.",
+  "units": "P1 below 4 kW, P2 4 to below 20 kW, P3 at least 20 kW.",
+  "observed_time_bins": 289,
+  "observed_active_share": [
+    0.1437911308013248,
+    0.7207478457854818,
+    0.1354610234131934
+  ],
+  "observed_energy_share": [
+    0.052411083313767974,
+    0.5441197892853463,
+    0.4034691274008857
+  ],
+  "policies": {
+    "full": {
+      "positive_vehicle_minutes": [
+        2723,
+        8930,
+        2605
+      ],
+      "active_share": [
+        0.19098050217421797,
+        0.6263150511993267,
+        0.18270444662645532
+      ],
+      "energy_kwh": [
+        135.15350000000709,
+        988.8261666665938,
+        1486.4983333333346
+      ],
+      "energy_share": [
+        0.05177346830734081,
+        0.3787912277623555,
+        0.5694353039303037
+      ]
+    },
+    "rule": {
+      "positive_vehicle_minutes": [
+        2969,
+        8931,
+        2640
+      ],
+      "active_share": [
+        0.20419532324621734,
+        0.6142365887207702,
+        0.1815680880330124
+      ],
+      "energy_kwh": [
+        147.4161666666752,
+        991.9309999999277,
+        1503.7600000000043
+      ],
+      "energy_share": [
+        0.05577381368633312,
+        0.37528973948147387,
+        0.5689364468321929
+      ]
+    },
+    "mnl": {
+      "positive_vehicle_minutes": [
+        2967,
+        10215,
+        2313
+      ],
+      "active_share": [
+        0.1914811229428848,
+        0.6592449177153921,
+        0.14927395934172313
+      ],
+      "energy_kwh": [
+        147.3595000000085,
+        1106.8378333333242,
+        1344.9074999999805
+      ],
+      "energy_share": [
+        0.056696250997702986,
+        0.42585347814301944,
+        0.5174502708592776
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "jobs_sha256": "8b2042970b767d77527b8c9efd13d5e7f8a6fec4e661b6e83aa9f0efc4de7135",
+  "jobs": {
+    "seed42": {
+      "status": "completed",
+      "attempt": 1,
+      "output": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed42\\attempt_1",
+      "started_at": 1795533808.2478426,
+      "pid": 12856,
+      "exit_code": 0,
+      "finished_at": 1795534763.9072306
+    },
+    "seed123": {
+      "status": "completed",
+      "attempt": 1,
+      "output": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed123\\attempt_1",
+      "started_at": 1795534763.9082468,
+      "pid": 32624,
+      "exit_code": 0,
+      "finished_at": 1795535797.2732975
+    },
+    "seed456": {
+      "status": "completed",
+      "attempt": 1,
+      "output": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed456\\attempt_1",
+      "started_at": 1795535797.2743022,
+      "pid": 7804,
+      "exit_code": 0,
+      "finished_at": 1795536752.1347847
+    },
+    "seed789": {
+      "status": "completed",
+      "attempt": 1,
+      "output": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed789\\attempt_1",
+      "started_at": 1795536752.1347847,
+      "pid": 20472,
+      "exit_code": 0,
+      "finished_at": 1795537747.81003
+    },
+    "seed1024": {
+      "status": "completed",
+      "attempt": 1,
+      "output": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed1024\\attempt_1",
+      "started_at": 1795537747.81003,
+      "pid": 23764,
+      "exit_code": 0,
+      "finished_at": 1795538834.6679838
+    }
+  },
+  "coordinator_pid": null,
+  "api_budget": 4,
+  "effective_api_budget": 4,
+  "precision": "Q4_K_M"
+}

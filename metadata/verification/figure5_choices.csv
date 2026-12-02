@@ -1,0 +1,5 @@
+sc_mnl_most_probable_action,matched_llm_executed_action,private_decisions,operating_decisions,total_decisions
+continue,continue,9,519,528
+continue,go_charge,2,41,43
+go_charge,continue,1,9,10
+go_charge,go_charge,0,2,2

@@ -1,0 +1,52 @@
+{
+  "doi": "10.5281/zenodo.13852045",
+  "version": "1.0",
+  "article_doi": "10.1038/s44333-024-00023-3",
+  "files": {
+    "vehicle_mix.csv": {
+      "url": "https://zenodo.org/records/13852045/files/Fig1a.Distribution%20of%20EV%20types%20across%20selected%20Chinese%20cities.csv?download=1",
+      "md5": "8a474aa4a50c39e63cf9b40cb33fdbfa",
+      "sha256": "69393fccbf21237580d404e8492554ad95a4a5bc9220f6cf3960e2048f456a3a"
+    },
+    "traffic_activity.csv": {
+      "url": "https://zenodo.org/records/13852045/files/Fig2a.Daily%20usage%20patterns%20of%20EVs%20across%20different%20vehicle%20types%20and%20days.csv?download=1",
+      "md5": "badb7f20660efcb04fb87b02b05a5d88",
+      "sha256": "034d4647fef7d429e9b001fae585d408c97e82b14541e39e33dac492fa0ba5b1"
+    },
+    "charging_soc.csv": {
+      "url": "https://zenodo.org/records/13852045/files/Fig2b.%20SOC%20levels%20before%20and%20after%20charging%20by%20charging%20level%20by%20vehicle%20type.csv?download=1",
+      "md5": "4959bcc39822e3ee7f0a8242f7e75b60",
+      "sha256": "b240e8afeae0a6d96f598c8ed2c96e3c4535466f0cb00494d83d9982118b7a16"
+    },
+    "charging_frequency.csv": {
+      "url": "https://zenodo.org/records/13852045/files/Fig1f-2.The%20number%20of%20charging%20events%20per%20day.csv?download=1",
+      "md5": "72ceba2b2a25f969f742175a32b16eec",
+      "sha256": "d4a81797618f7db0d51aeed5fffc5452c3d86a9592ac6ce1253ba119f80a09c7"
+    },
+    "energy_consumption.csv": {
+      "url": "https://zenodo.org/records/13852045/files/Fig2c-top.Energy%20consumption%20rate%20%28ECR%29%20of%20passenger%20cars%20by%20month%20of%20the%20year.csv?download=1",
+      "md5": "3045f14e5370f3e415a76c25cb519a6c",
+      "sha256": "a96c5405bf7467355f6f0af7f610a17736d73e9b12e18d5e3e4b228f610015b2"
+    },
+    "charging_load.csv": {
+      "url": "https://zenodo.org/records/13852045/files/Fig3-2.Daily%20charging%20load%20from%20electric%20vehicles%20across%20different%20vehicle%20types%20and%20power%20level.csv?download=1",
+      "md5": "a1730abf8d5b01ce8ca4f0360844f005",
+      "sha256": "f2267edd010ca54a2683c3955860b4df82de1b180c805a45d0af0bc8c25ee52d"
+    },
+    "charging_duration.csv": {
+      "url": "https://zenodo.org/records/13852045/files/FigSI4.Average%20duration%20%28hr%29%20of%20charging%20events%20by%20type%20of%20charging%20energy%20for%20different%20vehicle%20types.csv?download=1",
+      "md5": "59703d5d8b44defb127ba382fc384c06",
+      "sha256": "19a5a9a5be9f6cf6d7e53b58722a9042992668ef44e122c28bbeac2517048792"
+    },
+    "daily_distance.csv": {
+      "url": "https://zenodo.org/records/13852045/files/FigSI5.Distributions%20of%20average%20daily%20driving%20distance%20by%20vehicle%20type.csv?download=1",
+      "md5": "b66cad7047d3f496adb70e4a99b52058",
+      "sha256": "d2af33165824b1d50b318bd41f85fb17555d648abfd0cf09bb3e7ef6a06909cf"
+    },
+    "battery_capacity.csv": {
+      "url": "https://zenodo.org/records/13852045/files/FigSI6.Distributions%20of%20nominal%20battery%20energy%20by%20vehicle%20type.csv?download=1",
+      "md5": "517033b7c981436e17b5153cc92e3163",
+      "sha256": "ee9a03c921d7b38c70835991dd602f3c38968a2f5e85ddf06f4b87be5152cd08"
+    }
+  }
+}

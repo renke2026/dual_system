@@ -1,0 +1,9 @@
+{
+  "agree": 530,
+  "decisions": 583,
+  "mae_reduction_pct": {
+    "SC-MNL": 0.0,
+    "Matched-condition LLM": 18.96860101997028,
+    "Complete dual-system": 21.023000486624476
+  }
+}

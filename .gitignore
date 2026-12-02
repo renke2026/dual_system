@@ -1,0 +1,11 @@
+/work/
+/.venv/
+/.venv-audit/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.gguf
+*.gguf.part*
+*.safetensors
+/paper/

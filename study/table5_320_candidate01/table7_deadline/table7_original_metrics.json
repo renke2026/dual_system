@@ -1,0 +1,113 @@
+{
+  "full_day2": {
+    "avg_delay_min": 0.0033730158730158727,
+    "completed_trips": 84,
+    "avg_cost_cny_per_kwh": 1.0859199213257076,
+    "energy_kwh": 706.1340846714394,
+    "paid_cny": 766.80506967181,
+    "regret_rate_pct": 6.896551724137931,
+    "negative_episodes": 2,
+    "episode_count": 29,
+    "episode_labels": {
+      "SUCCESS": 18,
+      "ACCEPTABLE": 9,
+      "REGRET": 2
+    },
+    "emergency_intervention_pct": 0.0,
+    "interventions": 0,
+    "system2_decisions": 31,
+    "evaluation_manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\full_day2\\attempt_1\\results\\20261125_192057_916281\\run_manifest.json"
+  },
+  "no_retrieval": {
+    "avg_delay_min": 0.1523809523809524,
+    "completed_trips": 84,
+    "avg_cost_cny_per_kwh": 1.1107414036838814,
+    "energy_kwh": 729.0547337908572,
+    "paid_cny": 809.7912783732353,
+    "regret_rate_pct": 20.512820512820515,
+    "negative_episodes": 8,
+    "episode_count": 39,
+    "episode_labels": {
+      "SUCCESS": 24,
+      "ACCEPTABLE": 7,
+      "REGRET": 6,
+      "FAILURE": 2
+    },
+    "emergency_intervention_pct": 0.0,
+    "interventions": 0,
+    "system2_decisions": 46,
+    "evaluation_manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\no_retrieval\\attempt_1\\results\\20261125_192057_944921\\run_manifest.json"
+  },
+  "no_negative_bias": {
+    "avg_delay_min": 0.030357142857142853,
+    "completed_trips": 84,
+    "avg_cost_cny_per_kwh": 1.138375422713898,
+    "energy_kwh": 773.9534761187831,
+    "paid_cny": 881.0496155376104,
+    "regret_rate_pct": 3.5714285714285716,
+    "negative_episodes": 1,
+    "episode_count": 28,
+    "episode_labels": {
+      "SUCCESS": 18,
+      "ACCEPTABLE": 9,
+      "REGRET": 1
+    },
+    "emergency_intervention_pct": 0.0,
+    "interventions": 0,
+    "system2_decisions": 32,
+    "evaluation_manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\no_negative_bias\\attempt_1\\results\\20261125_193412_049465\\run_manifest.json"
+  },
+  "fixed_personality": {
+    "avg_delay_min": 0.0,
+    "completed_trips": 84,
+    "avg_cost_cny_per_kwh": 1.1058165838178458,
+    "energy_kwh": 766.6616092320121,
+    "paid_cny": 847.7871216652359,
+    "regret_rate_pct": 14.814814814814815,
+    "negative_episodes": 4,
+    "episode_count": 27,
+    "episode_labels": {
+      "SUCCESS": 15,
+      "ACCEPTABLE": 8,
+      "REGRET": 4
+    },
+    "emergency_intervention_pct": 0.0,
+    "interventions": 0,
+    "system2_decisions": 30,
+    "evaluation_manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\fixed_personality\\attempt_1\\results\\20261125_193411_995390\\run_manifest.json"
+  },
+  "no_distillation": {
+    "avg_delay_min": 0.0,
+    "completed_trips": 84,
+    "avg_cost_cny_per_kwh": 1.1082122019055287,
+    "energy_kwh": 743.9601087975699,
+    "paid_cny": 824.4656703004316,
+    "regret_rate_pct": 10.714285714285714,
+    "negative_episodes": 3,
+    "episode_count": 28,
+    "episode_labels": {
+      "REGRET": 3,
+      "SUCCESS": 17,
+      "ACCEPTABLE": 8
+    },
+    "emergency_intervention_pct": 0.0,
+    "interventions": 0,
+    "system2_decisions": 32,
+    "evaluation_manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\no_distillation\\attempt_1\\results\\20261125_194606_670026\\run_manifest.json"
+  },
+  "system1_only": {
+    "avg_delay_min": 0.052976190476190475,
+    "completed_trips": 84,
+    "avg_cost_cny_per_kwh": 1.1029313490621928,
+    "energy_kwh": 752.4785586165596,
+    "paid_cny": 829.9321917953363,
+    "regret_rate_pct": null,
+    "negative_episodes": 0,
+    "episode_count": 0,
+    "episode_labels": {},
+    "emergency_intervention_pct": null,
+    "interventions": 0,
+    "system2_decisions": 0,
+    "evaluation_manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\system1_only\\attempt_1\\results\\20261125_194600_339697\\run_manifest.json"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "case": "37-node SUMO, prescribed initial SoC, single 24-hour workday",
+  "workday_hours": 24,
+  "vehicles_per_policy": 320,
+  "run_manifests": {
+    "SC-MNL": "cd0dbc6d7fc81d4f819fea7bec593845ab96120d459f864e68d0b0cc5a2c3e11",
+    "Matched-condition LLM": "047f9e34f77288a47ea13a0247abe28c9baeb84196d2c513d01df4e4f3aee97d",
+    "Complete dual-system": "de8df4967f8a40f10fe96e0b031ac126eacbb8bcb3fa4fe26fa52dbe72f4c8e6"
+  },
+  "matched_run_receipt": {
+    "manifest": "D:\\dual-system1120\\table5_320_candidate01\\section55\\workday_policy_swap\\qwen_42\\results\\20261127_114152_147200\\run_manifest.json",
+    "manifest_sha256": "047f9e34f77288a47ea13a0247abe28c9baeb84196d2c513d01df4e4f3aee97d",
+    "reference": "D:\\dual-system1120\\table5_320_candidate01\\section55\\shared_baseline\\workdays\\sc_mnl_seed42\\attempt_2\\results\\20261126_170348_454670\\run_manifest.json",
+    "matched_native_output": {},
+    "steps": 1440,
+    "seed": 42,
+    "eligible_choices": 583,
+    "model_calls": 583,
+    "unique_drivers": 51,
+    "tokens": 207930,
+    "ledger_sha256": "5e73374761817b3082b96b1d050ee8421011be1d878232452c3a117091f57976",
+    "protocol_sha256": "56763a9eb7e4f57dc1979e34d40d485c1266e24380019f6a928528b66a80e762",
+    "driver_roles": {
+      "COMMUTER": 3,
+      "GIG_WORKER": 48
+    },
+    "choices": {
+      "chosen_other": 53,
+      "with_continue_continue": 538,
+      "continued_when_station_modal": 10,
+      "chosen_modal": 530,
+      "with_continue_go_charge": 44,
+      "chose_station_when_continue_modal": 43,
+      "stations_chosen": 45,
+      "station_was_best_among_stations": 42,
+      "station_only_go_charge": 1
+    },
+    "shuffle": {},
+    "inference": {
+      "qwen_choices": 583,
+      "reused_identical_choices": 0,
+      "fresh_local_calls": 583,
+      "tokens_for_fresh_calls": 207930,
+      "tokens_for_all_qwen_choices": 207930
+    },
+    "drivers_ever_nonmodal": 40,
+    "first_choices_modal": 44,
+    "mean_mode_probability": 0.9981731692079866
+  },
+  "class_reference": "Empirical seven-city working-day curves with fixed scenario energy weights.",
+  "class_denominator": "All hours and both classes of the respective fleet-day energy total.",
+  "policies": {
+    "SC-MNL": {
+      "class_mae_pp": {
+        "Private cars": 1.0668027605000237,
+        "Operating vehicles": 0.8791913447037585
+      },
+      "fleet_mae_pp": 1.4199930167624017,
+      "class_error_cancellation_pp": 0.5260010884413804,
+      "peak_hour": 23,
+      "peak_signed_error_pp": 6.710661120896872,
+      "remaining_23h_mae_pp": 1.1899639687565553,
+      "reduction_percent_of_sc_mnl": {
+        "peak": 0.0,
+        "remaining": 0.0,
+        "total": 0.0
+      }
+    },
+    "Matched-condition LLM": {
+      "class_mae_pp": {
+        "Private cars": 0.9814590590702709,
+        "Operating vehicles": 0.6723775096312461
+      },
+      "fleet_mae_pp": 1.1506402069012978,
+      "class_error_cancellation_pp": 0.5031963618002193,
+      "peak_hour": 23,
+      "peak_signed_error_pp": 3.1734709356939304,
+      "remaining_23h_mae_pp": 1.0626910447798787,
+      "reduction_percent_of_sc_mnl": {
+        "peak": 10.379130224139443,
+        "remaining": 8.589470795831144,
+        "total": 18.968601019970585
+      }
+    },
+    "Complete dual-system": {
+      "class_mae_pp": {
+        "Private cars": 1.0477757873156943,
+        "Operating vehicles": 0.4908797472245987
+      },
+      "fleet_mae_pp": 1.1214678779383986,
+      "class_error_cancellation_pp": 0.4171876566018944,
+      "peak_hour": 23,
+      "peak_signed_error_pp": 3.5873647854171997,
+      "remaining_23h_mae_pp": 1.014254968917581,
+      "reduction_percent_of_sc_mnl": {
+        "peak": 9.164646993008985,
+        "remaining": 11.858353493616193,
+        "total": 21.02300048662518
+      }
+    }
+  },
+  "decision_rows": "SC-MNL most probable feasible action on the LLM trajectory",
+  "decision_columns": "Actual matched LLM action on the same menu",
+  "decision_records": 583,
+  "unique_drivers": 51,
+  "different_drivers": 40,
+  "exact_action_agreements": 530,
+  "different_actions": 53,
+  "all_choice_cells": [
+    [
+      528,
+      43
+    ],
+    [
+      10,
+      2
+    ]
+  ],
+  "operating_choice_cells": [
+    [
+      519,
+      41
+    ],
+    [
+      9,
+      2
+    ]
+  ],
+  "private_choice_cells": [
+    [
+      9,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "size_mm": [
+    183,
+    68
+  ],
+  "sha256": {
+    "workday_results.json": "9c7cf903f69844fd23431788fa2aa4e8d5b7f82dddd8b7a1a5a24cb00e352209",
+    "choices.jsonl": "5e73374761817b3082b96b1d050ee8421011be1d878232452c3a117091f57976",
+    "Figure_6_workday_source.csv": "3b287f8576cb5eef6a7c00e6ae3b9c185d1cafbe6720284ac8ab10401f91007b",
+    "Figure_6_decision_source.csv": "942770feb881a07912a627812715023fac74f1a71a73524820d057c0e7511422",
+    "Figure_6_workday.pdf": "fd737859f49fde5375d4098126ac6f04f963c82778f24958bffd74e4dd1ddf4a"
+  }
+}

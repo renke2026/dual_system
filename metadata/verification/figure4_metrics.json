@@ -1,0 +1,26 @@
+{
+  "Dual-system": {
+    "energy_r": 0.7611243409220284,
+    "starts_r": 0.7823387112265524,
+    "duration_cdf_gap_pp": 0.5667133003791394,
+    "soc_cdf_gap_pp": 18.735528301886795
+  },
+  "Event-triggered LLM": {
+    "energy_r": 0.20674838985160124,
+    "starts_r": 0.5292531573522703,
+    "duration_cdf_gap_pp": 42.982849795463004,
+    "soc_cdf_gap_pp": 43.269999999999996
+  },
+  "Rule": {
+    "energy_r": 0.732908963731491,
+    "starts_r": 0.7725345626098945,
+    "duration_cdf_gap_pp": 8.216204931360503,
+    "soc_cdf_gap_pp": 5.527981132075475
+  },
+  "SC-MNL": {
+    "energy_r": 0.7424811192028553,
+    "starts_r": 0.7283244506050968,
+    "duration_cdf_gap_pp": 13.543054327898762,
+    "soc_cdf_gap_pp": 39.9414347826087
+  }
+}

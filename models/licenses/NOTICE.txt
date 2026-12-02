@@ -1,0 +1,5 @@
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+
+Llama 3.1 is licensed under the Llama 3.1 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
+
+The Qwen2.5-3B and Meta-Llama-3.1-8B Q4_K_M files are the upstream GGUFs identified in metadata/models. The release points to fixed upstream revisions in model-requirements.json. The downloader verifies the complete GGUF files against their original SHA-256 values. Qwen2.5-7B is the locally quantized experimental model. Its original license is models/Qwen2.5-7B-LICENSE.txt.

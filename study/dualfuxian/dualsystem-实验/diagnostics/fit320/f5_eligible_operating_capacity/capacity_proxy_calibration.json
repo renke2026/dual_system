@@ -1,0 +1,414 @@
+{
+  "scope": "Common capacity sensitivity. Wu et al. Table 3 distinguishes platform vehicles and taxis; it reports private cars can also be used for ride-hailing. The proportion and a deterministic draw represent a synthetic mixed operating fleet. Capacities for the platform subset use the same-period Nanjing private-car boxplot as an explicit proxy because no platform-specific capacity series was found. This does not estimate the empirical conditional battery distribution.",
+  "population_reference": "https://doi.org/10.3390/su16114842",
+  "range_reference": "https://jtj.nanjing.gov.cn/zwgk/gzk/202310/t20231012_4030087.html",
+  "range_assumption": "Condition the private-car proxy on meeting the 2019 300-km service guideline at the simulated average draw, as a scenario approximation. The model does not reproduce the regulatory road-test range.",
+  "range_threshold_km": 300,
+  "approximate_minimum_capacity_kwh": 49.39556962025316,
+  "battery_reference": "https://doi.org/10.5281/zenodo.13852045",
+  "published_operator_counts": [
+    11256,
+    11762
+  ],
+  "simulated_operator_count": 157,
+  "platform_proxy_count": 77,
+  "tabulated_proxy_cutoffs_kwh": [
+    20.2,
+    38.5,
+    55.0,
+    70.0,
+    100.0
+  ],
+  "seed": 42,
+  "fast_rate_per_hour": 0.63,
+  "symmetric_shared_inputs": true,
+  "source_fleet_sha256": "ba69c63b3c7a8003bf44a851e1f06bbeca2543157cea045bda69da1774b01afe",
+  "candidate_fleet_sha256": "e97b419f3246f1f97f8ce60c9aca2d172f4e79a7fcef873685f86b9108fc13c0",
+  "assignments": [
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00124",
+      "old_kwh": 36.806050955414015,
+      "proxy_kwh": 49.64624773960217
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00152",
+      "old_kwh": 37.17675159235669,
+      "proxy_kwh": 50.147603978300175
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00055",
+      "old_kwh": 37.54745222929936,
+      "proxy_kwh": 50.64896021699819
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00150",
+      "old_kwh": 38.28885350318471,
+      "proxy_kwh": 51.1503164556962
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00102",
+      "old_kwh": 38.65955414012739,
+      "proxy_kwh": 51.65167269439421
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00147",
+      "old_kwh": 39.03025477707006,
+      "proxy_kwh": 52.153028933092216
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00074",
+      "old_kwh": 39.40095541401274,
+      "proxy_kwh": 52.65438517179023
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00027",
+      "old_kwh": 39.771656050955414,
+      "proxy_kwh": 53.15574141048825
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00014",
+      "old_kwh": 40.142356687898086,
+      "proxy_kwh": 53.657097649186255
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00046",
+      "old_kwh": 40.513057324840766,
+      "proxy_kwh": 54.158453887884264
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00118",
+      "old_kwh": 40.88375796178344,
+      "proxy_kwh": 54.65981012658227
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00136",
+      "old_kwh": 41.25445859872612,
+      "proxy_kwh": 55.14651487752753
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00108",
+      "old_kwh": 41.62515923566879,
+      "proxy_kwh": 55.6022932763439
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00145",
+      "old_kwh": 42.36656050955414,
+      "proxy_kwh": 56.05807167516028
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00030",
+      "old_kwh": 43.478662420382165,
+      "proxy_kwh": 56.513850073976656
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00001",
+      "old_kwh": 46.07356687898089,
+      "proxy_kwh": 56.96962847279303
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00095",
+      "old_kwh": 47.927070063694266,
+      "proxy_kwh": 57.4254068716094
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00089",
+      "old_kwh": 49.40987261146496,
+      "proxy_kwh": 57.88118527042577
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00058",
+      "old_kwh": 50.151273885350314,
+      "proxy_kwh": 58.33696366924215
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00154",
+      "old_kwh": 50.98407643312102,
+      "proxy_kwh": 58.79274206805852
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00025",
+      "old_kwh": 51.070700636942675,
+      "proxy_kwh": 59.24852046687489
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00131",
+      "old_kwh": 51.15732484076433,
+      "proxy_kwh": 59.70429886569127
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00047",
+      "old_kwh": 51.28726114649681,
+      "proxy_kwh": 60.16007726450764
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00042",
+      "old_kwh": 51.37388535031847,
+      "proxy_kwh": 60.61585566332401
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00119",
+      "old_kwh": 51.417197452229296,
+      "proxy_kwh": 61.07163406214039
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00020",
+      "old_kwh": 51.460509554140124,
+      "proxy_kwh": 61.52741246095676
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00076",
+      "old_kwh": 51.50382165605095,
+      "proxy_kwh": 61.98319085977314
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00075",
+      "old_kwh": 51.54713375796178,
+      "proxy_kwh": 62.43896925858951
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00155",
+      "old_kwh": 51.63375796178344,
+      "proxy_kwh": 62.89474765740589
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00035",
+      "old_kwh": 51.677070063694266,
+      "proxy_kwh": 63.35052605622226
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00073",
+      "old_kwh": 51.720382165605095,
+      "proxy_kwh": 63.80630445503863
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00144",
+      "old_kwh": 51.93694267515924,
+      "proxy_kwh": 64.262082853855
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00039",
+      "old_kwh": 52.326751592356686,
+      "proxy_kwh": 64.71786125267138
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00128",
+      "old_kwh": 52.703821656050955,
+      "proxy_kwh": 65.17363965148775
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00090",
+      "old_kwh": 52.90764331210191,
+      "proxy_kwh": 65.62941805030412
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00062",
+      "old_kwh": 53.111464968152866,
+      "proxy_kwh": 66.0851964491205
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00125",
+      "old_kwh": 53.31528662420382,
+      "proxy_kwh": 66.54097484793688
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00057",
+      "old_kwh": 53.92675159235669,
+      "proxy_kwh": 66.99675324675324
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00114",
+      "old_kwh": 54.3343949044586,
+      "proxy_kwh": 67.45253164556962
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00086",
+      "old_kwh": 54.538216560509554,
+      "proxy_kwh": 67.908310044386
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00010",
+      "old_kwh": 54.74203821656051,
+      "proxy_kwh": 68.36408844320238
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00084",
+      "old_kwh": 54.945859872611464,
+      "proxy_kwh": 68.81986684201874
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00123",
+      "old_kwh": 55.14968152866242,
+      "proxy_kwh": 69.27564524083512
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00016",
+      "old_kwh": 55.353503184713375,
+      "proxy_kwh": 69.7314236396515
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00100",
+      "old_kwh": 55.96496815286624,
+      "proxy_kwh": 70.37440407693572
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00044",
+      "old_kwh": 56.37261146496815,
+      "proxy_kwh": 71.28596087456847
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00072",
+      "old_kwh": 56.57643312101911,
+      "proxy_kwh": 72.19751767220122
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00063",
+      "old_kwh": 56.78025477707006,
+      "proxy_kwh": 73.10907446983396
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00130",
+      "old_kwh": 56.98407643312102,
+      "proxy_kwh": 74.02063126746671
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00060",
+      "old_kwh": 57.18789808917197,
+      "proxy_kwh": 74.93218806509945
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00133",
+      "old_kwh": 57.595541401273884,
+      "proxy_kwh": 75.84374486273221
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00153",
+      "old_kwh": 58.20700636942675,
+      "proxy_kwh": 76.75530166036495
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00049",
+      "old_kwh": 58.61464968152866,
+      "proxy_kwh": 77.66685845799769
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00112",
+      "old_kwh": 58.818471337579616,
+      "proxy_kwh": 78.57841525563045
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00070",
+      "old_kwh": 59.02229299363057,
+      "proxy_kwh": 79.48997205326319
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00040",
+      "old_kwh": 59.42993630573248,
+      "proxy_kwh": 80.40152885089594
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00067",
+      "old_kwh": 59.63375796178344,
+      "proxy_kwh": 81.31308564852868
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00139",
+      "old_kwh": 60.04140127388535,
+      "proxy_kwh": 82.22464244616143
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00031",
+      "old_kwh": 60.77802547770701,
+      "proxy_kwh": 83.13619924379418
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00043",
+      "old_kwh": 61.51942675159236,
+      "proxy_kwh": 84.04775604142692
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00135",
+      "old_kwh": 61.890127388535035,
+      "proxy_kwh": 84.95931283905966
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00065",
+      "old_kwh": 63.37292993630574,
+      "proxy_kwh": 85.87086963669242
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00126",
+      "old_kwh": 63.74363057324841,
+      "proxy_kwh": 86.78242643432516
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00116",
+      "old_kwh": 64.48503184713375,
+      "proxy_kwh": 87.6939832319579
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00099",
+      "old_kwh": 64.85573248407644,
+      "proxy_kwh": 88.60554002959067
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00028",
+      "old_kwh": 66.33853503184713,
+      "proxy_kwh": 89.51709682722341
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00037",
+      "old_kwh": 67.07993630573249,
+      "proxy_kwh": 90.42865362485617
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00078",
+      "old_kwh": 67.82133757961783,
+      "proxy_kwh": 91.34021042248891
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00061",
+      "old_kwh": 70.04554140127388,
+      "proxy_kwh": 92.25176722012165
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00033",
+      "old_kwh": 70.78694267515924,
+      "proxy_kwh": 93.1633240177544
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00066",
+      "old_kwh": 71.15764331210191,
+      "proxy_kwh": 94.07488081538715
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00006",
+      "old_kwh": 71.52834394904458,
+      "proxy_kwh": 94.98643761301989
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00032",
+      "old_kwh": 72.64044585987261,
+      "proxy_kwh": 95.89799441065264
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00015",
+      "old_kwh": 73.01114649681529,
+      "proxy_kwh": 96.80955120828538
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00103",
+      "old_kwh": 73.38184713375796,
+      "proxy_kwh": 97.72110800591813
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00029",
+      "old_kwh": 73.75254777070063,
+      "proxy_kwh": 98.63266480355088
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00023",
+      "old_kwh": 74.86464968152866,
+      "proxy_kwh": 99.54422160118362
+    }
+  ]
+}

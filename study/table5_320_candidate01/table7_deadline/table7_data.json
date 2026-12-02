@@ -1,0 +1,538 @@
+{
+  "protocol": {
+    "seed": 123,
+    "calibration_seed": 42,
+    "reference": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed123\\attempt_1\\results\\20261124_233927_939307\\run_manifest.json",
+    "nominal_exposure_source": "D:\\dual-system1120\\table5_320_candidate01\\table7_components\\rule_runs\\system1_only_seed42\\attempt_1\\results\\20261125_150220_371501\\run_manifest.json",
+    "variants": {
+      "full_day2": "Full Model (Ours)",
+      "no_retrieval": "No Memory (no retrieval)",
+      "no_negative_bias": "No Neg.-Utility Bias",
+      "fixed_personality": "Fixed Personality (no evolution)",
+      "no_distillation": "No Reflection (memory w/o distillation)",
+      "system1_only": "System 1 Only (Pure-Rule)"
+    },
+    "archive_sha256": {
+      "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed123\\attempt_1\\results\\20261124_233927_939307\\run_manifest.json": "ecbe84c4294e8427e116568260100b53a00be4558c85dbace589259bd096e3f7",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_components\\rule_runs\\system1_only_seed42\\attempt_1\\results\\20261125_150220_371501\\run_manifest.json": "41a3030b7693437f2e218dc227e82d5fc586894f904c6b806b9fe34108c678e0",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_components\\rule_runs\\system1_only_seed42\\attempt_1\\results\\20261125_150220_371501\\charging_events.csv": "a8edf823af42c242aabbd3f9a60105734cbddc8fdccc131e6e7c102984713c33",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_recurrent\\run.py": "d0490b584d1c815a8f24f162eaea658303ade26a357c9b49f73d6610122963d2",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_recurrent\\observations.py": "a363022e83ca5f2765f0d49226d1971e3c002c47d69ba374668a8e5bd4c31b2a",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_recurrent\\summary.py": "6049e37a78157a901c205a8e5143cdb0fd24d86004796cfa6337ef5bae74555b",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_recurrent\\protocol.json": "adbbc99721e86febf68214220dd37679c38c7b3235159dd6be4537c80311489e",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\protocol.json": "0e88166bedd2d152fdded8d1ecd4eda7342459fcbc4e3120003faf6e7d5a0263",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\run.py": "18f164b0e00495eee9d0dcb573bf9d781af4eea1ba112508b55324a606fe409c",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\observations.py": "8206ed343be522a821ada6b0666cab1854f60c25d987035a250d40ccb2daa5a8",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\summary.py": "11228bc5ccd00fe94d6b549b6114e30ce32a0444c2122aa44fae7dd25d99a211",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\runs\\training\\attempt_1\\results\\20261125_183121_989202\\run_manifest.json": "bb029827d52198d03d2cbc7d7c9af2cd7de27bc1b7e760394844ad14825b91d8",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\runs\\training\\attempt_1\\results\\20261125_183121_989202\\api_replies.jsonl": "e935cd93eff2efbe87e0b6edc5e428332d06b97f22cf885b2733d4ca58440365",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\runs\\training\\attempt_1\\results\\20261125_183121_989202\\memory_identities.jsonl": "f156b8e009696fa99765d920ab5bb50adc24c7390c8a11900994a84e0a14e222",
+      "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\runs\\training\\attempt_1\\results\\20261125_183121_989202\\raw_memories.csv": "530df3132c5fe556af263cd861341b37e58b48558f412739bc6103d3dca0d203"
+    },
+    "policy_vehicles": [
+      "agent_fleet_COMMUTER_00086",
+      "agent_fleet_COMMUTER_00173",
+      "agent_fleet_COMMUTER_00189",
+      "agent_fleet_COMMUTER_00332",
+      "agent_fleet_COMMUTER_00426",
+      "agent_fleet_COMMUTER_00468",
+      "agent_fleet_COMMUTER_00471",
+      "agent_fleet_COMMUTER_00541",
+      "agent_fleet_COMMUTER_00648",
+      "agent_fleet_COMMUTER_00720",
+      "agent_fleet_COMMUTER_00805",
+      "agent_fleet_COMMUTER_00811",
+      "agent_fleet_COMMUTER_00819",
+      "agent_fleet_COMMUTER_00907",
+      "agent_fleet_GIG_WORKER_00015",
+      "agent_fleet_GIG_WORKER_00016",
+      "agent_fleet_GIG_WORKER_00017",
+      "agent_fleet_GIG_WORKER_00048",
+      "agent_fleet_GIG_WORKER_00057",
+      "agent_fleet_GIG_WORKER_00069",
+      "agent_fleet_GIG_WORKER_00087",
+      "agent_fleet_GIG_WORKER_00096",
+      "agent_fleet_GIG_WORKER_00102",
+      "agent_fleet_GIG_WORKER_00124",
+      "agent_fleet_GIG_WORKER_00136",
+      "agent_fleet_GIG_WORKER_00138"
+    ],
+    "planned_trips": 84,
+    "interruptions": [
+      {
+        "station": "CS8",
+        "start_minute": 150,
+        "end_minute": 210,
+        "nominal_occupied_connector_minutes": 120,
+        "nominal_overlap_vehicle_ids": [
+          "agent_fleet_GIG_WORKER_00069",
+          "agent_fleet_GIG_WORKER_00096"
+        ]
+      },
+      {
+        "station": "CS1",
+        "start_minute": 30,
+        "end_minute": 90,
+        "nominal_occupied_connector_minutes": 163,
+        "nominal_overlap_vehicle_ids": [
+          "agent_fleet_GIG_WORKER_00057",
+          "agent_fleet_GIG_WORKER_00087",
+          "agent_fleet_GIG_WORKER_00138"
+        ]
+      },
+      {
+        "station": "CS10",
+        "start_minute": 915,
+        "end_minute": 975,
+        "nominal_occupied_connector_minutes": 126,
+        "nominal_overlap_vehicle_ids": [
+          "agent_fleet_COMMUTER_00468",
+          "agent_fleet_GIG_WORKER_00017",
+          "agent_fleet_GIG_WORKER_00124"
+        ]
+      },
+      {
+        "station": "CS7",
+        "start_minute": 525,
+        "end_minute": 585,
+        "nominal_occupied_connector_minutes": 97,
+        "nominal_overlap_vehicle_ids": [
+          "agent_fleet_COMMUTER_00720",
+          "agent_fleet_GIG_WORKER_00136"
+        ]
+      },
+      {
+        "station": "CS6",
+        "start_minute": 690,
+        "end_minute": 750,
+        "nominal_occupied_connector_minutes": 155,
+        "nominal_overlap_vehicle_ids": [
+          "agent_fleet_COMMUTER_00086",
+          "agent_fleet_COMMUTER_00332",
+          "agent_fleet_COMMUTER_00471",
+          "agent_fleet_COMMUTER_00907"
+        ]
+      },
+      {
+        "station": "CS9",
+        "start_minute": 1005,
+        "end_minute": 1065,
+        "nominal_occupied_connector_minutes": 78,
+        "nominal_overlap_vehicle_ids": [
+          "agent_fleet_COMMUTER_00426",
+          "agent_fleet_COMMUTER_00819",
+          "agent_fleet_GIG_WORKER_00016"
+        ]
+      },
+      {
+        "station": "CS3",
+        "start_minute": 885,
+        "end_minute": 945,
+        "nominal_occupied_connector_minutes": 128,
+        "nominal_overlap_vehicle_ids": [
+          "agent_fleet_COMMUTER_00189",
+          "agent_fleet_GIG_WORKER_00048",
+          "agent_fleet_GIG_WORKER_00102"
+        ]
+      },
+      {
+        "station": "CS5",
+        "start_minute": 1245,
+        "end_minute": 1305,
+        "nominal_occupied_connector_minutes": 100,
+        "nominal_overlap_vehicle_ids": [
+          "agent_fleet_COMMUTER_00173",
+          "agent_fleet_GIG_WORKER_00015"
+        ]
+      },
+      {
+        "station": "CS2",
+        "start_minute": 1035,
+        "end_minute": 1095,
+        "nominal_occupied_connector_minutes": 78,
+        "nominal_overlap_vehicle_ids": [
+          "agent_fleet_COMMUTER_00541",
+          "agent_fleet_COMMUTER_00648",
+          "agent_fleet_COMMUTER_00811"
+        ]
+      },
+      {
+        "station": "CS4",
+        "start_minute": 600,
+        "end_minute": 660,
+        "nominal_occupied_connector_minutes": 36,
+        "nominal_overlap_vehicle_ids": [
+          "agent_fleet_COMMUTER_00805"
+        ]
+      }
+    ],
+    "power_fraction": 0.0,
+    "durations": {
+      "history_days": 1,
+      "evaluation_days": 1,
+      "controller_steps_per_day": 1440
+    },
+    "closing_battery_cny_per_kwh": 0.6706,
+    "critical_lateness_minutes": 30,
+    "primary_scores": {
+      "critical_miss_pct": "Trip is more than 30 minutes late on the original deadline or does not arrive by 24:00.",
+      "mean_lateness_min": "Positive arrival lateness over arrived original trips, with non-arrivals reported separately.",
+      "normalized_charging_cost_cny_per_driver": "Metered spending plus the opening minus terminal battery stock at the minimum public fast-charge base tariff, per vehicle."
+    },
+    "revision": {
+      "purpose": "Paired rerun of the recurring interruption case after correcting observation and reflection inputs",
+      "billing": "Energy-weighted concurrent tariffs for open public fast chargers or the vehicle’s permitted powered slow connectors",
+      "eta": "Nominal anchored route time plus positive live step delay along that same route",
+      "rules": "Reference to an observed adverse episode and a scenario-conditional lesson",
+      "fixed": [
+        "vehicles",
+        "seed",
+        "interruption schedule",
+        "metrics",
+        "evaluation horizon"
+      ]
+    },
+    "shared_history": "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\runs\\training\\attempt_1\\results\\20261125_183121_989202\\run_manifest.json",
+    "deadline_revision": {
+      "activation_day": 2,
+      "proposal": "Check energy and the existing full-target timing criterion for optional detours; retain safe partial and rescue options when needed. Supply the prior elapsed no-delivery visits already retrieved by the policy to the same decision prompt.",
+      "fixed": [
+        "seed",
+        "vehicles",
+        "prices",
+        "interruptions",
+        "primary metrics",
+        "common first day"
+      ]
+    }
+  },
+  "history_manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_grounded\\runs\\training\\attempt_1\\results\\20261125_183121_989202\\run_manifest.json",
+  "history_supply": {
+    "interrupted_station_minutes": 600,
+    "occupied_interrupted_station_minutes": 173,
+    "curtailed_kwh": 71.1451359709999
+  },
+  "results": {
+    "full_day2": {
+      "planned_trips": 84,
+      "completed_trips": 84,
+      "on_time_trips": 83,
+      "incomplete_trip_reasons": {},
+      "planned_trips_not_in_activity_log": 0,
+      "completion_pct": 100.0,
+      "on_time_pct": 98.80952380952381,
+      "mean_lateness_min": 0.0033730158730158727,
+      "metered_kwh": 706.1300000000001,
+      "metered_charge_spending_cny": 766.79,
+      "price_cny_per_kwh": 1.085904861711016,
+      "daytime_decisions": 31,
+      "decision_replies_with_episodic_recall": 31,
+      "charged_sessions": 33,
+      "departure_shift_histogram_minutes": {
+        "0.0": 84
+      },
+      "adjusted_departures": 0,
+      "maximum_absolute_departure_shift_min": 0.0,
+      "charge_sessions_by_action_source": {
+        "SYS1_REFLEX": 8,
+        "SYS2_COGNITION": 9,
+        "SYS1_PARKING_RECHARGE": 15,
+        "SIMULATION_WINDOW": 1
+      },
+      "model_calls_by_type": {
+        "decision": 31
+      },
+      "rule_preempted_events": 41,
+      "detected_events": 422,
+      "scheduled_departures_withheld": 0,
+      "commitment_filter_bypassed": 0,
+      "within_day_memory_queries": 124,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\full_day2\\attempt_1\\results\\20261125_192057_916281\\run_manifest.json",
+      "critical_misses": 0,
+      "critical_miss_pct": 0.0,
+      "non_arrivals": 0,
+      "max_lateness_min": 0.2833333333333333,
+      "interrupted_connection_minutes": 62.0,
+      "opening_battery_kwh": 533.6718616981894,
+      "terminal_battery_kwh": 902.744994554756,
+      "normalized_charging_cost_cny_per_driver": 19.972675273322558,
+      "supply": {
+        "interrupted_station_minutes": 600,
+        "occupied_interrupted_station_minutes": 172,
+        "curtailed_kwh": 76.34720778400033
+      },
+      "first_night": {
+        "rule_count": 4,
+        "personality_updates": 12,
+        "model_reply_count": 26
+      }
+    },
+    "no_retrieval": {
+      "planned_trips": 84,
+      "completed_trips": 84,
+      "on_time_trips": 83,
+      "incomplete_trip_reasons": {},
+      "planned_trips_not_in_activity_log": 0,
+      "completion_pct": 100.0,
+      "on_time_pct": 98.80952380952381,
+      "mean_lateness_min": 0.1523809523809524,
+      "metered_kwh": 729.0500000000002,
+      "metered_charge_spending_cny": 809.77,
+      "price_cny_per_kwh": 1.1107194293944171,
+      "daytime_decisions": 46,
+      "decision_replies_with_episodic_recall": 0,
+      "charged_sessions": 34,
+      "departure_shift_histogram_minutes": {
+        "0.0": 84
+      },
+      "adjusted_departures": 0,
+      "maximum_absolute_departure_shift_min": 0.0,
+      "charge_sessions_by_action_source": {
+        "SYS2_COGNITION": 7,
+        "SYS1_REFLEX": 9,
+        "SYS1_PARKING_RECHARGE": 17,
+        "SIMULATION_WINDOW": 1
+      },
+      "model_calls_by_type": {
+        "decision": 46
+      },
+      "rule_preempted_events": 42,
+      "detected_events": 427,
+      "scheduled_departures_withheld": 0,
+      "commitment_filter_bypassed": 0,
+      "within_day_memory_queries": 0,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\no_retrieval\\attempt_1\\results\\20261125_192057_944921\\run_manifest.json",
+      "critical_misses": 0,
+      "critical_miss_pct": 0.0,
+      "non_arrivals": 0,
+      "max_lateness_min": 12.8,
+      "interrupted_connection_minutes": 63.0,
+      "opening_battery_kwh": 533.6718616981894,
+      "terminal_battery_kwh": 911.1537653779715,
+      "normalized_charging_cost_cny_per_driver": 21.408870592013006,
+      "supply": {
+        "interrupted_station_minutes": 600,
+        "occupied_interrupted_station_minutes": 171,
+        "curtailed_kwh": 75.07948145700007
+      },
+      "first_night": {
+        "rule_count": 4,
+        "personality_updates": 12,
+        "model_reply_count": 26
+      }
+    },
+    "no_negative_bias": {
+      "planned_trips": 84,
+      "completed_trips": 84,
+      "on_time_trips": 82,
+      "incomplete_trip_reasons": {},
+      "planned_trips_not_in_activity_log": 0,
+      "completion_pct": 100.0,
+      "on_time_pct": 97.61904761904762,
+      "mean_lateness_min": 0.030357142857142853,
+      "metered_kwh": 773.93,
+      "metered_charge_spending_cny": 881.0199999999999,
+      "price_cny_per_kwh": 1.138371687361906,
+      "daytime_decisions": 32,
+      "decision_replies_with_episodic_recall": 32,
+      "charged_sessions": 36,
+      "departure_shift_histogram_minutes": {
+        "0.0": 84
+      },
+      "adjusted_departures": 0,
+      "maximum_absolute_departure_shift_min": 0.0,
+      "charge_sessions_by_action_source": {
+        "SYS1_REFLEX": 8,
+        "SYS2_COGNITION": 9,
+        "SYS1_PARKING_RECHARGE": 18,
+        "SIMULATION_WINDOW": 1
+      },
+      "model_calls_by_type": {
+        "decision": 32
+      },
+      "rule_preempted_events": 40,
+      "detected_events": 428,
+      "scheduled_departures_withheld": 0,
+      "commitment_filter_bypassed": 0,
+      "within_day_memory_queries": 96,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\no_negative_bias\\attempt_1\\results\\20261125_193412_049465\\run_manifest.json",
+      "critical_misses": 0,
+      "critical_miss_pct": 0.0,
+      "non_arrivals": 0,
+      "max_lateness_min": 2.3,
+      "interrupted_connection_minutes": 61.0,
+      "opening_battery_kwh": 533.6718616981894,
+      "terminal_battery_kwh": 948.1771135378591,
+      "normalized_charging_cost_cny_per_driver": 23.194337619858363,
+      "supply": {
+        "interrupted_station_minutes": 600,
+        "occupied_interrupted_station_minutes": 172,
+        "curtailed_kwh": 73.73770725400003
+      },
+      "first_night": {
+        "rule_count": 4,
+        "personality_updates": 12,
+        "model_reply_count": 26
+      }
+    },
+    "fixed_personality": {
+      "planned_trips": 84,
+      "completed_trips": 84,
+      "on_time_trips": 84,
+      "incomplete_trip_reasons": {},
+      "planned_trips_not_in_activity_log": 0,
+      "completion_pct": 100.0,
+      "on_time_pct": 100.0,
+      "mean_lateness_min": 0.0,
+      "metered_kwh": 766.65,
+      "metered_charge_spending_cny": 847.7700000000001,
+      "price_cny_per_kwh": 1.1058109958912152,
+      "daytime_decisions": 30,
+      "decision_replies_with_episodic_recall": 30,
+      "charged_sessions": 33,
+      "departure_shift_histogram_minutes": {
+        "0.0": 84
+      },
+      "adjusted_departures": 0,
+      "maximum_absolute_departure_shift_min": 0.0,
+      "charge_sessions_by_action_source": {
+        "SYS2_COGNITION": 6,
+        "SYS1_REFLEX": 8,
+        "SYS1_PARKING_RECHARGE": 18,
+        "SIMULATION_WINDOW": 1
+      },
+      "model_calls_by_type": {
+        "decision": 30
+      },
+      "rule_preempted_events": 38,
+      "detected_events": 429,
+      "scheduled_departures_withheld": 0,
+      "commitment_filter_bypassed": 0,
+      "within_day_memory_queries": 120,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\fixed_personality\\attempt_1\\results\\20261125_193411_995390\\run_manifest.json",
+      "critical_misses": 0,
+      "critical_miss_pct": 0.0,
+      "non_arrivals": 0,
+      "max_lateness_min": 0.0,
+      "interrupted_connection_minutes": 3.0,
+      "opening_battery_kwh": 533.6718616981894,
+      "terminal_battery_kwh": 943.2939804406452,
+      "normalized_charging_cost_cny_per_driver": 22.041438737358046,
+      "supply": {
+        "interrupted_station_minutes": 600,
+        "occupied_interrupted_station_minutes": 172,
+        "curtailed_kwh": 70.5119193039999
+      },
+      "first_night": {
+        "rule_count": 4,
+        "personality_updates": 0,
+        "model_reply_count": 26
+      }
+    },
+    "no_distillation": {
+      "planned_trips": 84,
+      "completed_trips": 84,
+      "on_time_trips": 84,
+      "incomplete_trip_reasons": {},
+      "planned_trips_not_in_activity_log": 0,
+      "completion_pct": 100.0,
+      "on_time_pct": 100.0,
+      "mean_lateness_min": 0.0,
+      "metered_kwh": 743.95,
+      "metered_charge_spending_cny": 824.4499999999999,
+      "price_cny_per_kwh": 1.1082061966530008,
+      "daytime_decisions": 32,
+      "decision_replies_with_episodic_recall": 32,
+      "charged_sessions": 33,
+      "departure_shift_histogram_minutes": {
+        "0.0": 84
+      },
+      "adjusted_departures": 0,
+      "maximum_absolute_departure_shift_min": 0.0,
+      "charge_sessions_by_action_source": {
+        "SYS1_REFLEX": 10,
+        "SYS2_COGNITION": 6,
+        "SYS1_PARKING_RECHARGE": 16,
+        "SIMULATION_WINDOW": 1
+      },
+      "model_calls_by_type": {
+        "decision": 32
+      },
+      "rule_preempted_events": 41,
+      "detected_events": 412,
+      "scheduled_departures_withheld": 0,
+      "commitment_filter_bypassed": 0,
+      "within_day_memory_queries": 128,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\no_distillation\\attempt_1\\results\\20261125_194606_670026\\run_manifest.json",
+      "critical_misses": 0,
+      "critical_miss_pct": 0.0,
+      "non_arrivals": 0,
+      "max_lateness_min": 0.0,
+      "interrupted_connection_minutes": 61.0,
+      "opening_battery_kwh": 533.6718616981894,
+      "terminal_battery_kwh": 929.4308210457599,
+      "normalized_charging_cost_cny_per_driver": 21.502078533135354,
+      "supply": {
+        "interrupted_station_minutes": 600,
+        "occupied_interrupted_station_minutes": 172,
+        "curtailed_kwh": 76.34720778400033
+      },
+      "first_night": {
+        "rule_count": 0,
+        "personality_updates": 12,
+        "model_reply_count": 26
+      }
+    },
+    "system1_only": {
+      "planned_trips": 84,
+      "completed_trips": 84,
+      "on_time_trips": 82,
+      "incomplete_trip_reasons": {},
+      "planned_trips_not_in_activity_log": 0,
+      "completion_pct": 100.0,
+      "on_time_pct": 97.61904761904762,
+      "mean_lateness_min": 0.052976190476190475,
+      "metered_kwh": 752.4799999999998,
+      "metered_charge_spending_cny": 829.9100000000001,
+      "price_cny_per_kwh": 1.1028997448437172,
+      "daytime_decisions": 0,
+      "decision_replies_with_episodic_recall": 0,
+      "charged_sessions": 34,
+      "departure_shift_histogram_minutes": {
+        "0.0": 84
+      },
+      "adjusted_departures": 0,
+      "maximum_absolute_departure_shift_min": 0.0,
+      "charge_sessions_by_action_source": {
+        "SYS1_REFLEX": 16,
+        "SYS1_PARKING_RECHARGE": 17,
+        "SIMULATION_WINDOW": 1
+      },
+      "model_calls_by_type": {},
+      "rule_preempted_events": 0,
+      "detected_events": 0,
+      "scheduled_departures_withheld": 0,
+      "commitment_filter_bypassed": 0,
+      "within_day_memory_queries": 0,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\table7_deadline\\runs\\system1_only\\attempt_1\\results\\20261125_194600_339697\\run_manifest.json",
+      "critical_misses": 0,
+      "critical_miss_pct": 0.0,
+      "non_arrivals": 0,
+      "max_lateness_min": 3.95,
+      "interrupted_connection_minutes": 241.0,
+      "opening_battery_kwh": 533.6718616981894,
+      "terminal_battery_kwh": 940.0070491321545,
+      "normalized_charging_cost_cny_per_driver": 21.43929320410704,
+      "supply": {
+        "interrupted_station_minutes": 600,
+        "occupied_interrupted_station_minutes": 300,
+        "curtailed_kwh": 190.98043561100081
+      },
+      "first_night": {
+        "rule_count": 0,
+        "personality_updates": 0,
+        "model_reply_count": 0
+      }
+    }
+  }
+}

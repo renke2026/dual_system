@@ -1,0 +1,398 @@
+{
+  "source_sha256": "cc3c1eb95963bdad37ecd39e4bdff6f9e88fb544e7570dacb2e9099d7941e248",
+  "3a": [
+    [
+      "Major intersections",
+      "37"
+    ],
+    [
+      "Charging access nodes",
+      "10"
+    ],
+    [
+      "Directed road segments",
+      "150"
+    ],
+    [
+      "Buses",
+      "33"
+    ],
+    [
+      "Branches",
+      "32"
+    ],
+    [
+      "Base apparent power",
+      "1"
+    ],
+    [
+      "Nominal voltage",
+      "35"
+    ],
+    [
+      "Fast charging stations",
+      "10"
+    ],
+    [
+      "Slow charging stations",
+      "130"
+    ],
+    [
+      "Charging ports per station",
+      "10"
+    ],
+    [
+      "Fast charging power limit per EV",
+      "120"
+    ],
+    [
+      "Slow charging power limit per EV",
+      "7"
+    ],
+    [
+      "Weekday simulation window",
+      "00:00–24:00"
+    ],
+    [
+      "Traffic simulation step",
+      "1"
+    ],
+    [
+      "Distribution network update interval",
+      "1"
+    ]
+  ],
+  "3b": {
+    "COMMUTER": [
+      "8,128 (85.0%)",
+      "954 (10.0%)",
+      "482 (5.0%)",
+      "9,564"
+    ],
+    "GIG_WORKER": [
+      "24 (12.0%)",
+      "157 (78.5%)",
+      "19 (9.5%)",
+      "200"
+    ],
+    "Total": [
+      "8,152 (83.5%)",
+      "1,111 (11.4%)",
+      "501 (5.1%)",
+      "9,764"
+    ]
+  },
+  "results": {
+    "6": {
+      "columns": [
+        "API calls",
+        "Input tokens(M)",
+        "Output tokens(M)",
+        "Total tokens(M)",
+        "Wall-clocktime (h)"
+      ],
+      "rows": [
+        {
+          "label": "Dual-system",
+          "values": [
+            "679.20 ± 15.51",
+            "0.543 ± 0.016",
+            "0.084 ± 0.005",
+            "0.627 ± 0.021",
+            "0.273 ± 0.016"
+          ]
+        },
+        {
+          "label": "Event-triggered LLM",
+          "values": [
+            "10,819.25 ± 849.53",
+            "10.398 ± 0.799",
+            "2.280 ± 0.185",
+            "12.678 ± 0.983",
+            "4.360 ± 0.383"
+          ]
+        },
+        {
+          "label": "Pure-LLM",
+          "values": [
+            "460,800",
+            "544.145 ± 26.072",
+            "89.316 ± 2.688",
+            "633.461 ± 23.749",
+            "145.4 ± 3.4"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "columns": [
+        "UnmaskedLLM",
+        "PromptMasking",
+        "Prompt +Pydantic",
+        "Dual-system"
+      ],
+      "rows": [
+        {
+          "label": "Malformed JSON in raw replies",
+          "values": [
+            "68.23 ± 3.36",
+            "41.25 ± 1.45",
+            "41.25 ± 1.45",
+            "41.25 ± 1.45"
+          ]
+        },
+        {
+          "label": "Invalid station in raw replies",
+          "values": [
+            "6.98 ± 0.70",
+            "0.62 ± 0.23",
+            "0.62 ± 0.23",
+            "0.62 ± 0.23"
+          ]
+        },
+        {
+          "label": "Physically infeasible action in raw replies",
+          "values": [
+            "64.38 ± 2.35",
+            "0.21 ± 0.29",
+            "0.21 ± 0.29",
+            "0.21 ± 0.29"
+          ]
+        },
+        {
+          "label": "Raw replies with any generation defect",
+          "values": [
+            "88.75 ± 0.95",
+            "42.50 ± 2.04",
+            "42.50 ± 2.04",
+            "42.50 ± 2.04"
+          ]
+        },
+        {
+          "label": "Automatic repair by Pydantic",
+          "values": [
+            "—",
+            "—",
+            "41.25 ± 1.45",
+            "41.25 ± 1.45"
+          ]
+        },
+        {
+          "label": "Blocked by the FSM",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "1.56 ± 0.82"
+          ]
+        },
+        {
+          "label": "Invalid or non-executable final action",
+          "values": [
+            "88.75 ± 0.95",
+            "42.50 ± 2.04",
+            "1.56 ± 0.82",
+            "0.00 ± 0.00"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "columns": [
+        "Scheduled departureto actual arrival ↓(min/trip leg)",
+        "Mean chargingcost ↓(CNY/kWh)",
+        "Energy-adjustedcost ↓(CNY/vehicle)"
+      ],
+      "rows": [
+        {
+          "label": "Full Model (this study)",
+          "values": [
+            "18.294",
+            "1.0859",
+            "19.973"
+          ]
+        },
+        {
+          "label": "No Memory (no retrieval)",
+          "values": [
+            "18.495",
+            "1.1107",
+            "21.409"
+          ]
+        },
+        {
+          "label": "No Neg.-Utility Bias",
+          "values": [
+            "19.160",
+            "1.1384",
+            "23.194"
+          ]
+        },
+        {
+          "label": "Fixed Personality (no evolution)",
+          "values": [
+            "18.696",
+            "1.1058",
+            "22.041"
+          ]
+        },
+        {
+          "label": "No Reflection (memory w/o distillation)",
+          "values": [
+            "18.699",
+            "1.1082",
+            "21.502"
+          ]
+        },
+        {
+          "label": "System 1 Only (Pure-Rule)",
+          "values": [
+            "18.335",
+            "1.1029",
+            "21.439"
+          ]
+        }
+      ]
+    },
+    "C.1": {
+      "columns": [
+        "Peak Load(MW)",
+        "Min Voltage(p.u.)",
+        "Peak PriceMultiplier",
+        "LLM Calls"
+      ],
+      "rows": [
+        {
+          "label": "Default",
+          "values": [
+            "9.612 ± 0.049",
+            "0.97248 ± 0.00024",
+            "1.25 ± 0.01",
+            "679.2 ± 15.5"
+          ]
+        },
+        {
+          "label": "Mild",
+          "values": [
+            "9.620 ± 0.055",
+            "0.97233 ± 0.00020",
+            "1.00 ± 0.00",
+            "644.0 ± 4.9"
+          ]
+        },
+        {
+          "label": "Extreme",
+          "values": [
+            "9.593 ± 0.040",
+            "0.97250 ± 0.00009",
+            "2.05 ± 0.01",
+            "741.6 ± 19.1"
+          ]
+        },
+        {
+          "label": "Mild",
+          "values": [
+            "9.580 ± 0.040",
+            "0.97252 ± 0.00022",
+            "1.25 ± 0.00",
+            "675.2 ± 9.6"
+          ]
+        },
+        {
+          "label": "Extreme",
+          "values": [
+            "9.598 ± 0.029",
+            "0.97250 ± 0.00008",
+            "1.25 ± 0.00",
+            "705.4 ± 7.1"
+          ]
+        }
+      ]
+    },
+    "C.2": {
+      "columns": [
+        "Withheld at 0.940 p.u.(kWh)",
+        "Withheld at 0.930 p.u.(kWh)"
+      ],
+      "rows": [
+        {
+          "label": "Disabled",
+          "values": [
+            "0.00 ± 0.00",
+            "0.00 ± 0.00"
+          ]
+        },
+        {
+          "label": "Mild",
+          "values": [
+            "2.16 ± 0.74",
+            "8.39 ± 1.54"
+          ]
+        },
+        {
+          "label": "Default",
+          "values": [
+            "4.31 ± 1.47",
+            "16.73 ± 3.05"
+          ]
+        },
+        {
+          "label": "Strong",
+          "values": [
+            "6.46 ± 2.19",
+            "25.03 ± 4.55"
+          ]
+        }
+      ]
+    },
+    "D.3": {
+      "columns": [
+        "Qwen2.5-7B-Instruct",
+        "Qwen2.5-3B-Instruct",
+        "Llama-3.1-8B-Instruct"
+      ],
+      "rows": [
+        {
+          "label": "Invalid JSON rate (%)",
+          "values": [
+            "0.00 ± 0.00",
+            "0.00 ± 0.00",
+            "0.00 ± 0.00"
+          ]
+        },
+        {
+          "label": "Invalid station ID (%)",
+          "values": [
+            "0.00 ± 0.00",
+            "0.40 ± 0.66",
+            "0.26 ± 0.39"
+          ]
+        },
+        {
+          "label": "Final illegal action (%)",
+          "values": [
+            "0.00 ± 0.00",
+            "0.00 ± 0.00",
+            "0.00 ± 0.00"
+          ]
+        },
+        {
+          "label": "Total tokens (M)",
+          "values": [
+            "0.627 ± 0.021",
+            "0.678 ± 0.014",
+            "0.736 ± 0.019"
+          ]
+        },
+        {
+          "label": "Token reduction vs. Pure-LLM (%)",
+          "values": [
+            "99.901 ± 0.003",
+            "99.885 ± 0.002",
+            "99.878 ± 0.003"
+          ]
+        }
+      ]
+    }
+  }
+}

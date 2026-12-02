@@ -1,0 +1,3 @@
+{"jobs": 2, "workers": 1, "requested_api_budget": 4, "shared_api_budget": 4, "server_slots": 4, "precision": "Q4_K_M", "output": "D:\\dual-system1120\\table5_320_candidate01\\section54_adaptation\\runs_scheduled"}
+full: completed
+daily_reset: completed

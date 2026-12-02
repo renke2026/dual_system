@@ -1,0 +1,103 @@
+{
+  "reference": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\v3\\detour_forecast\\attempt_1\\results\\20261123_222213_576618\\run_manifest.json",
+  "live_wall_s": 653.2108429000073,
+  "live_calls": 99,
+  "csv_files": [
+    "activity_outcomes.csv",
+    "agent_evolution.csv",
+    "agent_loads.csv",
+    "agent_trajectories.csv",
+    "charging_events.csv",
+    "charging_sessions.csv",
+    "episode_logs.csv",
+    "grid_bus_intervals.csv",
+    "grid_intervals.csv",
+    "grid_stats.csv",
+    "llm_usage.csv",
+    "network_traffic.csv",
+    "raw_memories.csv",
+    "station_stats.csv",
+    "trips.csv"
+  ],
+  "replays": {
+    "r0_1": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\r0_1\\results\\20261123_223537_081412\\run_manifest.json",
+      "wall_s": 342.7758537000045,
+      "controller_wall_s": 323.27108450001106,
+      "new_local_calls": 0,
+      "reused_replies": 99,
+      "equivalent_scientific_settings": true,
+      "byte_identical_csvs": 14,
+      "same_inference_log_excluding_runtime": true,
+      "different_files": [
+        "llm_usage.csv"
+      ],
+      "source_changes": [],
+      "cpu_affinity": "OS default"
+    },
+    "r1": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\r1\\results\\20261123_224159_677953\\run_manifest.json",
+      "wall_s": 154.6787464999943,
+      "controller_wall_s": 142.25136120000388,
+      "new_local_calls": 0,
+      "reused_replies": 99,
+      "equivalent_scientific_settings": true,
+      "byte_identical_csvs": 14,
+      "same_inference_log_excluding_runtime": true,
+      "different_files": [
+        "llm_usage.csv"
+      ],
+      "source_changes": [
+        "src\\agent\\storage.py",
+        "src\\env\\stations.py"
+      ],
+      "cpu_affinity_logical_processors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cpu_affinity_verified_performance_class": 1,
+      "implementation_changes": [
+        "Index charging stations by edge in original input order",
+        "Normalize Windows Chroma storage paths"
+      ]
+    }
+  },
+  "replay_wall_improvement_pct": 54.87466668659564,
+  "system_cpu": "Intel Core i5-14600K",
+  "comparison_scope": "One full day per replay, original 99 replies, no new inference. See original manifest for the live runtime.",
+  "latest_live": {
+    "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\v4\\home_recovery\\attempt_1\\results\\20261123_224502_560961\\run_manifest.json",
+    "wall_s": 496.7470386000059,
+    "new_local_calls": 98,
+    "cpu_affinity_logical_processors": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "calibration_change": "Limit the anticipated replenishment need to the next powered, accessible charger"
+  },
+  "live_repeat_overlap": {
+    "common_prompts": 48,
+    "exact_reply_text": 25,
+    "differing_raw_action_fields": 14
+  }
+}

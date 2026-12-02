@@ -1,0 +1,61 @@
+archive,paper,members,original_bytes,zip_bytes,run_manifests,completed
+appendix-c-energy-mild.zip,Table C.1,146,1521401137,188720142,5,5
+appendix-c-energy-tight.zip,Table C.1,150,1522477971,189135085,5,5
+appendix-c-pricing-extreme.zip,Table C.1,150,1522770587,188874306,5,5
+appendix-c-pricing-mild.zip,Table C.1,145,1520924221,188673379,5,5
+appendix-d-action-audits.zip,Table D.3,10,262687,53799,0,0
+appendix-d-Llama-3.1-8B-Instruct-pure-probe.zip,Table D.3,28,298894506,35788970,1,1
+appendix-d-Llama-3.1-8B-Instruct-reference.zip,Table D.3,210,1706560682,208956873,7,5
+appendix-d-Llama-3.1-8B-Instruct-server.zip,Table D.3,1,4801145,708133,0,0
+appendix-d-Qwen2.5-3B-Instruct-pure-probe.zip,Table D.3,28,298745958,35811986,1,1
+appendix-d-Qwen2.5-3B-Instruct-reference.zip,Table D.3,171,1521614966,189309855,5,5
+appendix-d-Qwen2.5-3B-Instruct-server.zip,Table D.3,1,3890921,545414,0,0
+event-42.zip,Table 6; Figures 6–7,30,341428396,44756817,1,1
+event-event-table-seed1024.zip,Table 6; Figures 6–7,1,130,397,0,0
+event-event-table-seed123.zip,Table 6; Figures 6–7,29,348838500,46450603,1,1
+event-event-table-seed456.zip,Table 6; Figures 6–7,29,341501293,44592337,1,1
+event-event-table-seed789.zip,Table 6; Figures 6–7,29,342576577,45097979,1,1
+figure04-energy-weights.zip,Figure 4,25,297194888,35160263,1,1
+figure04-event-followup.zip,Figure 4,30,463653128,61303179,1,1
+figure04-full.zip,Figure 4,29,418087531,52550890,1,1
+figure04-mnl.zip,Figure 4,27,416388080,50962563,1,1
+figure04-rule.zip,Figure 4,27,412745229,50675004,1,1
+figure05-captures.zip,Figure 5,59,609589057,73928368,2,2
+figure05-forecast-control.zip,Figure 5,34,305692083,37979780,1,1
+figure05-mode-42.zip,Figure 5,30,302416120,35834223,1,1
+figure05-native-42.zip,Figure 5,30,302416308,35834416,1,1
+figure05-permuted-timing-42.zip,Figure 5,30,301242741,35747533,1,1
+figure05-qwen-42.zip,Figure 5,31,302071785,35855796,1,1
+figure05-qwen-timing-42.zip,Figure 5,31,302260747,35873345,1,1
+figure05-sc-mnl.zip,Figure 5,51,301415850,35764821,2,1
+figure07-n0000.zip,Figure 7,27,298270920,35489107,1,1
+figure07-n0064.zip,Figure 7,28,299559252,36013479,1,1
+figure07-n0160.zip,Figure 7,28,301216314,36706008,1,1
+figure07-n0640.zip,Figure 7,29,307991359,38388707,1,1
+figure07-n1024.zip,Figure 7,29,312170349,39189048,1,1
+figure08-persona.zip,Figure 8,1,827175,190672,0,0
+figure09-daily-reset-attempt-1.zip,Figure 9,28,16008356,2006964,1,0
+figure09-daily-reset-attempt-2.zip,Figure 9,74,3028610093,371049466,1,1
+figure09-full-attempt-1.zip,Figure 9,38,808971573,97155845,1,0
+figure09-full-attempt-2.zip,Figure 9,66,3021151624,363193915,1,1
+figure09-no-retrieval.zip,Figure 9,31,601211469,72847843,1,1
+main-seed1024.zip,"Tables 6, 8, C.1, C.2, D.3; Figures 5–8",29,304440567,37788098,1,1
+main-seed123.zip,"Tables 6, 8, C.1, C.2, D.3; Figures 5–8",29,304434774,37838749,1,1
+main-seed42.zip,"Tables 6, 8, C.1, C.2, D.3; Figures 5–8",28,304221149,37710642,1,1
+main-seed456.zip,"Tables 6, 8, C.1, C.2, D.3; Figures 5–8",28,304247147,37790973,1,1
+main-seed789.zip,"Tables 6, 8, C.1, C.2, D.3; Figures 5–8",28,304305769,37739401,1,1
+pure-7b-short-probe.zip,Table 6; Figure 7; Table D.3,28,298739101,35767877,1,1
+table07-contexts-dual-replay-completed.zip,Table 7,29,305021590,37807515,1,1
+table07-contexts-event-early-replay.zip,Table 7,29,107769938,11329101,1,0
+table07-contexts-event-morning-replay.zip,Table 7,29,141412358,16206465,1,0
+table07-contexts-free-decoder-192.zip,Table 7,3,940363,93878,0,0
+table07-contexts-free-decoder.zip,Table 7,3,237079,25898,0,0
+table07-contexts-measurement.zip,Table 7,3,236692,25684,0,0
+table07-replies.zip,Table 7,5,5223839,502998,0,0
+table08-outage-design.zip,Table 8,31,596347122,70943535,1,1
+table08-seed1024.zip,Table 8,219,3885552195,464417131,7,7
+table08-seed123.zip,Table 8,191,3586439742,428895607,6,6
+table08-seed42.zip,Table 8,219,3886564295,464323057,7,7
+table08-seed456.zip,Table 8,219,3886391898,464588200,7,7
+table08-seed789.zip,Table 8,219,3886824933,464941392,7,7
+table08-training123.zip,Table 8,26,298341509,35751098,1,1

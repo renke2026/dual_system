@@ -1,0 +1,249 @@
+[
+  {
+    "agent": "agent_fleet_GIG_WORKER_00155",
+    "day": "1",
+    "decision_time": "00:04",
+    "sessions": [
+      [
+        "2025-05-20T06:37:00",
+        "CS10",
+        "FCS",
+        "48.67",
+        "SYS1_REFLEX",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00057",
+    "day": "1",
+    "decision_time": "04:41",
+    "sessions": [
+      [
+        "",
+        "CS2",
+        "FCS",
+        "0.00",
+        "SYS2_COGNITION",
+        "completed"
+      ],
+      [
+        "",
+        "CS1",
+        "FCS",
+        "0.00",
+        "SYS2_COGNITION",
+        "completed"
+      ],
+      [
+        "2025-05-20T21:04:00",
+        "CS1",
+        "FCS",
+        "48.42",
+        "SYS1_PARKING_RECHARGE",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00032",
+    "day": "1",
+    "decision_time": "00:32",
+    "sessions": [
+      [
+        "2025-05-20T15:05:00",
+        "CS8",
+        "FCS",
+        "63.76",
+        "SYS1_PARKING_RECHARGE",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00119",
+    "day": "1",
+    "decision_time": "04:09",
+    "sessions": [
+      [
+        "2025-05-20T23:27:00",
+        "CS1",
+        "FCS",
+        "36.29",
+        "SYS1_PARKING_RECHARGE",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00078",
+    "day": "2",
+    "decision_time": "08:14",
+    "sessions": [
+      [
+        "",
+        "CS8",
+        "FCS",
+        "0.00",
+        "SYS2_COGNITION",
+        "completed"
+      ],
+      [
+        "",
+        "CS8",
+        "FCS",
+        "0.00",
+        "SYS2_COGNITION",
+        "completed"
+      ],
+      [
+        "2025-05-20T10:44:00",
+        "CS7",
+        "FCS",
+        "12.06",
+        "SYS2_COGNITION",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00136",
+    "day": "1",
+    "decision_time": "08:22",
+    "sessions": [
+      [
+        "2025-05-20T15:41:00",
+        "CS7",
+        "FCS",
+        "27.52",
+        "SYS2_COGNITION",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00022",
+    "day": "1",
+    "decision_time": "14:27",
+    "sessions": [
+      [
+        "",
+        "CS1",
+        "FCS",
+        "0.00",
+        "SYS2_COGNITION",
+        "completed"
+      ],
+      [
+        "2025-05-20T17:01:00",
+        "CS2",
+        "FCS",
+        "48.52",
+        "SYS1_PARKING_RECHARGE",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00134",
+    "day": "1",
+    "decision_time": "13:37",
+    "sessions": [
+      [
+        "2025-05-20T20:38:00",
+        "CS9",
+        "FCS",
+        "33.30",
+        "SYS1_PARKING_RECHARGE",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00025",
+    "day": "1",
+    "decision_time": "13:40",
+    "sessions": [
+      [
+        "2025-05-20T23:40:00",
+        "CS1",
+        "FCS",
+        "42.18",
+        "SYS1_PARKING_RECHARGE",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00121",
+    "day": "1",
+    "decision_time": "14:11",
+    "sessions": [
+      [
+        "2025-05-20T23:51:00",
+        "CS9",
+        "FCS",
+        "42.29",
+        "SYS1_PARKING_RECHARGE",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00042",
+    "day": "1",
+    "decision_time": "14:25",
+    "sessions": [
+      [
+        "2025-05-20T20:55:00",
+        "CS9",
+        "FCS",
+        "44.91",
+        "SYS1_PARKING_RECHARGE",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00147",
+    "day": "1",
+    "decision_time": "15:05",
+    "sessions": [
+      [
+        "2025-05-20T22:43:00",
+        "CS5",
+        "FCS",
+        "31.11",
+        "SYS1_PARKING_RECHARGE",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00156",
+    "day": "1",
+    "decision_time": "15:59",
+    "sessions": [
+      [
+        "2025-05-20T22:40:00",
+        "CS1",
+        "FCS",
+        "35.52",
+        "SYS1_PARKING_RECHARGE",
+        "completed"
+      ]
+    ]
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00132",
+    "day": "2",
+    "decision_time": "08:49",
+    "sessions": []
+  },
+  {
+    "agent": "agent_fleet_GIG_WORKER_00108",
+    "day": "2",
+    "decision_time": "08:00",
+    "sessions": []
+  }
+]

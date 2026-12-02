@@ -1,0 +1,65 @@
+{
+  "seed": 42,
+  "base_agents_sha256": "1599a602759f38eb4657f0c24988b3b77d21ad0638c3cbeeae265cd0ba93cece",
+  "agents_sha256": "f1a4b1fff5a0e97e3844769b5c9b8f00130071f4c94a0c86c5e3adf045ba2268",
+  "battery_source": "https://doi.org/10.5281/zenodo.13852045",
+  "battery_scope": "Nanjing vehicle-type boxplot, interpolation between the published whiskers",
+  "battery_csv_sha256": "ee9a03c921d7b38c70835991dd602f3c38968a2f5e85ddf06f4b87be5152cd08",
+  "effective_rate_source": "https://doi.org/10.5281/zenodo.13852045",
+  "effective_rate_scope": "Seven-city passenger-car histogram conditional on high-power service and connector rating",
+  "effective_rate_power_range_kw": [
+    20.0,
+    120.0
+  ],
+  "power_csv_sha256": "3d81f1a2417ce114425436abcf6d6ccbba8b3b3fdbb57545a57143e3c2f9f950",
+  "operating_recharge_source": "https://doi.org/10.3390/su16114842",
+  "operating_recharge_scope": "Local fast-charge energy marginal, conditioned on vehicle headroom above the operating reserve",
+  "commuter_recharge_scope": "Original planned-mileage and role charging-frequency estimate in kWh",
+  "validation_reference": "Local charging-duration counts were not used to construct these inputs",
+  "quartiles_by_role": {
+    "COMMUTER": {
+      "battery_kwh": [
+        38.5975,
+        54.990625,
+        69.953125
+      ],
+      "dc_kw": [
+        31.016955292012504,
+        38.75657196746434,
+        44.78368992411467
+      ],
+      "recharge_span_kwh": [
+        5.856919132120254,
+        8.334951965641952,
+        12.466452096632008
+      ],
+      "initial_soc": [
+        0.23050568132689853,
+        0.26825178911331804,
+        0.3432375786391655
+      ]
+    },
+    "GIG_WORKER": {
+      "battery_kwh": [
+        50.77046875,
+        52.539375,
+        60.47046875
+      ],
+      "dc_kw": [
+        31.016955292012504,
+        38.75657196746434,
+        44.78368992411467
+      ],
+      "recharge_span_kwh": [
+        19.97606871040875,
+        26.5580658852715,
+        34.17817593375211
+      ],
+      "initial_soc": [
+        0.306238444255606,
+        0.4170687643842885,
+        0.5799331257454645
+      ]
+    }
+  }
+}

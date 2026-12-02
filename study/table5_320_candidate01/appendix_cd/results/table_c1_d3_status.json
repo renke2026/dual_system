@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "missing": [],
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024
+  ],
+  "table_c1_completed_rows": 25,
+  "table_d3_completed_rows": 15,
+  "pure_llm": {
+    "Qwen2.5-7B-Instruct": {
+      "estimated_tokens": 633460800,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\pure_probe_retry1\\results\\20261125_005406_016169\\run_manifest.json"
+    },
+    "Qwen2.5-3B-Instruct": {
+      "estimated_tokens": 591189600,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\appendix_cd\\cross_model\\Qwen2.5-3B-Instruct\\pure_probe\\attempt_1\\results\\20261130_224156_015119\\run_manifest.json"
+    },
+    "Llama-3.1-8B-Instruct": {
+      "estimated_tokens": 601826400,
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\appendix_cd\\cross_model\\Llama-3.1-8B-Instruct\\pure_probe\\attempt_1\\results\\20261201_010256_081670\\run_manifest.json"
+    }
+  }
+}

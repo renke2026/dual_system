@@ -1,0 +1,15 @@
+{
+  "source_workday": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed42\\attempt_1\\results\\20261124_232332_438609\\run_manifest.json",
+  "workday_sha256": "de8df4967f8a40f10fe96e0b031ac126eacbb8bcb3fa4fe26fa52dbe72f4c8e6",
+  "seed": 42,
+  "tripinfo_sha256": "1b57b269f459a72e70e060c1645aa3b74b4f29359b7bad16e6d5d00a9fb29acf",
+  "minute_meter_sha256": "f4853871b0fe35702aa1200938e2e036b6cdc8b15ff5024a72a62eaf0e84b159",
+  "context_sha256": "ed79428a7d901c2383164dddd00a69e04cfe6cfed3037cdf530f1b06669141ff",
+  "replay_receipts_sha256": "c45a8774f502bf500895616003dbc78de17abd11119e86e0943bb93aa4012789",
+  "vehicles": 320,
+  "sumo_movement_legs": 1126,
+  "movement_legs_open_at_midnight": 1,
+  "minute_meter_records": 460800,
+  "native_decision_opportunities": 169,
+  "two_feasible_actions": 132
+}

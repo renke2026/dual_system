@@ -1,0 +1,44 @@
+{
+  "context_sha256": "20fb08123b04ccd7fef94980f7ccecd68d1a7a905c58ded5dc267a15596aceea",
+  "temperature": 0.7,
+  "sampling": {
+    "top_p": 0.8,
+    "max_tokens": 512,
+    "extra_body": {
+      "top_k": 20,
+      "repeat_penalty": 1.05,
+      "cache_prompt": true
+    }
+  },
+  "structured_decoding": false,
+  "validation": "runtime_action_constraints",
+  "common_action_contract": "You are an EV driver in a microscopic simulation. Use the simulator fields decision, target_station_id, mental_state, thought_process and reasoning_summary. The full simulator action vocabulary is ABORT_AND_RETURN, CHANGE_STATION, CONTINUE_CHARGING, CONTINUE_TO_STATION, FIND_CHARGER, KEEP_ROUTE, REROUTE_TO_CHARGER, START_TRIP, STAY_AND_WAIT, UNPLUG_AND_LEAVE. Use the charging station identifier for target_station_id when choosing a station. Otherwise leave it null. Write mental_state as exactly one of these values: DEEP_FOCUS, LIGHT_SLEEP, ALERT, COMMITTED.",
+  "shared_context": true,
+  "profile": {
+    "model": "Qwen2.5-7B-Instruct",
+    "precision": "Q4_K_M",
+    "build": "b12556-50518b64c",
+    "server_slots": 4,
+    "slot_contexts": [
+      8192,
+      8192,
+      8192,
+      8192
+    ],
+    "speculative": "none",
+    "speculative_slots": 0,
+    "context_per_slot": 8192,
+    "model_size": 4683074144
+  },
+  "seeds": [
+    42
+  ],
+  "limit": 4,
+  "selected_context_ids": [
+    0,
+    2,
+    3,
+    5
+  ],
+  "model_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338"
+}

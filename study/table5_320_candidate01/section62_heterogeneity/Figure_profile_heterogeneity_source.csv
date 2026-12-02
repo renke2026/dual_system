@@ -1,0 +1,17 @@
+﻿panel,group,price_sensitivity,range_anxiety,numerator,denominator,unit,unique_vehicles,rejected_responses,percent
+a,Private cars,Low,Low,19,41,vehicle,41,,46.34146341463415
+a,Private cars,Low,High,23,41,vehicle,41,,56.09756097560975
+a,Private cars,High,Low,10,40,vehicle,40,,25.0
+a,Private cars,High,High,18,41,vehicle,41,,43.90243902439025
+a,Operating vehicles,Low,Low,26,40,vehicle,40,,65.0
+a,Operating vehicles,Low,High,25,39,vehicle,39,,64.1025641025641
+a,Operating vehicles,High,Low,23,40,vehicle,40,,57.5
+a,Operating vehicles,High,High,26,38,vehicle,38,,68.42105263157895
+b,Seek a charger,Low,Low,36,88,decision opportunity,69,0,40.90909090909091
+b,Seek a charger,Low,High,55,88,decision opportunity,69,0,62.5
+b,Seek a charger,High,Low,24,88,decision opportunity,69,0,27.272727272727273
+b,Seek a charger,High,High,43,88,decision opportunity,69,0,48.86363636363637
+b,Continue charging,Low,Low,4,44,decision opportunity,32,0,9.090909090909092
+b,Continue charging,Low,High,15,44,decision opportunity,32,1,34.09090909090909
+b,Continue charging,High,Low,8,44,decision opportunity,32,2,18.181818181818183
+b,Continue charging,High,High,7,44,decision opportunity,32,0,15.909090909090908

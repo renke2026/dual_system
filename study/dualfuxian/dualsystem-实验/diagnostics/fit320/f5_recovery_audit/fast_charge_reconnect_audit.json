@@ -1,0 +1,54 @@
+{
+  "scope": "First-workday operating-vehicle fast sessions with positive metered energy. Consecutive sessions at the same station are flagged when the prior exit and next arrival SoC differ by at most the precision of one logged SoC unit. This diagnoses repeated charging while no intervening traction energy was recorded.",
+  "runs": {
+    "f5_shared_power_exposure": {
+      "reconnects": [
+        {
+          "vehicle": "agent_fleet_GIG_WORKER_00069",
+          "station": "CS7",
+          "gap_min": 27.0,
+          "restart_at": "2025-05-20T18:04:00",
+          "restart_energy_kwh": 2.0
+        },
+        {
+          "vehicle": "agent_fleet_GIG_WORKER_00069",
+          "station": "CS7",
+          "gap_min": 31.0,
+          "restart_at": "2025-05-20T18:39:00",
+          "restart_energy_kwh": 2.0
+        },
+        {
+          "vehicle": "agent_fleet_GIG_WORKER_00069",
+          "station": "CS7",
+          "gap_min": 1.0,
+          "restart_at": "2025-05-20T18:44:00",
+          "restart_energy_kwh": 3.99
+        },
+        {
+          "vehicle": "agent_fleet_GIG_WORKER_00069",
+          "station": "CS7",
+          "gap_min": 16.0,
+          "restart_at": "2025-05-20T19:08:00",
+          "restart_energy_kwh": 2.0
+        }
+      ],
+      "completed_operating_fast": 63,
+      "short_under_10_kwh": 9,
+      "parked_unplug_rechecks": 0
+    },
+    "f5_parked_fast_recheck": {
+      "reconnects": [
+        {
+          "vehicle": "agent_fleet_GIG_WORKER_00136",
+          "station": "CS7",
+          "gap_min": 42.0,
+          "restart_at": "2025-05-20T16:37:00",
+          "restart_energy_kwh": 14.73
+        }
+      ],
+      "completed_operating_fast": 56,
+      "short_under_10_kwh": 3,
+      "parked_unplug_rechecks": 0
+    }
+  }
+}

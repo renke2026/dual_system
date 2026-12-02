@@ -1,0 +1,72 @@
+{
+  "source_fleet_sha256": "78915ea6fbc5f20e99fdbe4de28c1412ab37a9c1378164eea31c68391792a381",
+  "shared_fleet_sha256": "ba69c63b3c7a8003bf44a851e1f06bbeca2543157cea045bda69da1774b01afe",
+  "changed_operating_vehicles": 157,
+  "power_rate_projection": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_recovery_audit\\session_power_rate_projection.json",
+  "selection": {
+    "fast_rate_per_hour": 0.63,
+    "mean_total_variation_power_exposure": 0.14572135587045873,
+    "mean_max_cdf_gap_duration": 0.09529660101378623,
+    "joint_error": 0.12050897844212248,
+    "classes_by_policy": {
+      "full": [
+        [
+          0.18610940521568795,
+          0.5894598668624942,
+          0.22443072792181779
+        ],
+        [
+          0.05125020591158142,
+          0.34410522259174525,
+          0.6046445714966734
+        ]
+      ],
+      "rule": [
+        [
+          0.19934744986190917,
+          0.5772411014763532,
+          0.22341144866173754
+        ],
+        [
+          0.055274798408694974,
+          0.3393407142571553,
+          0.6053844873341496
+        ]
+      ],
+      "mnl": [
+        [
+          0.18804437869281454,
+          0.6421951128820976,
+          0.1697605084250879
+        ],
+        [
+          0.057640765328080164,
+          0.42909362932207284,
+          0.5132656053498471
+        ]
+      ]
+    },
+    "duration_shares_by_policy": {
+      "full": [
+        0.0,
+        0.9107142857142857,
+        0.08928571428571429,
+        0.0
+      ],
+      "rule": [
+        0.0,
+        0.9272727272727272,
+        0.07272727272727272,
+        0.0
+      ],
+      "mnl": [
+        0.10416666666666667,
+        0.6041666666666666,
+        0.2916666666666667,
+        0.0
+      ]
+    }
+  },
+  "field": "profile.vehicle.max_charge_power_kw",
+  "same_for_policies": true
+}

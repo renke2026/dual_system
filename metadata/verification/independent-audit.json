@@ -1,0 +1,343 @@
+{
+  "audit_date": "2026-12-02",
+  "platform": "Windows x64 / CPython 3.11.2, independent directory and fresh virtual environment on the study host",
+  "manuscript": {
+    "previous_sha256": "4381620b4586ece3a58d3ab09e1274c1ff61e7b3c9008902c260b33a65cbf5df",
+    "verified_docx_sha256": "cc3c1eb95963bdad37ecd39e4bdff6f9e88fb544e7570dacb2e9099d7941e248",
+    "table_count": 15,
+    "embedded_media": 26,
+    "equation_elements": 55,
+    "body_paragraphs": 374,
+    "changed_body_paragraph": "Author affiliation",
+    "all_table_cells_and_embedded_image_files_equal": true,
+    "intermediate_word_snapshots": [
+      "b5ee3dc331c84937716fd03c1d1f47941ed8fcabfde60744880b479786512d7f"
+    ],
+    "last_subsequent_save_changed_scientific_content": false,
+    "source_last_saved_local": "2026-12-02T21:52:28+08:00"
+  },
+  "archive_inventory": {
+    "archives": 60,
+    "members": 3366,
+    "uncompressed_bytes": 47435543768,
+    "lfs_objects": 81,
+    "lfs_payload_bytes": 19229678955,
+    "largest_lfs_object_bytes": 805306368
+  },
+  "bundled_inputs": {
+    "wheels": {
+      "path": "environment/windows-cp311-wheels.zip",
+      "sha256": "ef55e6725500fc7057fb7c5f7535346574214908eb38ee0061ac3adbef86c65e",
+      "member_count": 144
+    },
+    "retrieval": {
+      "path": "models/retrieval-models.zip",
+      "sha256": "c84552c6283c720ea63f07a01af46a06f4294a89023634990909efc49d125cce",
+      "member_count": 17
+    },
+    "taxi": {
+      "path": "data/nanjing-taxi-2019.zip",
+      "sha256": "da6ecd5fd545ad13e24c10702c1bece750be36951285edd98e5de7190a4e69ba",
+      "member_count": 2
+    }
+  },
+  "pip_dependency_check": "No broken requirements found.",
+  "models": {
+    "Llama-3.1-8B-Instruct.Q4_K_M.gguf": {
+      "assembled_bytes": 4920739232,
+      "assembled_sha256": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c",
+      "parts": 7
+    },
+    "Qwen2.5-3B-Instruct.Q4_K_M.gguf": {
+      "assembled_bytes": 2104932768,
+      "assembled_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+      "parts": 3
+    },
+    "Qwen2.5-7B-Instruct.Q4_K_M.gguf": {
+      "assembled_bytes": 4683074144,
+      "assembled_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "parts": 6
+    }
+  },
+  "historical_records": {
+    "status_counts": {
+      "completed": 101,
+      "failed_or_interrupted": 5,
+      "running": 2
+    },
+    "unique_input_hashes": 8,
+    "recorded_reply_rows": 97887,
+    "reported_new_local_calls": 93984,
+    "reported_new_remote_calls": 0,
+    "linked_runs": 30,
+    "ordered_prefix_replies": 3903,
+    "runs_with_incomplete_source": 1,
+    "verified_protocol_references": 109
+  },
+  "public_publisher_files_matched": 9,
+  "gps": {
+    "traffic_2019-10-17": 6930,
+    "traffic_2019-10-18": 6883
+  },
+  "table_cells_by_final_table": {
+    "6": 15,
+    "7": 28,
+    "8": 18,
+    "C.1": 20,
+    "C.2": 8,
+    "D.3": 15
+  },
+  "scenario_table3a_entries": 15,
+  "scenario_table3b_fleet_cells": 12,
+  "numeric_outputs": {
+    "figure4_duration.csv": {
+      "recomputed_sha256": "7f24ad5732125089601fda823d8e412ec7a5bf56b753e5726186cc38e5ebc3be",
+      "archived_analysis_output_sha256": "7f24ad5732125089601fda823d8e412ec7a5bf56b753e5726186cc38e5ebc3be"
+    },
+    "figure4_energy.csv": {
+      "recomputed_sha256": "6d8ef2aae3fa7eade03b8a386cd1ed5b3d10270c8196d5c21beeb68c501b617d",
+      "archived_analysis_output_sha256": "6d8ef2aae3fa7eade03b8a386cd1ed5b3d10270c8196d5c21beeb68c501b617d"
+    },
+    "figure4_metrics.json": {
+      "recomputed_sha256": "2ab79ee92bd9c72d22634f55112a99843b6dde21e8e207cc07a220c11da2120d",
+      "archived_analysis_output_sha256": "2ab79ee92bd9c72d22634f55112a99843b6dde21e8e207cc07a220c11da2120d"
+    },
+    "figure4_soc.csv": {
+      "recomputed_sha256": "967626202009073111a3e686027dcd3e8dd9245733d4efedbb641f0ba3fd492a",
+      "archived_analysis_output_sha256": "967626202009073111a3e686027dcd3e8dd9245733d4efedbb641f0ba3fd492a"
+    },
+    "figure4_starts.csv": {
+      "recomputed_sha256": "f4de6eccf5044963016ec12c9e9bdbc732879bc62d717108a7f6216db8002969",
+      "archived_analysis_output_sha256": "f4de6eccf5044963016ec12c9e9bdbc732879bc62d717108a7f6216db8002969"
+    },
+    "figure5_choices.csv": {
+      "recomputed_sha256": "05aea64bbbe4d20a620c366331ed9ab1782a74f1d39c132c29af214245a4a5c9",
+      "archived_analysis_output_sha256": "05aea64bbbe4d20a620c366331ed9ab1782a74f1d39c132c29af214245a4a5c9"
+    },
+    "figure5_hourly.csv": {
+      "recomputed_sha256": "c5a3b4c13ebce5d557ae2ae01824aaca9667c2c4262a4702acc454d00a71025b",
+      "archived_analysis_output_sha256": "c5a3b4c13ebce5d557ae2ae01824aaca9667c2c4262a4702acc454d00a71025b"
+    },
+    "figure5_metrics.json": {
+      "recomputed_sha256": "178203754940cd39dcb65784254872768c724cd808ae159bb5128a8f8acce745",
+      "archived_analysis_output_sha256": "178203754940cd39dcb65784254872768c724cd808ae159bb5128a8f8acce745"
+    },
+    "figure6_calls.csv": {
+      "recomputed_sha256": "4fae841e9c089c2b206b131355b63748390f5d2d5ead2f837974dc625c02b0c2",
+      "archived_analysis_output_sha256": "4fae841e9c089c2b206b131355b63748390f5d2d5ead2f837974dc625c02b0c2"
+    },
+    "figure6_gates.csv": {
+      "recomputed_sha256": "42d40d4a9be3450b49da8fbf724e5523495df7c3f526bd0bbd57c7879865dcad",
+      "archived_analysis_output_sha256": "42d40d4a9be3450b49da8fbf724e5523495df7c3f526bd0bbd57c7879865dcad"
+    },
+    "figure7_scaling.csv": {
+      "recomputed_sha256": "ad1178ce47e7c37740a7dde4e885c93cae2a6296ec152e74be5c2d04ea24eae2",
+      "archived_analysis_output_sha256": "ad1178ce47e7c37740a7dde4e885c93cae2a6296ec152e74be5c2d04ea24eae2"
+    },
+    "figure8_choices.csv": {
+      "recomputed_sha256": "e62ce83d856a5abfaf4254ce92180d996fbc72f692abd35b2ae0612dcb241730",
+      "archived_analysis_output_sha256": "e62ce83d856a5abfaf4254ce92180d996fbc72f692abd35b2ae0612dcb241730"
+    },
+    "figure8_profiles.csv": {
+      "recomputed_sha256": "56953b71b7ce4f485c5b2d4b7d7d78847c7c7c5a0f44c956ac99296db706a151",
+      "archived_analysis_output_sha256": "56953b71b7ce4f485c5b2d4b7d7d78847c7c7c5a0f44c956ac99296db706a151"
+    },
+    "figure8_vehicles.csv": {
+      "recomputed_sha256": "78d702edd3b7160b065f100d7f0eae9911222de683a0de7b530a1779c14478c7",
+      "archived_analysis_output_sha256": "78d702edd3b7160b065f100d7f0eae9911222de683a0de7b530a1779c14478c7"
+    },
+    "figure9_days.csv": {
+      "recomputed_sha256": "3126ce70eaf0dbb4bf89f845e805175791654ba2501fdfb5d66417782aee4a92",
+      "archived_analysis_output_sha256": "3126ce70eaf0dbb4bf89f845e805175791654ba2501fdfb5d66417782aee4a92"
+    },
+    "figure9_no_retrieval.csv": {
+      "recomputed_sha256": "be5155ba517501c6cbc1db8656edea9e30db3790a57a23f42194da5d893a1d27",
+      "archived_analysis_output_sha256": "be5155ba517501c6cbc1db8656edea9e30db3790a57a23f42194da5d893a1d27"
+    },
+    "scenario.json": {
+      "recomputed_sha256": "d530125ce433118a36c1bceea9033bafc36e417b4f3fe86af13b17c4af99b27f",
+      "archived_analysis_output_sha256": "d530125ce433118a36c1bceea9033bafc36e417b4f3fe86af13b17c4af99b27f"
+    },
+    "tables.json": {
+      "recomputed_sha256": "8993056417cb00a12aab85f0c751c57c23aa31d6e3ce0ffe8328d7c381650503",
+      "archived_analysis_output_sha256": "8993056417cb00a12aab85f0c751c57c23aa31d6e3ce0ffe8328d7c381650503"
+    },
+    "traffic_2019-10-17.json": {
+      "recomputed_sha256": "7852f00c4f65e2442954f73fba47e638357f6e1e61437fdd632f9b7179d59571",
+      "archived_analysis_output_sha256": "7852f00c4f65e2442954f73fba47e638357f6e1e61437fdd632f9b7179d59571"
+    },
+    "traffic_2019-10-18.json": {
+      "recomputed_sha256": "7d3b24377b22298c4a2d16ad2f52729853fdfbfd783ae57b638398d754fcbb54",
+      "archived_analysis_output_sha256": "7d3b24377b22298c4a2d16ad2f52729853fdfbfd783ae57b638398d754fcbb54"
+    }
+  },
+  "feeder": {
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      1024
+    ],
+    "rtol": 1e-07,
+    "atol": 1e-07,
+    "compared_rows": {
+      "table_c2_by_seed.csv": 45,
+      "table_c2_intervals.csv": 4095,
+      "table_c2_near_threshold.csv": 20
+    }
+  },
+  "physical": {
+    "rule": {
+      "archive": "figure04-rule.zip",
+      "archive_manifest": "dualfuxian/dualsystem-实验/diagnostics/fit320/f5_parked_fast_recheck/runs/rule/attempt_1/results/20261124_181828_546191/run_manifest.json",
+      "source_manifest_sha256": "612f6ce4af2fd4535b95045a1e6c0937451b58ed5927e25e822a3fd36ad718dc",
+      "seed": 42,
+      "steps": 1980,
+      "recorded_replies": 0,
+      "reused_replies": 0,
+      "new_local_calls": 0,
+      "new_remote_calls": 0,
+      "files": {
+        "grid_intervals.csv": {
+          "archive_sha256": "8aa57160559b255c54c8732fa8a71acbfba5aeef389c93e3a95165a649c927e7",
+          "regenerated_sha256": "8aa57160559b255c54c8732fa8a71acbfba5aeef389c93e3a95165a649c927e7"
+        },
+        "activity_outcomes.csv": {
+          "archive_sha256": "ace8cfc49cd412d6fc79c5dd9636594159c9af1188f9f669e53f4e94d2cf2178",
+          "regenerated_sha256": "ace8cfc49cd412d6fc79c5dd9636594159c9af1188f9f669e53f4e94d2cf2178"
+        },
+        "charging_events.csv": {
+          "archive_sha256": "12df8666d038b7fa81ec82497c2e3a1b87e3a4d2057bf4114d9cd34e644254e6",
+          "regenerated_sha256": "12df8666d038b7fa81ec82497c2e3a1b87e3a4d2057bf4114d9cd34e644254e6"
+        },
+        "agent_loads.csv": {
+          "archive_sha256": "4ff0368a7d0f8493aef26263c530616f9485d5169b55941a499d0e14e3c39b08",
+          "regenerated_sha256": "4ff0368a7d0f8493aef26263c530616f9485d5169b55941a499d0e14e3c39b08"
+        }
+      }
+    },
+    "replay": {
+      "archive": "main-seed42.zip",
+      "archive_manifest": "table5_320_candidate01/runs/seed42/attempt_1/results/20261124_232332_438609/run_manifest.json",
+      "source_manifest_sha256": "de8df4967f8a40f10fe96e0b031ac126eacbb8bcb3fa4fe26fa52dbe72f4c8e6",
+      "seed": 42,
+      "steps": 1440,
+      "recorded_replies": 661,
+      "reused_replies": 661,
+      "new_local_calls": 0,
+      "new_remote_calls": 0,
+      "files": {
+        "grid_intervals.csv": {
+          "archive_sha256": "7a1f8551cca135d2fb13ede12c8ceee4e65c9a9c26606d8310e0391293e33d7a",
+          "regenerated_sha256": "7a1f8551cca135d2fb13ede12c8ceee4e65c9a9c26606d8310e0391293e33d7a"
+        },
+        "activity_outcomes.csv": {
+          "archive_sha256": "995b8dcabfeffa05053b27144de03344547a4be7381e926a25dfaa0449124628",
+          "regenerated_sha256": "995b8dcabfeffa05053b27144de03344547a4be7381e926a25dfaa0449124628"
+        },
+        "charging_events.csv": {
+          "archive_sha256": "5bbce1faee8d7cbc833c48815afc78cc0b8b6231137bdad71cf3d03d4550b004",
+          "regenerated_sha256": "5bbce1faee8d7cbc833c48815afc78cc0b8b6231137bdad71cf3d03d4550b004"
+        },
+        "agent_loads.csv": {
+          "archive_sha256": "f4853871b0fe35702aa1200938e2e036b6cdc8b15ff5024a72a62eaf0e84b159",
+          "regenerated_sha256": "f4853871b0fe35702aa1200938e2e036b6cdc8b15ff5024a72a62eaf0e84b159"
+        }
+      }
+    }
+  },
+  "live_panel": {
+    "panel": "Original selector, limit 4, both prompt arms, seed 42",
+    "new_requests": 8,
+    "exact_text": 1,
+    "same_decision": 8,
+    "same_raw_error_set": 7
+  },
+  "local_gpu": "NVIDIA GeForce RTX 5060 Ti, driver 610.88; archived native build and sampler verified in table7-probe/spec.json",
+  "python_audit_scope": "File open/enumeration/chdir, socket and executable events in instrumented Python processes. Native libraries are outside the scope of the hook. System fonts outside the allowlist were refused. Only the live probe could reach its designated loopback port.",
+  "successful_isolation_checks": {
+    "all": {
+      "processes": 2,
+      "python_file_events": 7826,
+      "blocked_network_events": 0,
+      "blocked_font_probes": 4,
+      "denied_files": 0,
+      "allowed_probe_loopback_events": 0,
+      "internal_socketpair_events": 0
+    },
+    "records": {
+      "processes": 2,
+      "python_file_events": 777,
+      "blocked_network_events": 0,
+      "blocked_font_probes": 0,
+      "denied_files": 0,
+      "allowed_probe_loopback_events": 0,
+      "internal_socketpair_events": 0
+    },
+    "traffic": {
+      "processes": 3,
+      "python_file_events": 292,
+      "blocked_network_events": 0,
+      "denied_files": 0,
+      "allowed_probe_loopback_events": 0,
+      "internal_socketpair_events": 0
+    },
+    "replay": {
+      "processes": 3,
+      "python_file_events": 8956,
+      "blocked_network_events": 0,
+      "blocked_font_probes": 0,
+      "denied_files": 0,
+      "allowed_probe_loopback_events": 0,
+      "internal_socketpair_events": 321
+    },
+    "rule": {
+      "processes": 3,
+      "python_file_events": 7103,
+      "blocked_network_events": 0,
+      "blocked_font_probes": 0,
+      "denied_files": 0,
+      "allowed_probe_loopback_events": 0,
+      "internal_socketpair_events": 1
+    },
+    "setup": {
+      "processes": 2,
+      "python_file_events": 358,
+      "blocked_network_events": 0,
+      "blocked_font_probes": 0,
+      "denied_files": 0,
+      "allowed_probe_loopback_events": 0,
+      "internal_socketpair_events": 0
+    },
+    "probe": {
+      "processes": 2,
+      "python_file_events": 5818,
+      "blocked_network_events": 0,
+      "blocked_font_probes": 0,
+      "denied_files": 0,
+      "allowed_probe_loopback_events": 17,
+      "internal_socketpair_events": 1
+    },
+    "check": {
+      "processes": 2,
+      "python_file_events": 1024,
+      "blocked_network_events": 0,
+      "blocked_font_probes": 0,
+      "denied_files": 0
+    }
+  },
+  "limitations": [
+    "Five historical simulator revisions of the auxiliary Figure 4 weight-calibration run remain missing.",
+    "Model sampling was repeated on eight fixed requests. No full fresh GPU replication of all trials was performed.",
+    "No independent time-of-execution attestation for the original simulations was available.",
+    "The upstream Mendeley range request did not provide a usable archive range. The two archived GPS originals and all recomputed hourly bins were verified offline."
+  ],
+  "archive_integrity": {
+    "method": "Stream-decompressed and SHA-256-checked each original member against metadata/raw_files.csv in the separate checkout.",
+    "archives": 60,
+    "members_checked": 3366,
+    "uncompressed_bytes": 47435543768,
+    "member_index_sha256": "0eb41b10470249ec2e8c54f0653ee87b65ae9464eb10dea17a043073ff42121e"
+  }
+}

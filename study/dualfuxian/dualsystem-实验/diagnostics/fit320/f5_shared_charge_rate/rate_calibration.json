@@ -1,0 +1,58 @@
+{
+  "input": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\fleet_v5.json",
+  "input_sha256": "6ab29e5a59eeb4f4fd4394b55038c43fdf615d5d95bc8ba0faf11530932d1554",
+  "candidate_sha256": "885d5cfc250edb9692d1ce33f724004606388d1e1c9d03d9bcac74ab36c4ff2e",
+  "calibration_manifest_paths": {
+    "full": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_deferred_window\\runs\\full\\attempt_1\\results\\20261124_151353_823576\\run_manifest.json",
+    "rule": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_deferred_window\\runs\\rule\\attempt_1\\results\\20261124_151353_853836\\run_manifest.json",
+    "mnl": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_deferred_window\\runs\\mnl\\attempt_1\\results\\20261124_151837_152537\\run_manifest.json"
+  },
+  "reference": "https://doi.org/10.3390/su16114842",
+  "reference_table": 8,
+  "objective": "Mean maximum binned CDF gap across the three training policy runs. Fixed observed arrival and departure charge, retaining any observed charging-session overhead. Upper duration screen is included as a fourth simulated category with observed mass zero.",
+  "period": "First-workday starts followed until common cutoff",
+  "selection": "Shared rate across policies. Exact same vehicles, travel and initial SoC.",
+  "projection_not_closed_loop": true,
+  "rate_per_hour_before": 0.5929786861313869,
+  "rate_per_hour_after": 0.667,
+  "operating_vehicle_count": 157,
+  "new_power_range_kw": [
+    24.302,
+    49.935
+  ],
+  "projected_by_policy": {
+    "full": {
+      "sessions": 48,
+      "before_cdf_gap_pp": 13.54305432789876,
+      "after_cdf_gap_pp": 3.123612338767903,
+      "after_counts": [
+        3,
+        39,
+        6,
+        0
+      ]
+    },
+    "rule": {
+      "sessions": 47,
+      "before_cdf_gap_pp": 4.790429556763717,
+      "after_cdf_gap_pp": 11.368293189831736,
+      "after_counts": [
+        1,
+        44,
+        2,
+        0
+      ]
+    },
+    "mnl": {
+      "sessions": 38,
+      "before_cdf_gap_pp": 29.11322976649526,
+      "after_cdf_gap_pp": 10.692177134916303,
+      "after_counts": [
+        3,
+        25,
+        10,
+        0
+      ]
+    }
+  }
+}

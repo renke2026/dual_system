@@ -1,0 +1,46 @@
+{
+  "table3a": {
+    "Major intersections": 37,
+    "Charging access nodes": 10,
+    "Directed road segments": 150,
+    "Buses": 33,
+    "Branches": 32,
+    "Base apparent power": 1.0,
+    "Nominal voltage": 35.0,
+    "Fast charging stations": 10,
+    "Slow charging stations": 130,
+    "Charging ports per station": 10,
+    "Fast charging power limit per EV": 120.0,
+    "Slow charging power limit per EV": 7.0,
+    "Weekday simulation window": "00:00–24:00",
+    "Traffic simulation step": 1.0,
+    "Distribution network update interval": 1
+  },
+  "table3b": [
+    {
+      "role": "COMMUTER",
+      "total": 9564,
+      "CONVENTIONAL": 8128,
+      "EV": 954,
+      "OTHER_NEV": 482
+    },
+    {
+      "role": "GIG_WORKER",
+      "total": 200,
+      "CONVENTIONAL": 24,
+      "EV": 157,
+      "OTHER_NEV": 19
+    },
+    {
+      "role": "Total",
+      "total": 9764,
+      "CONVENTIONAL": 8152,
+      "EV": 1111,
+      "OTHER_NEV": 501
+    }
+  ],
+  "assignment": {
+    "pure_rule": 791,
+    "full": 320
+  }
+}

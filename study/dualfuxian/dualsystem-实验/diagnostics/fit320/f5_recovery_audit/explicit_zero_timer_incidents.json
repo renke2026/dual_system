@@ -1,0 +1,212 @@
+[
+  {
+    "vehicle": "agent_fleet_COMMUTER_00680",
+    "first_decision": "2025-05-20T07:31:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge25_24"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00264",
+    "first_decision": "2025-05-20T08:32:00",
+    "second_action": "CONTINUE_CHARGING",
+    "station": "edge35_17"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00113",
+    "first_decision": "2025-05-20T09:38:00",
+    "second_action": "CONTINUE_CHARGING",
+    "station": "edge14_17"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00542",
+    "first_decision": "2025-05-20T10:09:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge35_33"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00165",
+    "first_decision": "2025-05-20T10:08:00",
+    "second_action": "CONTINUE_CHARGING",
+    "station": "edge14_15"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00202",
+    "first_decision": "2025-05-20T10:08:00",
+    "second_action": "CONTINUE_CHARGING",
+    "station": "edge14_15"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00419",
+    "first_decision": "2025-05-20T10:28:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge14_13"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00884",
+    "first_decision": "2025-05-20T10:32:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge35_12"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00395",
+    "first_decision": "2025-05-20T10:38:00",
+    "second_action": "CONTINUE_CHARGING",
+    "station": "edge6_7"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00195",
+    "first_decision": "2025-05-20T11:20:00",
+    "second_action": "CONTINUE_CHARGING",
+    "station": "edge14_15"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00348",
+    "first_decision": "2025-05-20T11:40:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge9_36"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00932",
+    "first_decision": "2025-05-20T11:43:00",
+    "second_action": "CONTINUE_CHARGING",
+    "station": "edge35_33"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00334",
+    "first_decision": "2025-05-20T12:43:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge17_12"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00479",
+    "first_decision": "2025-05-20T12:48:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge35_33"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00206",
+    "first_decision": "2025-05-20T13:18:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge14_15"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00542",
+    "first_decision": "2025-05-20T13:05:00",
+    "second_action": "CONTINUE_CHARGING",
+    "station": "edge35_33"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00884",
+    "first_decision": "2025-05-20T13:22:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge35_12"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00723",
+    "first_decision": "2025-05-20T13:36:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge6_7"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00395",
+    "first_decision": "2025-05-20T13:37:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge6_7"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00874",
+    "first_decision": "2025-05-20T13:44:00",
+    "second_action": "CONTINUE_CHARGING",
+    "station": "edge25_24"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00684",
+    "first_decision": "2025-05-20T14:14:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge31_16"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00679",
+    "first_decision": "2025-05-20T14:56:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge31_32"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00952",
+    "first_decision": "2025-05-20T15:10:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge17_35"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00485",
+    "first_decision": "2025-05-20T15:11:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge35_17"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00801",
+    "first_decision": "2025-05-20T15:30:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge22_23"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00259",
+    "first_decision": "2025-05-20T15:32:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge25_29"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00422",
+    "first_decision": "2025-05-20T14:09:00",
+    "second_action": "ERROR",
+    "station": "edge22_21"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00045",
+    "first_decision": "2025-05-20T15:58:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge9_31"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00120",
+    "first_decision": "2025-05-20T16:45:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge14_13"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00758",
+    "first_decision": "2025-05-20T16:46:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge14_15"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00851",
+    "first_decision": "2025-05-20T16:57:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge25_26"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00417",
+    "first_decision": "2025-05-20T17:01:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge35_33"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00314",
+    "first_decision": "2025-05-20T17:10:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge25_20"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00597",
+    "first_decision": "2025-05-20T17:13:00",
+    "second_action": "UNPLUG_AND_LEAVE",
+    "station": "edge22_21"
+  },
+  {
+    "vehicle": "agent_fleet_COMMUTER_00497",
+    "first_decision": "2025-05-20T17:08:00",
+    "second_action": "CONTINUE_CHARGING",
+    "station": "edge22_21"
+  }
+]

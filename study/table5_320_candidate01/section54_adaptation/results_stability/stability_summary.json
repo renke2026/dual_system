@@ -1,0 +1,362 @@
+{
+  "scope": "single seed 42, one repeated workday, 320 policy vehicles; 169 with metered energy before either nightly treatment",
+  "time": "days 2–4 versus 8–10 for adjacent-day transitions; four-day charging schedules on days 1–4 and 7–10",
+  "measures": "Hourly energy change and windows were registered before the simulations. The nonempty repeated-hour and reflection-update summaries were added retrospectively.",
+  "protocol_sha256": "e41566a9572c5f289f53fbc52fedb76c31dc36e2250a06b41d590ceabbfea51e",
+  "source_manifests": {
+    "full": {
+      "path": "D:\\dual-system1120\\table5_320_candidate01\\section54_adaptation\\runs_scheduled\\full\\attempt_2\\results\\20261127_230716_051675\\run_manifest.json",
+      "sha256": "e733fe866411e5f8d3c450b7a4c622a903d2b62f762bafa11a28d6a70c116bf0",
+      "wall_seconds": 10523.797271399992,
+      "local_replies": 4980,
+      "shared_replies": 0,
+      "outcomes_of_raw_validation": {
+        "invalid_schema": 26
+      },
+      "solver_steps": 14400
+    },
+    "daily_reset": {
+      "path": "D:\\dual-system1120\\table5_320_candidate01\\section54_adaptation\\runs_scheduled\\daily_reset\\attempt_2\\results\\20261128_020314_262100\\run_manifest.json",
+      "sha256": "9f4814437f98a0cc8f6654be680bebc63665bf1503bea87149b5132a996be8ac",
+      "wall_seconds": 7830.999108099961,
+      "local_replies": 1521,
+      "shared_replies": 170,
+      "outcomes_of_raw_validation": {
+        "invalid_schema": 6
+      },
+      "solver_steps": 14400
+    }
+  },
+  "full": {
+    "early": {
+      "all_energy_change": 0.19511329571759253,
+      "active_energy_change": 0.36936897326320395,
+      "repeated_nonempty": 104,
+      "entirely_inactive_in_block": 0,
+      "drivers_with_preference_update": 253,
+      "anxiety_proposed": 0.007916666666666667,
+      "anxiety_applied": 0.00688541666666667,
+      "anxiety_fully_clipped": 10,
+      "price_sensitivity_proposed": 0.019635416666666666,
+      "price_sensitivity_applied": 0.01935416666666668,
+      "price_sensitivity_fully_clipped": 11
+    },
+    "late": {
+      "all_energy_change": 0.18476825086805548,
+      "active_energy_change": 0.34966624205566493,
+      "repeated_nonempty": 106,
+      "entirely_inactive_in_block": 0,
+      "drivers_with_preference_update": 212,
+      "anxiety_proposed": 0.006197916666666667,
+      "anxiety_applied": 0.0017916666666666662,
+      "anxiety_fully_clipped": 81,
+      "price_sensitivity_proposed": 0.018520833333333334,
+      "price_sensitivity_applied": 0.01781250000000001,
+      "price_sensitivity_fully_clipped": 39
+    },
+    "routines": {
+      "both_windows": 91,
+      "early_only": 13,
+      "late_only": 15,
+      "neither": 50,
+      "all_ten_nonempty": 90
+    },
+    "daily": [
+      {
+        "day": 2,
+        "anxiety_proposed": 0.01,
+        "anxiety_applied": 0.009218750000000005,
+        "anxiety_fully_clipped": 0.0,
+        "price_sensitivity_proposed": 0.02134375,
+        "price_sensitivity_applied": 0.020968750000000008,
+        "price_sensitivity_fully_clipped": 0.0,
+        "preference_changed": 0.746875,
+        "all_energy_change": 0.20009539930555548,
+        "active_energy_change": 0.3788788625904009,
+        "active_hours_changed": 43,
+        "drivers_with_preference_update": 239
+      },
+      {
+        "day": 3,
+        "anxiety_proposed": 0.007187500000000001,
+        "anxiety_applied": 0.006125000000000004,
+        "anxiety_fully_clipped": 0.0125,
+        "price_sensitivity_proposed": 0.018437500000000002,
+        "price_sensitivity_applied": 0.018156250000000016,
+        "price_sensitivity_fully_clipped": 0.01875,
+        "preference_changed": 0.646875,
+        "all_energy_change": 0.21271809895833327,
+        "active_energy_change": 0.4026653517422747,
+        "active_hours_changed": 47,
+        "drivers_with_preference_update": 207
+      },
+      {
+        "day": 4,
+        "anxiety_proposed": 0.006562500000000001,
+        "anxiety_applied": 0.005312500000000002,
+        "anxiety_fully_clipped": 0.01875,
+        "price_sensitivity_proposed": 0.019125,
+        "price_sensitivity_applied": 0.018937500000000013,
+        "price_sensitivity_fully_clipped": 0.015625,
+        "preference_changed": 0.6375,
+        "all_energy_change": 0.17252638888888888,
+        "active_energy_change": 0.32656270545693616,
+        "active_hours_changed": 36,
+        "drivers_with_preference_update": 204
+      },
+      {
+        "day": 5,
+        "anxiety_proposed": 0.00609375,
+        "anxiety_applied": 0.00425,
+        "anxiety_fully_clipped": 0.028125,
+        "price_sensitivity_proposed": 0.018156250000000002,
+        "price_sensitivity_applied": 0.017937500000000016,
+        "price_sensitivity_fully_clipped": 0.01875,
+        "preference_changed": 0.63125,
+        "all_energy_change": 0.10637131076388888,
+        "active_energy_change": 0.20129865220249835,
+        "active_hours_changed": 27,
+        "drivers_with_preference_update": 202
+      },
+      {
+        "day": 6,
+        "anxiety_proposed": 0.007656250000000001,
+        "anxiety_applied": 0.004656250000000002,
+        "anxiety_fully_clipped": 0.046875,
+        "price_sensitivity_proposed": 0.018187500000000002,
+        "price_sensitivity_applied": 0.017937500000000016,
+        "price_sensitivity_fully_clipped": 0.021875,
+        "preference_changed": 0.628125,
+        "all_energy_change": 0.14172549913194435,
+        "active_energy_change": 0.2683559746877053,
+        "active_hours_changed": 33,
+        "drivers_with_preference_update": 201
+      },
+      {
+        "day": 7,
+        "anxiety_proposed": 0.006875000000000001,
+        "anxiety_applied": 0.003187499999999998,
+        "anxiety_fully_clipped": 0.065625,
+        "price_sensitivity_proposed": 0.018281250000000002,
+        "price_sensitivity_applied": 0.017937500000000012,
+        "price_sensitivity_fully_clipped": 0.025,
+        "preference_changed": 0.615625,
+        "all_energy_change": 0.1684248697916666,
+        "active_energy_change": 0.3187965154503615,
+        "active_hours_changed": 36,
+        "drivers_with_preference_update": 197
+      },
+      {
+        "day": 8,
+        "anxiety_proposed": 0.00578125,
+        "anxiety_applied": 0.0020625000000000005,
+        "anxiety_fully_clipped": 0.071875,
+        "price_sensitivity_proposed": 0.018406250000000002,
+        "price_sensitivity_applied": 0.017843750000000012,
+        "price_sensitivity_fully_clipped": 0.03125,
+        "preference_changed": 0.575,
+        "all_energy_change": 0.22692424045138884,
+        "active_energy_change": 0.4294500739644969,
+        "active_hours_changed": 41,
+        "drivers_with_preference_update": 184
+      },
+      {
+        "day": 9,
+        "anxiety_proposed": 0.0059375,
+        "anxiety_applied": 0.0015312499999999994,
+        "anxiety_fully_clipped": 0.0875,
+        "price_sensitivity_proposed": 0.01834375,
+        "price_sensitivity_applied": 0.017468750000000012,
+        "price_sensitivity_fully_clipped": 0.04375,
+        "preference_changed": 0.578125,
+        "all_energy_change": 0.1965057942708332,
+        "active_energy_change": 0.37185301610782356,
+        "active_hours_changed": 46,
+        "drivers_with_preference_update": 185
+      },
+      {
+        "day": 10,
+        "anxiety_proposed": 0.006875000000000001,
+        "anxiety_applied": 0.0017812499999999985,
+        "anxiety_fully_clipped": 0.09375,
+        "price_sensitivity_proposed": 0.018812500000000003,
+        "price_sensitivity_applied": 0.01812500000000001,
+        "price_sensitivity_fully_clipped": 0.046875,
+        "preference_changed": 0.596875,
+        "all_energy_change": 0.13087471788194438,
+        "active_energy_change": 0.24769563609467443,
+        "active_hours_changed": 33,
+        "drivers_with_preference_update": 191
+      }
+    ]
+  },
+  "daily_reset": {
+    "early": {
+      "all_energy_change": 0.17778924334490734,
+      "active_energy_change": 0.33652787365768116,
+      "repeated_nonempty": 108,
+      "entirely_inactive_in_block": 0,
+      "drivers_with_preference_update": 0,
+      "anxiety_proposed": 0.0,
+      "anxiety_applied": 0.0,
+      "anxiety_fully_clipped": 0,
+      "price_sensitivity_proposed": 0.0,
+      "price_sensitivity_applied": 0.0,
+      "price_sensitivity_fully_clipped": 0
+    },
+    "late": {
+      "all_energy_change": 0.18853124999999996,
+      "active_energy_change": 0.3569059281174665,
+      "repeated_nonempty": 112,
+      "entirely_inactive_in_block": 0,
+      "drivers_with_preference_update": 0,
+      "anxiety_proposed": 0.0,
+      "anxiety_applied": 0.0,
+      "anxiety_fully_clipped": 0,
+      "price_sensitivity_proposed": 0.0,
+      "price_sensitivity_applied": 0.0,
+      "price_sensitivity_fully_clipped": 0
+    },
+    "routines": {
+      "both_windows": 100,
+      "early_only": 8,
+      "late_only": 12,
+      "neither": 49,
+      "all_ten_nonempty": 97
+    },
+    "daily": [
+      {
+        "day": 2,
+        "anxiety_proposed": 0.0,
+        "anxiety_applied": 0.0,
+        "anxiety_fully_clipped": 0.0,
+        "price_sensitivity_proposed": 0.0,
+        "price_sensitivity_applied": 0.0,
+        "price_sensitivity_fully_clipped": 0.0,
+        "preference_changed": 0.0,
+        "all_energy_change": 0.14265800781249993,
+        "active_energy_change": 0.2698927103879026,
+        "active_hours_changed": 40,
+        "drivers_with_preference_update": 0
+      },
+      {
+        "day": 3,
+        "anxiety_proposed": 0.0,
+        "anxiety_applied": 0.0,
+        "anxiety_fully_clipped": 0.0,
+        "price_sensitivity_proposed": 0.0,
+        "price_sensitivity_applied": 0.0,
+        "price_sensitivity_fully_clipped": 0.0,
+        "preference_changed": 0.0,
+        "all_energy_change": 0.20348381076388883,
+        "active_energy_change": 0.38518030900723194,
+        "active_hours_changed": 41,
+        "drivers_with_preference_update": 0
+      },
+      {
+        "day": 4,
+        "anxiety_proposed": 0.0,
+        "anxiety_applied": 0.0,
+        "anxiety_fully_clipped": 0.0,
+        "price_sensitivity_proposed": 0.0,
+        "price_sensitivity_applied": 0.0,
+        "price_sensitivity_fully_clipped": 0.0,
+        "preference_changed": 0.0,
+        "all_energy_change": 0.18722591145833326,
+        "active_energy_change": 0.3545106015779091,
+        "active_hours_changed": 37,
+        "drivers_with_preference_update": 0
+      },
+      {
+        "day": 5,
+        "anxiety_proposed": 0.0,
+        "anxiety_applied": 0.0,
+        "anxiety_fully_clipped": 0.0,
+        "price_sensitivity_proposed": 0.0,
+        "price_sensitivity_applied": 0.0,
+        "price_sensitivity_fully_clipped": 0.0,
+        "preference_changed": 0.0,
+        "all_energy_change": 0.16840696614583334,
+        "active_energy_change": 0.3188770956607495,
+        "active_hours_changed": 34,
+        "drivers_with_preference_update": 0
+      },
+      {
+        "day": 6,
+        "anxiety_proposed": 0.0,
+        "anxiety_applied": 0.0,
+        "anxiety_fully_clipped": 0.0,
+        "price_sensitivity_proposed": 0.0,
+        "price_sensitivity_applied": 0.0,
+        "price_sensitivity_fully_clipped": 0.0,
+        "preference_changed": 0.0,
+        "all_energy_change": 0.1584506076388889,
+        "active_energy_change": 0.2996813773833005,
+        "active_hours_changed": 34,
+        "drivers_with_preference_update": 0
+      },
+      {
+        "day": 7,
+        "anxiety_proposed": 0.0,
+        "anxiety_applied": 0.0,
+        "anxiety_fully_clipped": 0.0,
+        "price_sensitivity_proposed": 0.0,
+        "price_sensitivity_applied": 0.0,
+        "price_sensitivity_fully_clipped": 0.0,
+        "preference_changed": 0.0,
+        "all_energy_change": 0.16566848958333324,
+        "active_energy_change": 0.31346285338593016,
+        "active_hours_changed": 31,
+        "drivers_with_preference_update": 0
+      },
+      {
+        "day": 8,
+        "anxiety_proposed": 0.0,
+        "anxiety_applied": 0.0,
+        "anxiety_fully_clipped": 0.0,
+        "price_sensitivity_proposed": 0.0,
+        "price_sensitivity_applied": 0.0,
+        "price_sensitivity_fully_clipped": 0.0,
+        "preference_changed": 0.0,
+        "all_energy_change": 0.15674110243055553,
+        "active_energy_change": 0.29678788625904007,
+        "active_hours_changed": 37,
+        "drivers_with_preference_update": 0
+      },
+      {
+        "day": 9,
+        "anxiety_proposed": 0.0,
+        "anxiety_applied": 0.0,
+        "anxiety_fully_clipped": 0.0,
+        "price_sensitivity_proposed": 0.0,
+        "price_sensitivity_applied": 0.0,
+        "price_sensitivity_fully_clipped": 0.0,
+        "preference_changed": 0.0,
+        "all_energy_change": 0.18142380642361106,
+        "active_energy_change": 0.3434098865877711,
+        "active_hours_changed": 35,
+        "drivers_with_preference_update": 0
+      },
+      {
+        "day": 10,
+        "anxiety_proposed": 0.0,
+        "anxiety_applied": 0.0,
+        "anxiety_fully_clipped": 0.0,
+        "price_sensitivity_proposed": 0.0,
+        "price_sensitivity_applied": 0.0,
+        "price_sensitivity_fully_clipped": 0.0,
+        "preference_changed": 0.0,
+        "all_energy_change": 0.2274288411458333,
+        "active_energy_change": 0.4305200115055884,
+        "active_hours_changed": 40,
+        "drivers_with_preference_update": 0
+      }
+    ]
+  },
+  "paired_ten_day_routines": {
+    "both": 85,
+    "full_only": 5,
+    "reset_only": 12,
+    "neither": 67
+  }
+}

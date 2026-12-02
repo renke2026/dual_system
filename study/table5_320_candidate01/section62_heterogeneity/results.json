@@ -1,0 +1,306 @@
+{
+  "workday": {
+    "seed": 42,
+    "workdays": 1,
+    "selected_vehicles": 320,
+    "by_role": [
+      {
+        "policy": "dual",
+        "role": "COMMUTER",
+        "vehicles": 163,
+        "any_charge": 70,
+        "any_fast": 8,
+        "mean_charge_pct": 3.478186775732788,
+        "observed_mean_charge_pct": 9.28292017802238
+      },
+      {
+        "policy": "dual",
+        "role": "GIG_WORKER",
+        "vehicles": 157,
+        "any_charge": 100,
+        "any_fast": 54,
+        "mean_charge_pct": 6.388888888888889,
+        "observed_mean_charge_pct": 15.430002012882442
+      },
+      {
+        "policy": "sc_mnl",
+        "role": "COMMUTER",
+        "vehicles": 163,
+        "any_charge": 70,
+        "any_fast": 7,
+        "mean_charge_pct": 3.1714383094751195,
+        "observed_mean_charge_pct": 9.28292017802238
+      },
+      {
+        "policy": "sc_mnl",
+        "role": "GIG_WORKER",
+        "vehicles": 157,
+        "any_charge": 98,
+        "any_fast": 46,
+        "mean_charge_pct": 6.9156935598018405,
+        "observed_mean_charge_pct": 15.430002012882442
+      }
+    ],
+    "by_assigned_profile": [
+      {
+        "role_type": "COMMUTER",
+        "price_trait": "INSENSITIVE",
+        "anxiety_trait": "ANXIOUS",
+        "vehicles": 41,
+        "any_fast": 2,
+        "any_charge": 23
+      },
+      {
+        "role_type": "COMMUTER",
+        "price_trait": "INSENSITIVE",
+        "anxiety_trait": "CALM",
+        "vehicles": 41,
+        "any_fast": 2,
+        "any_charge": 19
+      },
+      {
+        "role_type": "COMMUTER",
+        "price_trait": "SENSITIVE",
+        "anxiety_trait": "ANXIOUS",
+        "vehicles": 41,
+        "any_fast": 4,
+        "any_charge": 18
+      },
+      {
+        "role_type": "COMMUTER",
+        "price_trait": "SENSITIVE",
+        "anxiety_trait": "CALM",
+        "vehicles": 40,
+        "any_fast": 0,
+        "any_charge": 10
+      },
+      {
+        "role_type": "GIG_WORKER",
+        "price_trait": "INSENSITIVE",
+        "anxiety_trait": "ANXIOUS",
+        "vehicles": 39,
+        "any_fast": 15,
+        "any_charge": 25
+      },
+      {
+        "role_type": "GIG_WORKER",
+        "price_trait": "INSENSITIVE",
+        "anxiety_trait": "CALM",
+        "vehicles": 40,
+        "any_fast": 14,
+        "any_charge": 26
+      },
+      {
+        "role_type": "GIG_WORKER",
+        "price_trait": "SENSITIVE",
+        "anxiety_trait": "ANXIOUS",
+        "vehicles": 38,
+        "any_fast": 13,
+        "any_charge": 26
+      },
+      {
+        "role_type": "GIG_WORKER",
+        "price_trait": "SENSITIVE",
+        "anxiety_trait": "CALM",
+        "vehicles": 40,
+        "any_fast": 12,
+        "any_charge": 23
+      }
+    ],
+    "paired_fast_charge_vehicles": {
+      "dual_1_sc_mnl_1": 52,
+      "dual_1_sc_mnl_0": 10,
+      "dual_0_sc_mnl_1": 1,
+      "dual_0_sc_mnl_0": 257
+    },
+    "manifests": {
+      "dual": "de8df4967f8a40f10fe96e0b031ac126eacbb8bcb3fa4fe26fa52dbe72f4c8e6",
+      "sc_mnl": "cd0dbc6d7fc81d4f819fea7bec593845ab96120d459f864e68d0b0cc5a2c3e11"
+    },
+    "external_source": "https://zenodo.org/records/13852045 (Zhan et al., Fig. 2a, pooled workdays)",
+    "source_sha256": "034d4647fef7d429e9b001fae585d408c97e82b14541e39e33dac492fa0ba5b1",
+    "metadata": "Unweighted assigned cohort. Charging status is positive metered kW. Full simulation day includes energy delivered to sessions already connected or still open at the day boundary. The published 96 unique quarter-hour shares are equally weighted; the duplicate midnight row is omitted."
+  },
+  "replay": {
+    "decisions": 169,
+    "native_actions_verified": 169,
+    "decision_vehicles": 89,
+    "requests": 660,
+    "discretionary": 132,
+    "discretionary_vehicles": 85,
+    "states": {
+      "IDLE": 45,
+      "DRIVING": 43,
+      "CHARGING": 44
+    },
+    "by_state": {
+      "seek_charge": {
+        "n": 88,
+        "drivers": 69,
+        "complete_four": 88,
+        "valid_action_changed": 70,
+        "complete_changed": 70,
+        "changed_drivers": 58,
+        "repeat_both_valid": 88,
+        "repeat_action_different": 26,
+        "repeat_disposition_different": 26,
+        "repeat_positive_to_negative": 12,
+        "repeat_negative_to_positive": 14,
+        "validated_positive": {
+          "SENSITIVE_ANXIOUS": 43,
+          "SENSITIVE_CALM": 24,
+          "INSENSITIVE_ANXIOUS": 55,
+          "INSENSITIVE_CALM": 36
+        },
+        "errors": {
+          "SENSITIVE_ANXIOUS": 0,
+          "SENSITIVE_CALM": 0,
+          "INSENSITIVE_ANXIOUS": 0,
+          "INSENSITIVE_CALM": 0
+        },
+        "contrasts": {
+          "anxiety": {
+            "pp": 21.59090909090909,
+            "cluster95": [
+              11.585365853658537,
+              31.11255411255409
+            ],
+            "equal_driver_weight_pp": 20.77294685990338,
+            "repeated_cell_substitution_pp": 22.727272727272727,
+            "complete_case_pp": 21.59090909090909,
+            "invalid_bounds_pp": [
+              21.59090909090909,
+              21.59090909090909
+            ]
+          },
+          "price": {
+            "pp": -13.636363636363635,
+            "cluster95": [
+              -23.214285714285715,
+              -4.347155126140643
+            ],
+            "equal_driver_weight_pp": -14.613526570048307,
+            "repeated_cell_substitution_pp": -10.227272727272728,
+            "complete_case_pp": -13.636363636363635,
+            "invalid_bounds_pp": [
+              -13.636363636363635,
+              -13.636363636363635
+            ]
+          }
+        }
+      },
+      "stay_charging": {
+        "n": 44,
+        "drivers": 32,
+        "complete_four": 41,
+        "valid_action_changed": 22,
+        "complete_changed": 21,
+        "changed_drivers": 19,
+        "repeat_both_valid": 44,
+        "repeat_action_different": 18,
+        "repeat_disposition_different": 18,
+        "repeat_positive_to_negative": 9,
+        "repeat_negative_to_positive": 9,
+        "validated_positive": {
+          "SENSITIVE_ANXIOUS": 7,
+          "SENSITIVE_CALM": 8,
+          "INSENSITIVE_ANXIOUS": 15,
+          "INSENSITIVE_CALM": 4
+        },
+        "errors": {
+          "SENSITIVE_ANXIOUS": 0,
+          "SENSITIVE_CALM": 2,
+          "INSENSITIVE_ANXIOUS": 1,
+          "INSENSITIVE_CALM": 0
+        },
+        "contrasts": {
+          "anxiety": {
+            "pp": 11.363636363636363,
+            "cluster95": [
+              2.4390243902439024,
+              20.588235294117645
+            ],
+            "equal_driver_weight_pp": 10.677083333333332,
+            "repeated_cell_substitution_pp": 11.363636363636363,
+            "complete_case_pp": 10.975609756097562,
+            "invalid_bounds_pp": [
+              9.090909090909092,
+              12.5
+            ]
+          },
+          "price": {
+            "pp": -4.545454545454546,
+            "cluster95": [
+              -17.073170731707318,
+              6.8181818181818175
+            ],
+            "equal_driver_weight_pp": -8.333333333333334,
+            "repeated_cell_substitution_pp": -4.545454545454546,
+            "complete_case_pp": -6.097560975609756,
+            "invalid_bounds_pp": [
+              -5.681818181818182,
+              -2.272727272727273
+            ]
+          }
+        }
+      }
+    },
+    "overall": {
+      "n": 132,
+      "drivers": 85,
+      "complete_four": 129,
+      "valid_action_changed": 92,
+      "complete_changed": 91,
+      "changed_drivers": 69,
+      "repeat_both_valid": 132,
+      "repeat_action_different": 44,
+      "repeat_disposition_different": 44,
+      "repeat_positive_to_negative": 21,
+      "repeat_negative_to_positive": 23,
+      "validated_positive": {
+        "SENSITIVE_ANXIOUS": 50,
+        "SENSITIVE_CALM": 32,
+        "INSENSITIVE_ANXIOUS": 70,
+        "INSENSITIVE_CALM": 40
+      },
+      "errors": {
+        "SENSITIVE_ANXIOUS": 0,
+        "SENSITIVE_CALM": 2,
+        "INSENSITIVE_ANXIOUS": 1,
+        "INSENSITIVE_CALM": 0
+      },
+      "contrasts": {
+        "anxiety": {
+          "pp": 18.181818181818183,
+          "cluster95": [
+            10.713724168912847,
+            25.694444444444443
+          ],
+          "equal_driver_weight_pp": 16.745098039215687,
+          "repeated_cell_substitution_pp": 18.939393939393938,
+          "complete_case_pp": 18.217054263565892,
+          "invalid_bounds_pp": [
+            17.424242424242426,
+            18.560606060606062
+          ]
+        },
+        "price": {
+          "pp": -10.606060606060606,
+          "cluster95": [
+            -18.6046511627907,
+            -3.515625
+          ],
+          "equal_driver_weight_pp": -14.117647058823529,
+          "repeated_cell_substitution_pp": -8.333333333333332,
+          "complete_case_pp": -11.24031007751938,
+          "invalid_bounds_pp": [
+            -10.984848484848484,
+            -9.848484848484848
+          ]
+        }
+      }
+    },
+    "bootstrap_draws": 10000,
+    "detail": "Validated primary action only. Target = go to a charger when parked/driving, or continue when already charging. All opportunities denominators include rejected replies; rejections are recorded separately. A switch counts two distinct valid actions, never rejection vs an action. The bootstrap samples drivers with all their opportunities within each decision family, conditional on this day."
+  }
+}

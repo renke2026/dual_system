@@ -1,0 +1,29 @@
+{
+  "model": "Qwen2.5-7B-Instruct",
+  "source": "D:\\llm_model_qwen2.5",
+  "precision": "Q4_K_M",
+  "gguf": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\.cache\\local_models\\Qwen2.5-7B-Instruct.Q4_K_M.gguf",
+  "gguf_size": 4683074144,
+  "gguf_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+  "runtime_tag": "b12556",
+  "downloads": [
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12556/llama-b12556-bin-win-cuda-13.5-x64.zip",
+      "sha256": "dde6d3f922b2225574ba32fe4bad227fb4784a8a5ebabc78c69fb3da7979ae23"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12556/cudart-llama-bin-win-cuda-13.5-x64.zip",
+      "sha256": "c2bf4cc202bfbaaa7a0b75f5082457c3811326947bb216059b72839d844e9cba"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/archive/refs/tags/b12556.zip",
+      "sha256": "613ee9bdcb317ea6a7b8f0ebf75d94ec3c160340a4ae35a9c8a008f56fd40540"
+    }
+  ],
+  "conversion_method": "native_bf16_to_q4_k_m",
+  "source_metadata_sha256": {
+    "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028"
+  }
+}

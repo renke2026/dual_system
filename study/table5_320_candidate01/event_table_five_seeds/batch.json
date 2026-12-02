@@ -1,0 +1,40 @@
+{
+  "jobs_sha256": "5e837f314205b82b3b6b9faee96342ad5d09940b42b378fef01a9f774c1b045a",
+  "jobs": {
+    "event_table_seed123": {
+      "status": "completed",
+      "attempt": 1,
+      "output": "D:\\dual-system1120\\table5_320_candidate01\\event_table_five_seeds\\event_table_seed123\\attempt_1",
+      "started_at": 1795620481.8894136,
+      "pid": 11064,
+      "exit_code": 0,
+      "finished_at": 1795638140.5572407
+    },
+    "event_table_seed456": {
+      "status": "completed",
+      "attempt": 1,
+      "output": "D:\\dual-system1120\\table5_320_candidate01\\event_table_five_seeds\\event_table_seed456\\attempt_1",
+      "started_at": 1795638140.5582457,
+      "pid": 19604,
+      "exit_code": 0,
+      "finished_at": 1795653415.4739275
+    },
+    "event_table_seed789": {
+      "status": "completed",
+      "attempt": 1,
+      "output": "D:\\dual-system1120\\table5_320_candidate01\\event_table_five_seeds\\event_table_seed789\\attempt_1",
+      "started_at": 1795653415.4739275,
+      "pid": 40084,
+      "exit_code": 0,
+      "finished_at": 1795669020.340921
+    },
+    "event_table_seed1024": {
+      "status": "pending",
+      "attempt": 1
+    }
+  },
+  "coordinator_pid": null,
+  "api_budget": 4,
+  "effective_api_budget": 4,
+  "precision": "Q4_K_M"
+}

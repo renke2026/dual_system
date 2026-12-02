@@ -1,0 +1,113 @@
+{
+  "models": {
+    "Qwen2.5-7B-Instruct": {
+      "filename": "Qwen2.5-7B-Instruct.Q4_K_M.gguf",
+      "bytes": 4683074144,
+      "sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "repository": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "build": {
+        "source_base_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/resolve/a09a35458c702b33eeacc393d103063234e8bc28/",
+        "checkpoint": {
+          "README.md": {
+            "bytes": 6240,
+            "sha256": "f366f33bbf6bcadbb7d87f0a21a7b65584a56b8d58b0743c77c88bee625b93a6"
+          },
+          "config.json": {
+            "bytes": 663,
+            "sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c"
+          },
+          "generation_config.json": {
+            "bytes": 243,
+            "sha256": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f"
+          },
+          "merges.txt": {
+            "bytes": 1671839,
+            "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+          },
+          "model-00001-of-00004.safetensors": {
+            "bytes": 3945441440,
+            "sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7"
+          },
+          "model-00002-of-00004.safetensors": {
+            "bytes": 3864726352,
+            "sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185"
+          },
+          "model-00003-of-00004.safetensors": {
+            "bytes": 3864726424,
+            "sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5"
+          },
+          "model-00004-of-00004.safetensors": {
+            "bytes": 3556377672,
+            "sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd"
+          },
+          "model.safetensors.index.json": {
+            "bytes": 27752,
+            "sha256": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028"
+          },
+          "tokenizer.json": {
+            "bytes": 7031645,
+            "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+          },
+          "tokenizer_config.json": {
+            "bytes": 7305,
+            "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+          },
+          "vocab.json": {
+            "bytes": 2776833,
+            "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+          }
+        },
+        "llama_cpp_tag": "b12556",
+        "converter_source": {
+          "url": "https://codeload.github.com/ggml-org/llama.cpp/zip/refs/tags/b12556",
+          "filename": "b12556.zip",
+          "bytes": 41418441,
+          "sha256": "613ee9bdcb317ea6a7b8f0ebf75d94ec3c160340a4ae35a9c8a008f56fd40540"
+        },
+        "converter_extra": {
+          "url": "https://files.pythonhosted.org/packages/32/b8/f709977f5fda195ae1ea24f24e7c581163b6f142b1005bc3d0bbfe4d7082/sentencepiece-0.2.1-cp311-cp311-win_amd64.whl",
+          "filename": "sentencepiece-0.2.1-cp311-cp311-win_amd64.whl",
+          "bytes": 1054617,
+          "sha256": "82d9ead6591015f009cb1be1cb1c015d5e6f04046dbb8c9588b931e869a29728"
+        },
+        "source_directory_name": "llm_model_qwen2.5",
+        "model_name": "Qwen2.5-7B-Instruct",
+        "outtype": "bf16",
+        "intermediate": {
+          "bytes": 15237853792,
+          "sha256": "2a13431589462c96e6e6c6ca0c43ecec9fa1d3d77eb5f73aa88d216e90492805"
+        },
+        "quantization": "Q4_K_M",
+        "threads": 8,
+        "quantizer_files": [
+          "llama-quantize.exe",
+          "llama-quantize-impl.dll",
+          "llama-common.dll",
+          "llama.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "ggml-cpu-x64.dll",
+          "libomp.dll",
+          "mtmd.dll"
+        ]
+      }
+    },
+    "Qwen2.5-3B-Instruct": {
+      "filename": "Qwen2.5-3B-Instruct.Q4_K_M.gguf",
+      "bytes": 2104932768,
+      "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+      "repository": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf"
+    },
+    "Llama-3.1-8B-Instruct": {
+      "filename": "Llama-3.1-8B-Instruct.Q4_K_M.gguf",
+      "bytes": 4920739232,
+      "sha256": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c",
+      "repository": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+      "revision": "bf5b95e96dac0462e2a09145ec66cae9a3f12067",
+      "url": "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/resolve/bf5b95e96dac0462e2a09145ec66cae9a3f12067/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf"
+    }
+  }
+}

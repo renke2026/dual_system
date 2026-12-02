@@ -1,0 +1,28 @@
+{
+  "original_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\event320\\event\\attempt_1\\results\\20261124_012308_350944\\run_manifest.json",
+  "replay_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\event320_contexts\\context_replay\\results\\20261124_045317_676738\\run_manifest.json",
+  "replay_status": "failed_or_interrupted",
+  "reused_replies": 2081,
+  "new_local_calls": 0,
+  "alignment_through_before": "10:10",
+  "grid_intervals": {
+    "first_difference": null,
+    "matched_rows": 609
+  },
+  "agent_trajectories": {
+    "first_difference": null,
+    "matched_rows": 676599
+  },
+  "network_traffic": {
+    "first_difference": null,
+    "matched_rows": 609
+  },
+  "api_reply_prefix": {
+    "first_different_row": null,
+    "match": 2081
+  },
+  "memory_identity_prefix": {
+    "first_different_row": null,
+    "match": 1288
+  }
+}

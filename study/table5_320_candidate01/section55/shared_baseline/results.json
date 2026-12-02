@@ -1,0 +1,856 @@
+{
+  "seeds": [
+    42,
+    123,
+    456,
+    789
+  ],
+  "reference_tariff_cny_per_kwh": 0.6706,
+  "summary": {
+    "all": {
+      "n_vehicles": 320,
+      "metrics": {
+        "completion_pct": {
+          "full": {
+            "mean": 100.0,
+            "sample_sd": 0.0,
+            "min": 100.0,
+            "max": 100.0
+          },
+          "sc_mnl": {
+            "mean": 100.0,
+            "sample_sd": 0.0,
+            "min": 100.0,
+            "max": 100.0
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 0.0,
+            "sample_sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "on_time_pct": {
+          "full": {
+            "mean": 97.73399014778325,
+            "sample_sd": 0.2413290386978494,
+            "min": 97.4384236453202,
+            "max": 98.0295566502463
+          },
+          "sc_mnl": {
+            "mean": 97.58620689655173,
+            "sample_sd": 0.12719157130401745,
+            "min": 97.4384236453202,
+            "max": 97.73399014778325
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 0.14778325123152314,
+            "sample_sd": 0.12719157130402298,
+            "min": 0.0,
+            "max": 0.2955665024630605
+          }
+        },
+        "late_minutes_per_completed_trip": {
+          "full": {
+            "mean": 1.0622988505747126,
+            "sample_sd": 0.2510278495811361,
+            "min": 0.8124137931034483,
+            "max": 1.3574220032840723
+          },
+          "sc_mnl": {
+            "mean": 1.236834975369458,
+            "sample_sd": 0.13436993634458955,
+            "min": 1.1019540229885056,
+            "max": 1.391559934318555
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": -0.17453612479474542,
+            "sample_sd": 0.32286357814459293,
+            "min": -0.5791461412151067,
+            "max": 0.20743842364532017
+          }
+        },
+        "metered_kwh_per_car": {
+          "full": {
+            "mean": 10.999312499999998,
+            "sample_sd": 0.10840928727608319,
+            "min": 10.91003125,
+            "max": 11.142624999999999
+          },
+          "sc_mnl": {
+            "mean": 10.542851562500001,
+            "sample_sd": 0.17198472326287348,
+            "min": 10.37590625,
+            "max": 10.78390625
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 0.4564609374999993,
+            "sample_sd": 0.17157419012805677,
+            "min": 0.2398125000000011,
+            "max": 0.639281249999998
+          }
+        },
+        "paid_cny_per_car": {
+          "full": {
+            "mean": 9.924015625,
+            "sample_sd": 0.19581745142824802,
+            "min": 9.78503125,
+            "max": 10.208
+          },
+          "sc_mnl": {
+            "mean": 9.8472890625,
+            "sample_sd": 0.24111688276767146,
+            "min": 9.52825,
+            "max": 10.100125
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 0.07672656249999976,
+            "sample_sd": 0.3555285424758103,
+            "min": -0.31509375000000084,
+            "max": 0.3846562500000008
+          }
+        },
+        "energy_adjusted_cny_per_car": {
+          "full": {
+            "mean": 8.404295783469951,
+            "sample_sd": 0.15715276152142293,
+            "min": 8.234456247422127,
+            "max": 8.607691101748753
+          },
+          "sc_mnl": {
+            "mean": 8.640195544626348,
+            "sample_sd": 0.16754954601729885,
+            "min": 8.399042618492246,
+            "max": 8.758083020215418
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": -0.23589976115639688,
+            "sample_sd": 0.26885075037024153,
+            "min": -0.5236267727932908,
+            "max": 0.0291744912882681
+          }
+        },
+        "decision_calls_per_car": {
+          "full": {
+            "mean": 0.57890625,
+            "sample_sd": 0.047212327905431666,
+            "min": 0.528125,
+            "max": 0.640625
+          },
+          "sc_mnl": {
+            "mean": 0.0,
+            "sample_sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 0.57890625,
+            "sample_sd": 0.047212327905431666,
+            "min": 0.528125,
+            "max": 0.640625
+          }
+        }
+      }
+    },
+    "reserve_sufficient": {
+      "n_vehicles": 232,
+      "metrics": {
+        "completion_pct": {
+          "full": {
+            "mean": 100.0,
+            "sample_sd": 0.0,
+            "min": 100.0,
+            "max": 100.0
+          },
+          "sc_mnl": {
+            "mean": 100.0,
+            "sample_sd": 0.0,
+            "min": 100.0,
+            "max": 100.0
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 0.0,
+            "sample_sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "on_time_pct": {
+          "full": {
+            "mean": 96.95723684210526,
+            "sample_sd": 0.16447368421052744,
+            "min": 96.875,
+            "max": 97.20394736842105
+          },
+          "sc_mnl": {
+            "mean": 97.32730263157895,
+            "sample_sd": 0.15747156377571397,
+            "min": 97.20394736842105,
+            "max": 97.53289473684211
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": -0.37006578947368496,
+            "sample_sd": 0.08223684210526017,
+            "min": -0.4934210526315752,
+            "max": -0.3289473684210549
+          }
+        },
+        "late_minutes_per_completed_trip": {
+          "full": {
+            "mean": 1.5561746162280703,
+            "sample_sd": 0.31781301205976775,
+            "min": 1.1623903508771931,
+            "max": 1.9077302631578947
+          },
+          "sc_mnl": {
+            "mean": 1.7199424342105263,
+            "sample_sd": 0.1949164652087209,
+            "min": 1.5359649122807018,
+            "max": 1.9019188596491228
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": -0.1637678179824561,
+            "sample_sd": 0.39121663309909804,
+            "min": -0.7395285087719297,
+            "max": 0.11798245614035086
+          }
+        },
+        "metered_kwh_per_car": {
+          "full": {
+            "mean": 4.630549568965517,
+            "sample_sd": 0.18295590351921037,
+            "min": 4.402327586206897,
+            "max": 4.805387931034482
+          },
+          "sc_mnl": {
+            "mean": 4.136185344827586,
+            "sample_sd": 0.11761309344331689,
+            "min": 4.016939655172414,
+            "max": 4.297198275862069
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 0.4943642241379309,
+            "sample_sd": 0.20705333910514825,
+            "min": 0.3025431034482766,
+            "max": 0.7884482758620681
+          }
+        },
+        "paid_cny_per_car": {
+          "full": {
+            "mean": 3.996023706896552,
+            "sample_sd": 0.2102825461750737,
+            "min": 3.7750431034482763,
+            "max": 4.241724137931035
+          },
+          "sc_mnl": {
+            "mean": 3.698706896551724,
+            "sample_sd": 0.21324188824733703,
+            "min": 3.549094827586207,
+            "max": 4.013836206896552
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 0.2973168103448277,
+            "sample_sd": 0.17403437150195458,
+            "min": 0.13642241379310382,
+            "max": 0.5421551724137927
+          }
+        },
+        "energy_adjusted_cny_per_car": {
+          "full": {
+            "mean": 5.013167229023516,
+            "sample_sd": 0.11765085083481405,
+            "min": 4.92918844161814,
+            "max": 5.185768152939182
+          },
+          "sc_mnl": {
+            "mean": 5.044302340381025,
+            "sample_sd": 0.1438862348444496,
+            "min": 4.942042672848581,
+            "max": 5.255473974093875
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": -0.03113511135750935,
+            "sample_sd": 0.04380406963389533,
+            "min": -0.06970582115469348,
+            "max": 0.022187695522977613
+          }
+        },
+        "decision_calls_per_car": {
+          "full": {
+            "mean": 0.3286637931034483,
+            "sample_sd": 0.02618926168614681,
+            "min": 0.30603448275862066,
+            "max": 0.36637931034482757
+          },
+          "sc_mnl": {
+            "mean": 0.0,
+            "sample_sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 0.3286637931034483,
+            "sample_sd": 0.02618926168614681,
+            "min": 0.30603448275862066,
+            "max": 0.36637931034482757
+          }
+        }
+      }
+    },
+    "reserve_shortfall": {
+      "n_vehicles": 88,
+      "metrics": {
+        "completion_pct": {
+          "full": {
+            "mean": 100.0,
+            "sample_sd": 0.0,
+            "min": 100.0,
+            "max": 100.0
+          },
+          "sc_mnl": {
+            "mean": 100.0,
+            "sample_sd": 0.0,
+            "min": 100.0,
+            "max": 100.0
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 0.0,
+            "sample_sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "on_time_pct": {
+          "full": {
+            "mean": 98.8943488943489,
+            "sample_sd": 0.42556530898498074,
+            "min": 98.28009828009829,
+            "max": 99.26289926289927
+          },
+          "sc_mnl": {
+            "mean": 97.97297297297297,
+            "sample_sd": 0.2352400756158109,
+            "min": 97.78869778869779,
+            "max": 98.28009828009829
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 0.9213759213759225,
+            "sample_sd": 0.3685503685503677,
+            "min": 0.4914004914004977,
+            "max": 1.22850122850123
+          }
+        },
+        "late_minutes_per_completed_trip": {
+          "full": {
+            "mean": 0.324518837018837,
+            "sample_sd": 0.3764875966155853,
+            "min": 0.05245700245700246,
+            "max": 0.8671580671580671
+          },
+          "sc_mnl": {
+            "mean": 0.5151412776412776,
+            "sample_sd": 0.08352321022306881,
+            "min": 0.45171990171990173,
+            "max": 0.6291564291564292
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": -0.19062244062244063,
+            "sample_sd": 0.3553717616172346,
+            "min": -0.4011466011466011,
+            "max": 0.34107289107289107
+          }
+        },
+        "metered_kwh_per_car": {
+          "full": {
+            "mean": 27.7896875,
+            "sample_sd": 0.49817236891579136,
+            "min": 27.043522727272727,
+            "max": 28.066704545454545
+          },
+          "sc_mnl": {
+            "mean": 27.43315340909091,
+            "sample_sd": 0.6862812536789648,
+            "min": 26.865,
+            "max": 28.323863636363637
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 0.3565340909090917,
+            "sample_sd": 0.9140039141769883,
+            "min": -0.5781818181818181,
+            "max": 1.1446590909090908
+          }
+        },
+        "paid_cny_per_car": {
+          "full": {
+            "mean": 25.552357954545453,
+            "sample_sd": 0.5477964197441454,
+            "min": 24.86409090909091,
+            "max": 26.044886363636362
+          },
+          "sc_mnl": {
+            "mean": 26.0571875,
+            "sample_sd": 1.1256488386616714,
+            "min": 25.05545454545455,
+            "max": 27.254545454545454
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": -0.5048295454545473,
+            "sample_sd": 1.6167954418728665,
+            "min": -1.9153409090909115,
+            "max": 0.9894318181818136
+          }
+        },
+        "energy_adjusted_cny_per_car": {
+          "full": {
+            "mean": 17.344543790646913,
+            "sample_sd": 0.32840985886441015,
+            "min": 16.94834409908718,
+            "max": 17.629124330428535
+          },
+          "sc_mnl": {
+            "mean": 18.120277628545836,
+            "sample_sd": 0.7621396988119419,
+            "min": 17.324304094367076,
+            "max": 18.818553026909807
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": -0.7757338378989207,
+            "sample_sd": 1.0781021568825635,
+            "min": -1.8702089278226275,
+            "max": 0.27525947454538624
+          }
+        },
+        "decision_calls_per_car": {
+          "full": {
+            "mean": 1.2386363636363635,
+            "sample_sd": 0.11845830129630214,
+            "min": 1.0795454545454546,
+            "max": 1.3636363636363635
+          },
+          "sc_mnl": {
+            "mean": 0.0,
+            "sample_sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "paired_delta_full_minus_sc_mnl": {
+            "mean": 1.2386363636363635,
+            "sample_sd": 0.11845830129630214,
+            "min": 1.0795454545454546,
+            "max": 1.3636363636363635
+          }
+        }
+      }
+    }
+  },
+  "runs": {
+    "42": {
+      "full": {
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed42\\attempt_1\\results\\20261124_232332_438609\\run_manifest.json",
+        "per_group": {
+          "all": {
+            "vehicles": 320,
+            "planned_trips": 1015,
+            "completed_trips": 1015,
+            "on_time_trips": 992,
+            "at_least_60_min_late": 9,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.73399014778325,
+            "late_minutes_per_completed_trip": 1.3574220032840723,
+            "metered_kwh_per_car": 10.91003125,
+            "paid_cny_per_car": 9.899249999999999,
+            "energy_adjusted_cny_per_car": 8.428217109780514,
+            "decision_calls_per_car": 0.528125
+          },
+          "reserve_sufficient": {
+            "vehicles": 232,
+            "planned_trips": 608,
+            "completed_trips": 608,
+            "on_time_trips": 589,
+            "at_least_60_min_late": 7,
+            "completion_pct": 100.0,
+            "on_time_pct": 96.875,
+            "late_minutes_per_completed_trip": 1.685608552631579,
+            "metered_kwh_per_car": 4.402327586206897,
+            "paid_cny_per_car": 3.7750431034482763,
+            "energy_adjusted_cny_per_car": 4.949430521833912,
+            "decision_calls_per_car": 0.31896551724137934
+          },
+          "reserve_shortfall": {
+            "vehicles": 88,
+            "planned_trips": 407,
+            "completed_trips": 407,
+            "on_time_trips": 403,
+            "at_least_60_min_late": 2,
+            "completion_pct": 100.0,
+            "on_time_pct": 99.01719901719902,
+            "late_minutes_per_completed_trip": 0.8671580671580671,
+            "metered_kwh_per_car": 28.066704545454545,
+            "paid_cny_per_car": 26.044886363636362,
+            "energy_adjusted_cny_per_car": 17.599563568912462,
+            "decision_calls_per_car": 1.0795454545454546
+          }
+        },
+        "controller_wall_s": 932.4898446999723,
+        "decision_attempts": 661,
+        "recorded_survival_overrides": 0
+      },
+      "sc_mnl": {
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\section55\\shared_baseline\\workdays\\sc_mnl_seed42\\attempt_2\\results\\20261126_170348_454670\\run_manifest.json",
+        "per_group": {
+          "all": {
+            "vehicles": 320,
+            "planned_trips": 1015,
+            "completed_trips": 1015,
+            "on_time_trips": 990,
+            "at_least_60_min_late": 8,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.53694581280789,
+            "late_minutes_per_completed_trip": 1.149983579638752,
+            "metered_kwh_per_car": 10.37590625,
+            "paid_cny_per_car": 9.52825,
+            "energy_adjusted_cny_per_car": 8.399042618492246,
+            "decision_calls_per_car": 0.0
+          },
+          "reserve_sufficient": {
+            "vehicles": 232,
+            "planned_trips": 608,
+            "completed_trips": 608,
+            "on_time_trips": 592,
+            "at_least_60_min_late": 7,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.36842105263158,
+            "late_minutes_per_completed_trip": 1.567626096491228,
+            "metered_kwh_per_car": 4.09978448275862,
+            "paid_cny_per_car": 3.6386206896551725,
+            "energy_adjusted_cny_per_car": 5.013598610401792,
+            "decision_calls_per_car": 0.0
+          },
+          "reserve_shortfall": {
+            "vehicles": 88,
+            "planned_trips": 407,
+            "completed_trips": 407,
+            "on_time_trips": 398,
+            "at_least_60_min_late": 1,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.78869778869779,
+            "late_minutes_per_completed_trip": 0.526085176085176,
+            "metered_kwh_per_car": 26.922045454545454,
+            "paid_cny_per_car": 25.05545454545455,
+            "energy_adjusted_cny_per_car": 17.324304094367076,
+            "decision_calls_per_car": 0.0
+          }
+        },
+        "controller_wall_s": 234.35329479997745,
+        "decision_attempts": 0,
+        "recorded_survival_overrides": 0
+      }
+    },
+    "123": {
+      "full": {
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed123\\attempt_1\\results\\20261124_233927_939307\\run_manifest.json",
+        "per_group": {
+          "all": {
+            "vehicles": 320,
+            "planned_trips": 1015,
+            "completed_trips": 1015,
+            "on_time_trips": 992,
+            "at_least_60_min_late": 11,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.73399014778325,
+            "late_minutes_per_completed_trip": 1.1783908045977012,
+            "metered_kwh_per_car": 11.02371875,
+            "paid_cny_per_car": 9.78503125,
+            "energy_adjusted_cny_per_car": 8.234456247422127,
+            "decision_calls_per_car": 0.640625
+          },
+          "reserve_sufficient": {
+            "vehicles": 232,
+            "planned_trips": 608,
+            "completed_trips": 608,
+            "on_time_trips": 589,
+            "at_least_60_min_late": 11,
+            "completion_pct": 100.0,
+            "on_time_pct": 96.875,
+            "late_minutes_per_completed_trip": 1.9077302631578947,
+            "metered_kwh_per_car": 4.566853448275862,
+            "paid_cny_per_car": 3.8760775862068964,
+            "energy_adjusted_cny_per_car": 4.92918844161814,
+            "decision_calls_per_car": 0.36637931034482757
+          },
+          "reserve_shortfall": {
+            "vehicles": 88,
+            "planned_trips": 407,
+            "completed_trips": 407,
+            "on_time_trips": 403,
+            "at_least_60_min_late": 0,
+            "completion_pct": 100.0,
+            "on_time_pct": 99.01719901719902,
+            "late_minutes_per_completed_trip": 0.08886158886158886,
+            "metered_kwh_per_car": 28.046363636363637,
+            "paid_cny_per_car": 25.36318181818182,
+            "energy_adjusted_cny_per_car": 16.94834409908718,
+            "decision_calls_per_car": 1.3636363636363635
+          }
+        },
+        "controller_wall_s": 1010.4254722999758,
+        "decision_attempts": 698,
+        "recorded_survival_overrides": 0
+      },
+      "sc_mnl": {
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\section55\\shared_baseline\\workdays\\sc_mnl_seed123\\attempt_2\\results\\20261126_170348_454670\\run_manifest.json",
+        "per_group": {
+          "all": {
+            "vehicles": 320,
+            "planned_trips": 1015,
+            "completed_trips": 1015,
+            "on_time_trips": 991,
+            "at_least_60_min_late": 9,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.63546798029557,
+            "late_minutes_per_completed_trip": 1.3038423645320196,
+            "metered_kwh_per_car": 10.78390625,
+            "paid_cny_per_car": 10.100125,
+            "energy_adjusted_cny_per_car": 8.758083020215418,
+            "decision_calls_per_car": 0.0
+          },
+          "reserve_sufficient": {
+            "vehicles": 232,
+            "planned_trips": 608,
+            "completed_trips": 608,
+            "on_time_trips": 591,
+            "at_least_60_min_late": 8,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.20394736842105,
+            "late_minutes_per_completed_trip": 1.8742598684210525,
+            "metered_kwh_per_car": 4.130818965517242,
+            "paid_cny_per_car": 3.5932758620689653,
+            "energy_adjusted_cny_per_car": 4.942042672848581,
+            "decision_calls_per_car": 0.0
+          },
+          "reserve_shortfall": {
+            "vehicles": 88,
+            "planned_trips": 407,
+            "completed_trips": 407,
+            "on_time_trips": 400,
+            "at_least_60_min_late": 1,
+            "completion_pct": 100.0,
+            "on_time_pct": 98.28009828009829,
+            "late_minutes_per_completed_trip": 0.45171990171990173,
+            "metered_kwh_per_car": 28.323863636363637,
+            "paid_cny_per_car": 27.254545454545454,
+            "energy_adjusted_cny_per_car": 18.818553026909807,
+            "decision_calls_per_car": 0.0
+          }
+        },
+        "controller_wall_s": 236.0469993999577,
+        "decision_attempts": 0,
+        "recorded_survival_overrides": 0
+      }
+    },
+    "456": {
+      "full": {
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed456\\attempt_1\\results\\20261124_235641_324399\\run_manifest.json",
+        "per_group": {
+          "all": {
+            "vehicles": 320,
+            "planned_trips": 1015,
+            "completed_trips": 1015,
+            "on_time_trips": 989,
+            "at_least_60_min_late": 6,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.4384236453202,
+            "late_minutes_per_completed_trip": 0.8124137931034483,
+            "metered_kwh_per_car": 10.920874999999999,
+            "paid_cny_per_car": 9.80378125,
+            "energy_adjusted_cny_per_car": 8.346818674928409,
+            "decision_calls_per_car": 0.5625
+          },
+          "reserve_sufficient": {
+            "vehicles": 232,
+            "planned_trips": 608,
+            "completed_trips": 608,
+            "on_time_trips": 589,
+            "at_least_60_min_late": 6,
+            "completion_pct": 100.0,
+            "on_time_pct": 96.875,
+            "late_minutes_per_completed_trip": 1.1623903508771931,
+            "metered_kwh_per_car": 4.805387931034482,
+            "paid_cny_per_car": 4.09125,
+            "energy_adjusted_cny_per_car": 4.988281799702829,
+            "decision_calls_per_car": 0.30603448275862066
+          },
+          "reserve_shortfall": {
+            "vehicles": 88,
+            "planned_trips": 407,
+            "completed_trips": 407,
+            "on_time_trips": 400,
+            "at_least_60_min_late": 0,
+            "completion_pct": 100.0,
+            "on_time_pct": 98.28009828009829,
+            "late_minutes_per_completed_trip": 0.2895986895986896,
+            "metered_kwh_per_car": 27.043522727272727,
+            "paid_cny_per_car": 24.86409090909091,
+            "energy_adjusted_cny_per_car": 17.20114316415948,
+            "decision_calls_per_car": 1.2386363636363635
+          }
+        },
+        "controller_wall_s": 932.6622729999945,
+        "decision_attempts": 669,
+        "recorded_survival_overrides": 0
+      },
+      "sc_mnl": {
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\section55\\shared_baseline\\workdays\\sc_mnl_seed456\\attempt_2\\results\\20261126_170755_272343\\run_manifest.json",
+        "per_group": {
+          "all": {
+            "vehicles": 320,
+            "planned_trips": 1015,
+            "completed_trips": 1015,
+            "on_time_trips": 989,
+            "at_least_60_min_late": 11,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.4384236453202,
+            "late_minutes_per_completed_trip": 1.391559934318555,
+            "metered_kwh_per_car": 10.50825,
+            "paid_cny_per_car": 9.9374375,
+            "energy_adjusted_cny_per_car": 8.749625627456425,
+            "decision_calls_per_car": 0.0
+          },
+          "reserve_sufficient": {
+            "vehicles": 232,
+            "planned_trips": 608,
+            "completed_trips": 608,
+            "on_time_trips": 591,
+            "at_least_60_min_late": 10,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.20394736842105,
+            "late_minutes_per_completed_trip": 1.9019188596491228,
+            "metered_kwh_per_car": 4.016939655172414,
+            "paid_cny_per_car": 3.549094827586207,
+            "energy_adjusted_cny_per_car": 4.966094104179851,
+            "decision_calls_per_car": 0.0
+          },
+          "reserve_shortfall": {
+            "vehicles": 88,
+            "planned_trips": 407,
+            "completed_trips": 407,
+            "on_time_trips": 398,
+            "at_least_60_min_late": 1,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.78869778869779,
+            "late_minutes_per_completed_trip": 0.6291564291564292,
+            "metered_kwh_per_car": 27.621704545454545,
+            "paid_cny_per_car": 26.77943181818182,
+            "energy_adjusted_cny_per_car": 18.7243905524583,
+            "decision_calls_per_car": 0.0
+          }
+        },
+        "controller_wall_s": 277.1868029999896,
+        "decision_attempts": 0,
+        "recorded_survival_overrides": 0
+      }
+    },
+    "789": {
+      "full": {
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed789\\attempt_1\\results\\20261125_001236_192644\\run_manifest.json",
+        "per_group": {
+          "all": {
+            "vehicles": 320,
+            "planned_trips": 1015,
+            "completed_trips": 1015,
+            "on_time_trips": 995,
+            "at_least_60_min_late": 7,
+            "completion_pct": 100.0,
+            "on_time_pct": 98.0295566502463,
+            "late_minutes_per_completed_trip": 0.9009688013136289,
+            "metered_kwh_per_car": 11.142624999999999,
+            "paid_cny_per_car": 10.208,
+            "energy_adjusted_cny_per_car": 8.607691101748753,
+            "decision_calls_per_car": 0.584375
+          },
+          "reserve_sufficient": {
+            "vehicles": 232,
+            "planned_trips": 608,
+            "completed_trips": 608,
+            "on_time_trips": 591,
+            "at_least_60_min_late": 7,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.20394736842105,
+            "late_minutes_per_completed_trip": 1.468969298245614,
+            "metered_kwh_per_car": 4.747629310344828,
+            "paid_cny_per_car": 4.241724137931035,
+            "energy_adjusted_cny_per_car": 5.185768152939182,
+            "decision_calls_per_car": 0.3232758620689655
+          },
+          "reserve_shortfall": {
+            "vehicles": 88,
+            "planned_trips": 407,
+            "completed_trips": 407,
+            "on_time_trips": 404,
+            "at_least_60_min_late": 0,
+            "completion_pct": 100.0,
+            "on_time_pct": 99.26289926289927,
+            "late_minutes_per_completed_trip": 0.05245700245700246,
+            "metered_kwh_per_car": 28.002159090909092,
+            "paid_cny_per_car": 25.937272727272727,
+            "energy_adjusted_cny_per_car": 17.629124330428535,
+            "decision_calls_per_car": 1.2727272727272727
+          }
+        },
+        "controller_wall_s": 973.0830567000085,
+        "decision_attempts": 676,
+        "recorded_survival_overrides": 0
+      },
+      "sc_mnl": {
+        "manifest": "D:\\dual-system1120\\table5_320_candidate01\\section55\\shared_baseline\\workdays\\sc_mnl_seed789\\attempt_2\\results\\20261126_170757_085280\\run_manifest.json",
+        "per_group": {
+          "all": {
+            "vehicles": 320,
+            "planned_trips": 1015,
+            "completed_trips": 1015,
+            "on_time_trips": 992,
+            "at_least_60_min_late": 7,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.73399014778325,
+            "late_minutes_per_completed_trip": 1.1019540229885056,
+            "metered_kwh_per_car": 10.50334375,
+            "paid_cny_per_car": 9.82334375,
+            "energy_adjusted_cny_per_car": 8.654030912341302,
+            "decision_calls_per_car": 0.0
+          },
+          "reserve_sufficient": {
+            "vehicles": 232,
+            "planned_trips": 608,
+            "completed_trips": 608,
+            "on_time_trips": 593,
+            "at_least_60_min_late": 6,
+            "completion_pct": 100.0,
+            "on_time_pct": 97.53289473684211,
+            "late_minutes_per_completed_trip": 1.5359649122807018,
+            "metered_kwh_per_car": 4.297198275862069,
+            "paid_cny_per_car": 4.013836206896552,
+            "energy_adjusted_cny_per_car": 5.255473974093875,
+            "decision_calls_per_car": 0.0
+          },
+          "reserve_shortfall": {
+            "vehicles": 88,
+            "planned_trips": 407,
+            "completed_trips": 407,
+            "on_time_trips": 399,
+            "at_least_60_min_late": 1,
+            "completion_pct": 100.0,
+            "on_time_pct": 98.03439803439804,
+            "late_minutes_per_completed_trip": 0.4536036036036036,
+            "metered_kwh_per_car": 26.865,
+            "paid_cny_per_car": 25.139318181818183,
+            "energy_adjusted_cny_per_car": 17.613862840448157,
+            "decision_calls_per_car": 0.0
+          }
+        },
+        "controller_wall_s": 278.13150790001964,
+        "decision_attempts": 0,
+        "recorded_survival_overrides": 0
+      }
+    }
+  }
+}

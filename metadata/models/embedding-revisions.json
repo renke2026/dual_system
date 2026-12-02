@@ -1,0 +1,10 @@
+{
+  "sentence-transformers/all-MiniLM-L6-v2": {
+    "path": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\.cache\\huggingface\\hub\\models--sentence-transformers--all-MiniLM-L6-v2\\snapshots\\1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "cross-encoder/ms-marco-TinyBERT-L-2-v2": {
+    "path": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\.cache\\huggingface\\hub\\models--cross-encoder--ms-marco-TinyBERT-L-2-v2\\snapshots\\81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc",
+    "revision": "81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc"
+  }
+}

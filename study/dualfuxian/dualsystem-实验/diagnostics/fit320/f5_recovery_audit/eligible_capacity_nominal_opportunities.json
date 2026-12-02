@@ -1,0 +1,2367 @@
+{
+  "scope": "Nominal anchored SUMO routes, no wait, fixed assigned activities and preset SoC, the mixed capacity proxy conditioned on the modeled minimum service range with a common charge rate. Greatest first fast-charge energy reached across direct-drive parking and en-route opportunities with no prior charging. Current trip deadlines and physical recovery reserves apply, later detour effects and actual station queues are outside the projection.",
+  "number_of_vehicles": 157,
+  "number_with_at_least_kwh": {
+    "20": 137,
+    "40": 75,
+    "60": 12,
+    "90": 0
+  },
+  "vehicles": [
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00001",
+      "battery_kwh": 56.96962847279303,
+      "power_kw": 35.891,
+      "initial_soc": 0.9715073344969112,
+      "best": {
+        "max_kwh": 18.765797524872568,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.6705999665447258,
+        "earliest_power": "2025-05-20T22:05:48.875378",
+        "usable_minutes": 250
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00002",
+      "battery_kwh": 57.39171974522293,
+      "power_kw": 36.157,
+      "initial_soc": 0.7013046555773623,
+      "best": {
+        "max_kwh": 29.366490309914465,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.4883148572602441,
+        "earliest_power": "2025-05-20T21:47:47.181758",
+        "usable_minutes": 1280
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00003",
+      "battery_kwh": 55.55732484076433,
+      "power_kw": 35.001,
+      "initial_soc": 0.5954986451979202,
+      "best": {
+        "max_kwh": 32.12345194828108,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.42179627906218065,
+        "earliest_power": "2025-05-20T17:12:14.626188",
+        "usable_minutes": 806
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00004",
+      "battery_kwh": 51.76369426751592,
+      "power_kw": 32.611,
+      "initial_soc": 0.6508850530225943,
+      "best": {
+        "max_kwh": 47.543199453292644,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 9,
+        "entry_soc": 0.08153387956453939,
+        "earliest_power": "2025-05-20T15:38:23.491549",
+        "usable_minutes": 681
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00005",
+      "battery_kwh": 43.10796178343949,
+      "power_kw": 27.158,
+      "initial_soc": 0.4279254128747333,
+      "best": {
+        "max_kwh": 40.3372857213514,
+        "station": "CS2",
+        "candidate": "en_route",
+        "leg_index": 3,
+        "entry_soc": 0.06427295440241582,
+        "earliest_power": "2025-05-20T15:34:23.095318",
+        "usable_minutes": 131
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00006",
+      "battery_kwh": 94.98643761301989,
+      "power_kw": 59.841,
+      "initial_soc": 0.5374487621752827,
+      "best": {
+        "max_kwh": 56.58003137642466,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.4043356841432994,
+        "earliest_power": "2025-05-20T14:27:19.493962",
+        "usable_minutes": 1042
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00007",
+      "battery_kwh": 52.370063694267515,
+      "power_kw": 32.993,
+      "initial_soc": 0.6023330277079906,
+      "best": {
+        "max_kwh": 43.7305357240517,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.16497073634763412,
+        "earliest_power": "2025-05-20T20:32:29.987586",
+        "usable_minutes": 658
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00008",
+      "battery_kwh": 52.023566878980894,
+      "power_kw": 32.775,
+      "initial_soc": 0.6201001349836816,
+      "best": {
+        "max_kwh": 47.516771961574534,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 7,
+        "entry_soc": 0.08662987157128677,
+        "earliest_power": "2025-05-20T12:45:49.820686",
+        "usable_minutes": 702
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00009",
+      "battery_kwh": 62.631528662420386,
+      "power_kw": 39.458,
+      "initial_soc": 0.798813713946975,
+      "best": {
+        "max_kwh": 22.169110991099483,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.6460391201596011,
+        "earliest_power": "2025-05-20T07:54:50.114744",
+        "usable_minutes": 988
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00010",
+      "battery_kwh": 68.36408844320238,
+      "power_kw": 43.069,
+      "initial_soc": 0.7597482133091603,
+      "best": {
+        "max_kwh": 23.56338206960287,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.6553251479513315,
+        "earliest_power": "2025-05-20T18:54:47.812700",
+        "usable_minutes": 1367
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00011",
+      "battery_kwh": 52.15350318471337,
+      "power_kw": 32.857,
+      "initial_soc": 0.577178948436042,
+      "best": {
+        "max_kwh": 35.75910178810221,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.3143489966253409,
+        "earliest_power": "2025-05-20T23:06:52.798291",
+        "usable_minutes": 477
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00012",
+      "battery_kwh": 59.83757961783439,
+      "power_kw": 37.698,
+      "initial_soc": 0.7379064992494624,
+      "best": {
+        "max_kwh": 29.419309780502545,
+        "station": "CS7",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.5083472632349886,
+        "earliest_power": "2025-05-20T21:09:12.772884",
+        "usable_minutes": 1346
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00013",
+      "battery_kwh": 63.00222929936306,
+      "power_kw": 39.691,
+      "initial_soc": 0.9303436587719753,
+      "best": {
+        "max_kwh": 25.624570686949525,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.5932751749911715,
+        "earliest_power": "2025-05-20T15:25:27.038288",
+        "usable_minutes": 723
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00014",
+      "battery_kwh": 53.657097649186255,
+      "power_kw": 33.804,
+      "initial_soc": 0.7882872286908191,
+      "best": {
+        "max_kwh": 18.45872115004567,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.6559873351568503,
+        "earliest_power": "2025-05-20T12:59:11.931005",
+        "usable_minutes": 1361
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00015",
+      "battery_kwh": 96.80955120828538,
+      "power_kw": 60.99,
+      "initial_soc": 0.492870181493238,
+      "best": {
+        "max_kwh": 60.80875290011809,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.3718723809669536,
+        "earliest_power": "2025-05-20T18:06:37.296840",
+        "usable_minutes": 1348
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00016",
+      "battery_kwh": 69.7314236396515,
+      "power_kw": 43.931,
+      "initial_soc": 0.5386833476933631,
+      "best": {
+        "max_kwh": 51.72699264250092,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.2581968079440255,
+        "earliest_power": "2025-05-20T13:35:31.160613",
+        "usable_minutes": 1272
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00017",
+      "battery_kwh": 44.59076433121019,
+      "power_kw": 28.092,
+      "initial_soc": 0.5427011538642847,
+      "best": {
+        "max_kwh": 31.929398844060636,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.2839459174349148,
+        "earliest_power": "2025-05-20T01:47:09.370525",
+        "usable_minutes": 1333
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00018",
+      "battery_kwh": 54.13057324840764,
+      "power_kw": 34.102,
+      "initial_soc": 0.6827249912300963,
+      "best": {
+        "max_kwh": 25.445622216665413,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.529921434604169,
+        "earliest_power": "2025-05-20T19:19:47.786700",
+        "usable_minutes": 1357
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00019",
+      "battery_kwh": 36.435350318471336,
+      "power_kw": 22.954,
+      "initial_soc": 0.7593973547643633,
+      "best": {
+        "max_kwh": 35.70599336196446,
+        "station": "CS7",
+        "candidate": "parking",
+        "leg_index": 7,
+        "entry_soc": 0.020017838448972425,
+        "earliest_power": "2025-05-20T19:27:39.881498",
+        "usable_minutes": 770
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00020",
+      "battery_kwh": 61.52741246095676,
+      "power_kw": 38.762,
+      "initial_soc": 0.8360010730313197,
+      "best": {
+        "max_kwh": 16.349273095541125,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.7342766022231826,
+        "earliest_power": "2025-05-20T23:57:35.538124",
+        "usable_minutes": 1372
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00021",
+      "battery_kwh": 62.26082802547771,
+      "power_kw": 39.224,
+      "initial_soc": 0.7335773620381383,
+      "best": {
+        "max_kwh": 42.194928677465434,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.3222877045547984,
+        "earliest_power": "2025-05-20T17:02:57.562377",
+        "usable_minutes": 961
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00022",
+      "battery_kwh": 64.11433121019108,
+      "power_kw": 40.392,
+      "initial_soc": 0.5258416080433421,
+      "best": {
+        "max_kwh": 53.30503924401342,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.16859400639680228,
+        "earliest_power": "2025-05-20T16:35:29.987586",
+        "usable_minutes": 1189
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00023",
+      "battery_kwh": 99.54422160118362,
+      "power_kw": 62.713,
+      "initial_soc": 0.5344069215447567,
+      "best": {
+        "max_kwh": 65.84216694259942,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.3385636465530759,
+        "earliest_power": "2025-05-20T19:32:34.194854",
+        "usable_minutes": 495
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00024",
+      "battery_kwh": 66.70923566878982,
+      "power_kw": 42.027,
+      "initial_soc": 0.3021816705774531,
+      "best": {
+        "max_kwh": 56.275233953791655,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.15641015236335185,
+        "earliest_power": "2025-05-20T18:58:01.506391",
+        "usable_minutes": 1355
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00025",
+      "battery_kwh": 59.24852046687489,
+      "power_kw": 37.327,
+      "initial_soc": 0.4322885719217122,
+      "best": {
+        "max_kwh": 49.62073523096508,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.16249832333437905,
+        "earliest_power": "2025-05-20T22:28:04.497348",
+        "usable_minutes": 986
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00026",
+      "battery_kwh": 60.44904458598726,
+      "power_kw": 38.083,
+      "initial_soc": 0.7774469966759104,
+      "best": {
+        "max_kwh": 36.064773199480726,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.40338555478441873,
+        "earliest_power": "2025-05-20T14:32:21.584266",
+        "usable_minutes": 866
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00027",
+      "battery_kwh": 53.15574141048825,
+      "power_kw": 33.488,
+      "initial_soc": 0.5854784496182756,
+      "best": {
+        "max_kwh": 34.49985893325423,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.3509664616126113,
+        "earliest_power": "2025-05-20T11:32:03.604782",
+        "usable_minutes": 1323
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00028",
+      "battery_kwh": 89.51709682722341,
+      "power_kw": 56.396,
+      "initial_soc": 0.4984793753094972,
+      "best": {
+        "max_kwh": 62.03725127823133,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.30697873951420496,
+        "earliest_power": "2025-05-20T14:26:48.875378",
+        "usable_minutes": 1090
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00029",
+      "battery_kwh": 98.63266480355088,
+      "power_kw": 62.139,
+      "initial_soc": 0.5225415298010121,
+      "best": {
+        "max_kwh": 55.674817923120045,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.4355336740215936,
+        "earliest_power": "2025-05-20T06:14:12.322586",
+        "usable_minutes": 1233
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00030",
+      "battery_kwh": 56.513850073976656,
+      "power_kw": 35.604,
+      "initial_soc": 0.4967761021246333,
+      "best": {
+        "max_kwh": 34.19839141848707,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.39486707464238663,
+        "earliest_power": "2025-05-20T14:34:50.184702",
+        "usable_minutes": 1393
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00031",
+      "battery_kwh": 83.13619924379418,
+      "power_kw": 52.376,
+      "initial_soc": 0.6707819542746114,
+      "best": {
+        "max_kwh": 40.39311025831896,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.5141333062404322,
+        "earliest_power": "2025-05-20T11:49:09.152754",
+        "usable_minutes": 1222
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00032",
+      "battery_kwh": 95.89799441065264,
+      "power_kw": 60.416,
+      "initial_soc": 0.4525335671514202,
+      "best": {
+        "max_kwh": 79.98158344043432,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.16597230284151057,
+        "earliest_power": "2025-05-20T14:48:57.562377",
+        "usable_minutes": 817
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00033",
+      "battery_kwh": 93.1633240177544,
+      "power_kw": 58.693,
+      "initial_soc": 0.6036149896574042,
+      "best": {
+        "max_kwh": 55.20760291192313,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.4074105502997934,
+        "earliest_power": "2025-05-20T19:58:13.984651",
+        "usable_minutes": 1116
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00034",
+      "battery_kwh": 52.5,
+      "power_kw": 33.075,
+      "initial_soc": 0.2890359570631166,
+      "best": {
+        "max_kwh": 50.958952474756,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.02935328619512381,
+        "earliest_power": "2025-05-20T19:58:56.842157",
+        "usable_minutes": 1215
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00035",
+      "battery_kwh": 63.35052605622226,
+      "power_kw": 39.911,
+      "initial_soc": 0.998299801227509,
+      "best": {
+        "max_kwh": 23.656860246447568,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 8,
+        "entry_soc": 0.6265719999633057,
+        "earliest_power": "2025-05-20T15:20:28.706626",
+        "usable_minutes": 506
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00036",
+      "battery_kwh": 65.22643312101911,
+      "power_kw": 41.093,
+      "initial_soc": 0.831175174949369,
+      "best": {
+        "max_kwh": 19.407637412547924,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.7024574779899494,
+        "earliest_power": "2025-05-20T16:27:50.056475",
+        "usable_minutes": 1351
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00037",
+      "battery_kwh": 90.42865362485617,
+      "power_kw": 56.97,
+      "initial_soc": 0.5513078670380082,
+      "best": {
+        "max_kwh": 63.9158910413242,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.293189841059896,
+        "earliest_power": "2025-05-20T06:13:09.370525",
+        "usable_minutes": 918
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00038",
+      "battery_kwh": 68.93343949044586,
+      "power_kw": 43.428,
+      "initial_soc": 0.532984207309166,
+      "best": {
+        "max_kwh": 40.43584117134634,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.4134074627604977,
+        "earliest_power": "2025-05-20T17:09:00.833283",
+        "usable_minutes": 1255
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00039",
+      "battery_kwh": 64.71786125267138,
+      "power_kw": 40.772,
+      "initial_soc": 0.43883126081885926,
+      "best": {
+        "max_kwh": 48.459583681724894,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.25121778217408863,
+        "earliest_power": "2025-05-20T20:55:52.982347",
+        "usable_minutes": 984
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00040",
+      "battery_kwh": 80.40152885089594,
+      "power_kw": 50.653,
+      "initial_soc": 0.9827036539683828,
+      "best": {
+        "max_kwh": 8.330712084412859,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.8963861483298147,
+        "earliest_power": "2025-05-20T15:50:08.291721",
+        "usable_minutes": 1342
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00041",
+      "battery_kwh": 51.33057324840764,
+      "power_kw": 32.338,
+      "initial_soc": 0.7547989131802578,
+      "best": {
+        "max_kwh": 18.759736061830445,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.6345309456988696,
+        "earliest_power": "2025-05-20T19:32:32.666384",
+        "usable_minutes": 1355
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00042",
+      "battery_kwh": 60.61585566332401,
+      "power_kw": 38.188,
+      "initial_soc": 0.5562190373453431,
+      "best": {
+        "max_kwh": 51.555457519544916,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 7,
+        "entry_soc": 0.14947241187360075,
+        "earliest_power": "2025-05-20T20:19:01.946004",
+        "usable_minutes": 696
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00043",
+      "battery_kwh": 84.04775604142692,
+      "power_kw": 52.95,
+      "initial_soc": 0.6641919721487939,
+      "best": {
+        "max_kwh": 37.79151855190732,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.5503566028189976,
+        "earliest_power": "2025-05-20T09:00:27.388823",
+        "usable_minutes": 1350
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00044",
+      "battery_kwh": 71.28596087456847,
+      "power_kw": 44.91,
+      "initial_soc": 0.7099883253674981,
+      "best": {
+        "max_kwh": 44.175178418868725,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.38031026197995216,
+        "earliest_power": "2025-05-20T17:04:09.550269",
+        "usable_minutes": 805
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00045",
+      "battery_kwh": 51.80700636942675,
+      "power_kw": 32.638,
+      "initial_soc": 0.6962505298451653,
+      "best": {
+        "max_kwh": 31.310136633439242,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.3956389525738641,
+        "earliest_power": "2025-05-20T17:56:16.976722",
+        "usable_minutes": 870
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00046",
+      "battery_kwh": 54.158453887884264,
+      "power_kw": 34.12,
+      "initial_soc": 0.8477935318538954,
+      "best": {
+        "max_kwh": 19.957009752667773,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.6315070257732683,
+        "earliest_power": "2025-05-20T09:27:37.296840",
+        "usable_minutes": 1353
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00047",
+      "battery_kwh": 60.16007726450764,
+      "power_kw": 37.901,
+      "initial_soc": 0.3421736016328991,
+      "best": {
+        "max_kwh": 49.14249430271403,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.18313777945051957,
+        "earliest_power": "2025-05-20T17:06:03.404736",
+        "usable_minutes": 1336
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00048",
+      "battery_kwh": 68.56273885350319,
+      "power_kw": 43.195,
+      "initial_soc": 0.6078152287062478,
+      "best": {
+        "max_kwh": 46.68405250526858,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.31910461446095983,
+        "earliest_power": "2025-05-20T22:22:03.202651",
+        "usable_minutes": 495
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00049",
+      "battery_kwh": 77.66685845799769,
+      "power_kw": 48.93,
+      "initial_soc": 0.7591427441275508,
+      "best": {
+        "max_kwh": 34.973288893465224,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.5497012549776452,
+        "earliest_power": "2025-05-20T16:12:42.995147",
+        "usable_minutes": 693
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00050",
+      "battery_kwh": 51.85031847133758,
+      "power_kw": 32.666,
+      "initial_soc": 0.32533800000117874,
+      "best": {
+        "max_kwh": 47.15981845918261,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.09046231827385662,
+        "earliest_power": "2025-05-20T12:34:54.295764",
+        "usable_minutes": 1328
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00051",
+      "battery_kwh": 46.44426751592356,
+      "power_kw": 29.26,
+      "initial_soc": 0.9361500884744729,
+      "best": {
+        "max_kwh": 11.98861693505077,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.741870900839583,
+        "earliest_power": "2025-05-20T21:09:22.948264",
+        "usable_minutes": 1369
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00052",
+      "battery_kwh": 51.980254777070066,
+      "power_kw": 32.748,
+      "initial_soc": 0.6972457677005566,
+      "best": {
+        "max_kwh": 31.072582441470175,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.4022233524107859,
+        "earliest_power": "2025-05-20T17:14:33.122313",
+        "usable_minutes": 1282
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00053",
+      "battery_kwh": 50.89745222929936,
+      "power_kw": 32.065,
+      "initial_soc": 0.5691791450674983,
+      "best": {
+        "max_kwh": 35.590829390591395,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.30073455877024496,
+        "earliest_power": "2025-05-20T13:23:36.994319",
+        "usable_minutes": 624
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00054",
+      "battery_kwh": 74.49394904458599,
+      "power_kw": 46.931,
+      "initial_soc": 0.9636989130293256,
+      "best": {
+        "max_kwh": 15.658489243309656,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.7898018638542338,
+        "earliest_power": "2025-05-20T20:38:57.790515",
+        "usable_minutes": 1145
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00055",
+      "battery_kwh": 50.64896021699819,
+      "power_kw": 31.909,
+      "initial_soc": 0.6277664043166051,
+      "best": {
+        "max_kwh": 27.59427470008453,
+        "station": "CS7",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.45518576132933775,
+        "earliest_power": "2025-05-20T04:17:05.997023",
+        "usable_minutes": 1367
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00056",
+      "battery_kwh": 50.810828025477704,
+      "power_kw": 32.011,
+      "initial_soc": 0.779709291665313,
+      "best": {
+        "max_kwh": 23.9227669942728,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.5291797452645846,
+        "earliest_power": "2025-05-20T05:26:04.087726",
+        "usable_minutes": 1340
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00057",
+      "battery_kwh": 66.99675324675324,
+      "power_kw": 42.208,
+      "initial_soc": 0.4206885826334492,
+      "best": {
+        "max_kwh": 57.21054783454888,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.14606984574552678,
+        "earliest_power": "2025-05-20T20:05:35.164697",
+        "usable_minutes": 307
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00058",
+      "battery_kwh": 58.33696366924215,
+      "power_kw": 36.752,
+      "initial_soc": 0.6500350476940536,
+      "best": {
+        "max_kwh": 29.3738401800155,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.49647979029970163,
+        "earliest_power": "2025-05-20T07:53:06.503656",
+        "usable_minutes": 1363
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00059",
+      "battery_kwh": 52.28343949044586,
+      "power_kw": 32.939,
+      "initial_soc": 0.9209560293182956,
+      "best": {
+        "max_kwh": 14.412107924993624,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.7243465987422795,
+        "earliest_power": "2025-05-20T14:36:11.181084",
+        "usable_minutes": 1319
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00060",
+      "battery_kwh": 74.93218806509945,
+      "power_kw": 47.207,
+      "initial_soc": 0.9959724978700961,
+      "best": {
+        "max_kwh": 14.805066428043201,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.8024204709572756,
+        "earliest_power": "2025-05-20T17:05:54.517561",
+        "usable_minutes": 1269
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00061",
+      "battery_kwh": 92.25176722012165,
+      "power_kw": 58.119,
+      "initial_soc": 0.5739728728123306,
+      "best": {
+        "max_kwh": 58.71668894557151,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.36351691989305956,
+        "earliest_power": "2025-05-20T21:47:52.243643",
+        "usable_minutes": 892
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00062",
+      "battery_kwh": 66.0851964491205,
+      "power_kw": 41.634,
+      "initial_soc": 0.5087535075443405,
+      "best": {
+        "max_kwh": 54.9547454199496,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.1684257840973556,
+        "earliest_power": "2025-05-20T16:13:52.757129",
+        "usable_minutes": 864
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00063",
+      "battery_kwh": 73.10907446983396,
+      "power_kw": 46.059,
+      "initial_soc": 0.654700444759707,
+      "best": {
+        "max_kwh": 51.211108421564404,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.2995245967353209,
+        "earliest_power": "2025-05-20T19:22:57.784519",
+        "usable_minutes": 625
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00064",
+      "battery_kwh": 46.81496815286624,
+      "power_kw": 29.493,
+      "initial_soc": 0.7951270423864409,
+      "best": {
+        "max_kwh": 23.652865688910385,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.4947584795598704,
+        "earliest_power": "2025-05-20T18:06:58.303051",
+        "usable_minutes": 808
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00065",
+      "battery_kwh": 85.87086963669242,
+      "power_kw": 54.099,
+      "initial_soc": 0.5360557901398846,
+      "best": {
+        "max_kwh": 74.21707466359624,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 7,
+        "entry_soc": 0.1357130191228032,
+        "earliest_power": "2025-05-20T23:15:02.261198",
+        "usable_minutes": 475
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00066",
+      "battery_kwh": 94.07488081538715,
+      "power_kw": 59.267,
+      "initial_soc": 0.48979515431644144,
+      "best": {
+        "max_kwh": 67.82290044879731,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 7,
+        "entry_soc": 0.27905409115645663,
+        "earliest_power": "2025-05-20T18:47:34.586855",
+        "usable_minutes": 799
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00067",
+      "battery_kwh": 81.31308564852868,
+      "power_kw": 51.227,
+      "initial_soc": 0.3371583051564083,
+      "best": {
+        "max_kwh": 74.96322626530883,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.07809148223284464,
+        "earliest_power": "2025-05-20T15:25:08.060736",
+        "usable_minutes": 1093
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00068",
+      "battery_kwh": 51.89363057324841,
+      "power_kw": 32.693,
+      "initial_soc": 0.9634839564288531,
+      "best": {
+        "max_kwh": 17.2302903867866,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.6679690706460427,
+        "earliest_power": "2025-05-20T14:12:33.122313",
+        "usable_minutes": 1238
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00069",
+      "battery_kwh": 47.55636942675159,
+      "power_kw": 29.961,
+      "initial_soc": 0.23683169444454805,
+      "best": {
+        "max_kwh": 45.62101759277045,
+        "station": "CS7",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.04069595423935909,
+        "earliest_power": "2025-05-20T16:45:19.975203",
+        "usable_minutes": 204
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00070",
+      "battery_kwh": 79.48997205326319,
+      "power_kw": 50.079,
+      "initial_soc": 0.6715271921121898,
+      "best": {
+        "max_kwh": 51.17334454805639,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.3562289276719447,
+        "earliest_power": "2025-05-20T19:05:26.572597",
+        "usable_minutes": 1093
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00071",
+      "battery_kwh": 44.220063694267516,
+      "power_kw": 27.859,
+      "initial_soc": 0.5312858619927683,
+      "best": {
+        "max_kwh": 32.4396515491088,
+        "station": "CS3",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.2664042328524704,
+        "earliest_power": "2025-05-20T23:58:51.451890",
+        "usable_minutes": 1368
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00072",
+      "battery_kwh": 72.19751767220122,
+      "power_kw": 45.484,
+      "initial_soc": 0.7166821292822372,
+      "best": {
+        "max_kwh": 35.582902074831544,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.5071450761452937,
+        "earliest_power": "2025-05-20T17:27:34.156116",
+        "usable_minutes": 926
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00073",
+      "battery_kwh": 63.80630445503863,
+      "power_kw": 40.198,
+      "initial_soc": 0.6972644591865929,
+      "best": {
+        "max_kwh": 34.61136752922256,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.4575556784735653,
+        "earliest_power": "2025-05-20T17:59:44.910349",
+        "usable_minutes": 1203
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00074",
+      "battery_kwh": 52.65438517179023,
+      "power_kw": 33.172,
+      "initial_soc": 0.8622396388360682,
+      "best": {
+        "max_kwh": 24.022009369712872,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.5437795106459101,
+        "earliest_power": "2025-05-20T12:30:43.588887",
+        "usable_minutes": 1245
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00075",
+      "battery_kwh": 62.43896925858951,
+      "power_kw": 39.337,
+      "initial_soc": 0.8250445765210218,
+      "best": {
+        "max_kwh": 36.83803060094895,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.4100153952192081,
+        "earliest_power": "2025-05-20T15:27:46.543207",
+        "usable_minutes": 1035
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00076",
+      "battery_kwh": 61.98319085977314,
+      "power_kw": 39.049,
+      "initial_soc": 0.8262715538806846,
+      "best": {
+        "max_kwh": 18.198170243079005,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.7064015261129521,
+        "earliest_power": "2025-05-20T13:50:50.697922",
+        "usable_minutes": 1382
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00077",
+      "battery_kwh": 52.24012738853503,
+      "power_kw": 32.911,
+      "initial_soc": 0.7195857451958835,
+      "best": {
+        "max_kwh": 24.92829365930032,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.5228133064474255,
+        "earliest_power": "2025-05-20T11:13:11.181084",
+        "usable_minutes": 1158
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00078",
+      "battery_kwh": 91.34021042248891,
+      "power_kw": 57.544,
+      "initial_soc": 0.4076070873105831,
+      "best": {
+        "max_kwh": 66.28091323613357,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.27435120929155943,
+        "earliest_power": "2025-05-20T20:21:48.598506",
+        "usable_minutes": 641
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00079",
+      "battery_kwh": 43.84936305732484,
+      "power_kw": 27.625,
+      "initial_soc": 0.4866094087987254,
+      "best": {
+        "max_kwh": 34.966256705128444,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.20258233490377947,
+        "earliest_power": "2025-05-20T09:54:09.383615",
+        "usable_minutes": 1352
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00080",
+      "battery_kwh": 56.1687898089172,
+      "power_kw": 35.386,
+      "initial_soc": 0.7495247661648528,
+      "best": {
+        "max_kwh": 37.793130057511846,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 7,
+        "entry_soc": 0.3271507150842706,
+        "earliest_power": "2025-05-20T19:24:52.757129",
+        "usable_minutes": 635
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00081",
+      "battery_kwh": 44.96146496815287,
+      "power_kw": 28.326,
+      "initial_soc": 0.45771681772205314,
+      "best": {
+        "max_kwh": 40.58706400027672,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.09729222504148004,
+        "earliest_power": "2025-05-20T12:04:23.211384",
+        "usable_minutes": 1121
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00082",
+      "battery_kwh": 69.30414012738854,
+      "power_kw": 43.662,
+      "initial_soc": 0.6252462065341737,
+      "best": {
+        "max_kwh": 50.474625502334916,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.2716939361839412,
+        "earliest_power": "2025-05-20T18:49:18.329342",
+        "usable_minutes": 770
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00083",
+      "battery_kwh": 52.41337579617834,
+      "power_kw": 33.02,
+      "initial_soc": 0.7765868151976139,
+      "best": {
+        "max_kwh": 15.750500538501418,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.6994946366410185,
+        "earliest_power": "2025-05-20T02:32:55.453474",
+        "usable_minutes": 1366
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00084",
+      "battery_kwh": 68.81986684201874,
+      "power_kw": 43.357,
+      "initial_soc": 0.6838822071010968,
+      "best": {
+        "max_kwh": 27.5571880212903,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.599575104024105,
+        "earliest_power": "2025-05-20T11:49:46.289552",
+        "usable_minutes": 1379
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00085",
+      "battery_kwh": 51.1140127388535,
+      "power_kw": 32.202,
+      "initial_soc": 0.6753136095710907,
+      "best": {
+        "max_kwh": 32.580697361705504,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.3625877598739219,
+        "earliest_power": "2025-05-20T14:56:04.497348",
+        "usable_minutes": 1046
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00086",
+      "battery_kwh": 67.908310044386,
+      "power_kw": 42.782,
+      "initial_soc": 0.5928871394377053,
+      "best": {
+        "max_kwh": 46.827414966032585,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.3104317433989241,
+        "earliest_power": "2025-05-20T12:50:57.562377",
+        "usable_minutes": 1237
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00087",
+      "battery_kwh": 55.761146496815286,
+      "power_kw": 35.13,
+      "initial_soc": 0.35910489391423345,
+      "best": {
+        "max_kwh": 54.04013624827458,
+        "station": "CS1",
+        "candidate": "en_route",
+        "leg_index": 5,
+        "entry_soc": 0.03086396813306204,
+        "earliest_power": "2025-05-20T19:05:31.575961",
+        "usable_minutes": 120
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00088",
+      "battery_kwh": 41.99585987261146,
+      "power_kw": 26.457,
+      "initial_soc": 0.7040777522039889,
+      "best": {
+        "max_kwh": 36.81883736175607,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.12327459246123698,
+        "earliest_power": "2025-05-20T13:19:00.991450",
+        "usable_minutes": 880
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00089",
+      "battery_kwh": 57.88118527042577,
+      "power_kw": 36.465,
+      "initial_soc": 0.9196434431818574,
+      "best": {
+        "max_kwh": 18.673798974086935,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.6773770459806348,
+        "earliest_power": "2025-05-20T16:09:24.429333",
+        "usable_minutes": 1332
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00090",
+      "battery_kwh": 65.62941805030412,
+      "power_kw": 41.347,
+      "initial_soc": 0.548315336695079,
+      "best": {
+        "max_kwh": 49.178623160772304,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.25066190404008293,
+        "earliest_power": "2025-05-20T15:30:45.225879",
+        "usable_minutes": 760
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00091",
+      "battery_kwh": 47.185668789808915,
+      "power_kw": 29.727,
+      "initial_soc": 0.664034902054177,
+      "best": {
+        "max_kwh": 28.87591105084783,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.3880364146267139,
+        "earliest_power": "2025-05-20T12:38:09.152754",
+        "usable_minutes": 1068
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00092",
+      "battery_kwh": 57.79936305732484,
+      "power_kw": 36.414,
+      "initial_soc": 0.49441809471932163,
+      "best": {
+        "max_kwh": 46.08207707511422,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.2027234447305159,
+        "earliest_power": "2025-05-20T17:05:08.543527",
+        "usable_minutes": 824
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00093",
+      "battery_kwh": 51.59044585987261,
+      "power_kw": 32.502,
+      "initial_soc": 0.5080507910410164,
+      "best": {
+        "max_kwh": 42.45525620396453,
+        "station": "CS9",
+        "candidate": "en_route",
+        "leg_index": 6,
+        "entry_soc": 0.11201992830938366,
+        "earliest_power": "2025-05-20T18:48:28.089973",
+        "usable_minutes": 84
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00094",
+      "battery_kwh": 49.03917197452229,
+      "power_kw": 30.895,
+      "initial_soc": 0.49075662578792895,
+      "best": {
+        "max_kwh": 33.713903525757836,
+        "station": "CS7",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.31251075072651124,
+        "earliest_power": "2025-05-20T10:23:05.997023",
+        "usable_minutes": 1311
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00095",
+      "battery_kwh": 57.4254068716094,
+      "power_kw": 36.178,
+      "initial_soc": 0.46896420603024974,
+      "best": {
+        "max_kwh": 54.4815299410174,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.0495808567423143,
+        "earliest_power": "2025-05-20T23:09:35.344836",
+        "usable_minutes": 109
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00096",
+      "battery_kwh": 52.1968152866242,
+      "power_kw": 32.884,
+      "initial_soc": 0.3595491257702179,
+      "best": {
+        "max_kwh": 47.71965403169601,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.08577460579430204,
+        "earliest_power": "2025-05-20T15:41:03.057271",
+        "usable_minutes": 399
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00097",
+      "battery_kwh": 49.78057324840764,
+      "power_kw": 31.362,
+      "initial_soc": 0.7033142871033339,
+      "best": {
+        "max_kwh": 26.30727862969713,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.47153524129940316,
+        "earliest_power": "2025-05-20T19:10:09.370525",
+        "usable_minutes": 1028
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00098",
+      "battery_kwh": 51.02738853503185,
+      "power_kw": 32.147,
+      "initial_soc": 0.6181340538168453,
+      "best": {
+        "max_kwh": 40.62189239310945,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.20391982503236883,
+        "earliest_power": "2025-05-20T19:42:06.926180",
+        "usable_minutes": 260
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00099",
+      "battery_kwh": 88.60554002959067,
+      "power_kw": 55.821,
+      "initial_soc": 0.8573921367731785,
+      "best": {
+        "max_kwh": 45.686572199817746,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 8,
+        "entry_soc": 0.48438244172361816,
+        "earliest_power": "2025-05-20T20:47:27.480548",
+        "usable_minutes": 626
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00100",
+      "battery_kwh": 70.37440407693572,
+      "power_kw": 44.336,
+      "initial_soc": 0.8758817242705098,
+      "best": {
+        "max_kwh": 33.826600828443716,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 8,
+        "entry_soc": 0.5193337510685943,
+        "earliest_power": "2025-05-20T13:50:26.543196",
+        "usable_minutes": 912
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00101",
+      "battery_kwh": 52.110191082802544,
+      "power_kw": 32.829,
+      "initial_soc": 0.7332285464563997,
+      "best": {
+        "max_kwh": 26.88246459396109,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.4841227016180936,
+        "earliest_power": "2025-05-20T17:37:16.649210",
+        "usable_minutes": 1172
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00102",
+      "battery_kwh": 51.65167269439421,
+      "power_kw": 32.541,
+      "initial_soc": 0.9286863484300238,
+      "best": {
+        "max_kwh": 32.14072301263575,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.3777409068085416,
+        "earliest_power": "2025-05-20T17:21:39.700789",
+        "usable_minutes": 630
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00103",
+      "battery_kwh": 97.72110800591813,
+      "power_kw": 61.564,
+      "initial_soc": 0.5623544835458817,
+      "best": {
+        "max_kwh": 67.79462763266807,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 7,
+        "entry_soc": 0.3062437684541774,
+        "earliest_power": "2025-05-20T15:45:37.793603",
+        "usable_minutes": 702
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00104",
+      "battery_kwh": 67.45063694267516,
+      "power_kw": 42.494,
+      "initial_soc": 0.377780635710876,
+      "best": {
+        "max_kwh": 57.51759603873492,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.14726385626843091,
+        "earliest_power": "2025-05-20T17:13:36.904450",
+        "usable_minutes": 862
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00105",
+      "battery_kwh": 58.003184713375795,
+      "power_kw": 36.542,
+      "initial_soc": 0.6917100391807858,
+      "best": {
+        "max_kwh": 38.963011983182604,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.32826081575142274,
+        "earliest_power": "2025-05-20T22:15:11.181084",
+        "usable_minutes": 601
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00106",
+      "battery_kwh": 74.1232484076433,
+      "power_kw": 46.698,
+      "initial_soc": 0.34443182503620107,
+      "best": {
+        "max_kwh": 59.97507860725286,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.19087358021038298,
+        "earliest_power": "2025-05-20T05:38:39.441628",
+        "usable_minutes": 371
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00107",
+      "battery_kwh": 52.06687898089172,
+      "power_kw": 32.802,
+      "initial_soc": 0.529448968298639,
+      "best": {
+        "max_kwh": 45.636394010852555,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.12350432935300619,
+        "earliest_power": "2025-05-20T19:46:06.926180",
+        "usable_minutes": 715
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00108",
+      "battery_kwh": 55.6022932763439,
+      "power_kw": 35.029,
+      "initial_soc": 0.8192467078684313,
+      "best": {
+        "max_kwh": 23.004575480017305,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.5862657073210208,
+        "earliest_power": "2025-05-20T11:47:57.790515",
+        "usable_minutes": 1030
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00109",
+      "battery_kwh": 60.245222929936304,
+      "power_kw": 37.954,
+      "initial_soc": 0.8911378225912303,
+      "best": {
+        "max_kwh": 31.03248524979416,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.4848971629520872,
+        "earliest_power": "2025-05-20T17:05:47.272950",
+        "usable_minutes": 917
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00110",
+      "battery_kwh": 45.33216560509554,
+      "power_kw": 28.559,
+      "initial_soc": 0.6592656260846724,
+      "best": {
+        "max_kwh": 34.19612668593134,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.24565424507124045,
+        "earliest_power": "2025-05-20T18:32:31.348839",
+        "usable_minutes": 1194
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00111",
+      "battery_kwh": 51.24394904458598,
+      "power_kw": 32.284,
+      "initial_soc": 0.8880654475992702,
+      "best": {
+        "max_kwh": 15.47035505113382,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.6981037695265546,
+        "earliest_power": "2025-05-20T20:52:47.863130",
+        "usable_minutes": 606
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00112",
+      "battery_kwh": 78.57841525563045,
+      "power_kw": 49.504,
+      "initial_soc": 0.7096785430179093,
+      "best": {
+        "max_kwh": 49.67799402682673,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 10,
+        "entry_soc": 0.3677908384228058,
+        "earliest_power": "2025-05-20T16:31:57.790515",
+        "usable_minutes": 732
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00113",
+      "battery_kwh": 71.89904458598726,
+      "power_kw": 45.296,
+      "initial_soc": 0.8599056413333306,
+      "best": {
+        "max_kwh": 25.627453721032808,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.6435633620919149,
+        "earliest_power": "2025-05-20T16:22:21.230822",
+        "usable_minutes": 1002
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00114",
+      "battery_kwh": 67.45253164556962,
+      "power_kw": 42.495,
+      "initial_soc": 0.867238096488808,
+      "best": {
+        "max_kwh": 18.605565278927394,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.724168021199106,
+        "earliest_power": "2025-05-20T15:15:14.626188",
+        "usable_minutes": 1368
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00115",
+      "battery_kwh": 65.96783439490446,
+      "power_kw": 41.56,
+      "initial_soc": 0.4424056690818081,
+      "best": {
+        "max_kwh": 47.49786625148554,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.2799844547397419,
+        "earliest_power": "2025-05-20T02:51:17.732531",
+        "usable_minutes": 1136
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00116",
+      "battery_kwh": 87.6939832319579,
+      "power_kw": 55.247,
+      "initial_soc": 0.8392663637537141,
+      "best": {
+        "max_kwh": 35.38122779419848,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.5965375674564561,
+        "earliest_power": "2025-05-20T15:10:18.738328",
+        "usable_minutes": 1112
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00117",
+      "battery_kwh": 68.1920382165605,
+      "power_kw": 42.961,
+      "initial_soc": 0.8300162090166321,
+      "best": {
+        "max_kwh": 23.769920069667837,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.6514267546281483,
+        "earliest_power": "2025-05-20T21:33:54.295764",
+        "usable_minutes": 271
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00118",
+      "battery_kwh": 54.65981012658227,
+      "power_kw": 34.436,
+      "initial_soc": 0.8972839668952087,
+      "best": {
+        "max_kwh": 19.315238616463624,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.6466281428396291,
+        "earliest_power": "2025-05-20T18:50:35.764259",
+        "usable_minutes": 1241
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00119",
+      "battery_kwh": 61.07163406214039,
+      "power_kw": 38.475,
+      "initial_soc": 0.4986823309813196,
+      "best": {
+        "max_kwh": 44.279434738472546,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.27495906375424284,
+        "earliest_power": "2025-05-20T15:56:36.994319",
+        "usable_minutes": 1031
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00120",
+      "battery_kwh": 53.72292993630573,
+      "power_kw": 33.845,
+      "initial_soc": 0.36358328028594317,
+      "best": {
+        "max_kwh": 40.91712789697281,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.2383675286235425,
+        "earliest_power": "2025-05-20T09:53:12.973295",
+        "usable_minutes": 1368
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00121",
+      "battery_kwh": 51.20063694267516,
+      "power_kw": 32.256,
+      "initial_soc": 0.8363721949504375,
+      "best": {
+        "max_kwh": 44.832776010322654,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 7,
+        "entry_soc": 0.12437073662739859,
+        "earliest_power": "2025-05-20T23:34:51.791750",
+        "usable_minutes": 513
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00122",
+      "battery_kwh": 72.26974522292994,
+      "power_kw": 45.53,
+      "initial_soc": 0.5685316153866898,
+      "best": {
+        "max_kwh": 48.9774980932594,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.3222959629623866,
+        "earliest_power": "2025-05-20T19:11:06.808142",
+        "usable_minutes": 872
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00123",
+      "battery_kwh": 69.27564524083512,
+      "power_kw": 43.644,
+      "initial_soc": 0.9256031874180156,
+      "best": {
+        "max_kwh": 28.146075916997436,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.5937089316288823,
+        "earliest_power": "2025-05-20T16:17:27.480548",
+        "usable_minutes": 830
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00124",
+      "battery_kwh": 49.64624773960217,
+      "power_kw": 31.277,
+      "initial_soc": 0.5018045402558298,
+      "best": {
+        "max_kwh": 43.31787076720408,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.12746939115300007,
+        "earliest_power": "2025-05-20T10:28:02.409872",
+        "usable_minutes": 1170
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00125",
+      "battery_kwh": 66.54097484793688,
+      "power_kw": 41.921,
+      "initial_soc": 0.31782435072200454,
+      "best": {
+        "max_kwh": 51.39318346668464,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.22764606944621435,
+        "earliest_power": "2025-05-20T10:42:39.509114",
+        "usable_minutes": 1295
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00126",
+      "battery_kwh": 86.78242643432516,
+      "power_kw": 54.673,
+      "initial_soc": 0.6960199805265934,
+      "best": {
+        "max_kwh": 37.09820982587337,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.5725147204319253,
+        "earliest_power": "2025-05-20T17:28:19.309911",
+        "usable_minutes": 1349
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00127",
+      "battery_kwh": 69.67484076433121,
+      "power_kw": 43.895,
+      "initial_soc": 0.5569327592531931,
+      "best": {
+        "max_kwh": 41.0709875788874,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.41053345614658426,
+        "earliest_power": "2025-05-20T15:12:10.863909",
+        "usable_minutes": 1314
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00128",
+      "battery_kwh": 65.17363965148775,
+      "power_kw": 41.059,
+      "initial_soc": 0.5976745501749071,
+      "best": {
+        "max_kwh": 41.286084695535976,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.36652172693882196,
+        "earliest_power": "2025-05-20T11:24:48.886913",
+        "usable_minutes": 1219
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00129",
+      "battery_kwh": 50.52197452229299,
+      "power_kw": 31.829,
+      "initial_soc": 0.6739569968553473,
+      "best": {
+        "max_kwh": 35.66943706133718,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 7,
+        "entry_soc": 0.2939817297600291,
+        "earliest_power": "2025-05-20T20:27:46.348887",
+        "usable_minutes": 891
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00130",
+      "battery_kwh": 74.02063126746671,
+      "power_kw": 46.633,
+      "initial_soc": 0.6865948211287042,
+      "best": {
+        "max_kwh": 32.039391722103595,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.5671559243215285,
+        "earliest_power": "2025-05-20T21:35:29.377800",
+        "usable_minutes": 1367
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00131",
+      "battery_kwh": 59.70429886569127,
+      "power_kw": 37.614,
+      "initial_soc": 0.8997406111322612,
+      "best": {
+        "max_kwh": 31.68892915977255,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.4692353856954443,
+        "earliest_power": "2025-05-20T13:16:00.733363",
+        "usable_minutes": 679
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00132",
+      "battery_kwh": 45.70286624203821,
+      "power_kw": 28.793,
+      "initial_soc": 0.9119648699503194,
+      "best": {
+        "max_kwh": 27.44146594224833,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.3995679440120708,
+        "earliest_power": "2025-05-20T13:50:00.733363",
+        "usable_minutes": 1042
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00133",
+      "battery_kwh": 75.84374486273221,
+      "power_kw": 47.782,
+      "initial_soc": 0.6169960813850089,
+      "best": {
+        "max_kwh": 44.88276278960887,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.40822064006938064,
+        "earliest_power": "2025-05-20T08:10:13.861862",
+        "usable_minutes": 1038
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00134",
+      "battery_kwh": 48.29777070063694,
+      "power_kw": 30.428,
+      "initial_soc": 0.4768790297007254,
+      "best": {
+        "max_kwh": 37.407519752272364,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.2254814412836027,
+        "earliest_power": "2025-05-20T17:00:52.982347",
+        "usable_minutes": 931
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00135",
+      "battery_kwh": 84.95931283905966,
+      "power_kw": 53.524,
+      "initial_soc": 0.3883674657128302,
+      "best": {
+        "max_kwh": 75.88709929203789,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 7,
+        "entry_soc": 0.10678303818449507,
+        "earliest_power": "2025-05-20T20:51:29.377800",
+        "usable_minutes": 579
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00136",
+      "battery_kwh": 55.14651487752753,
+      "power_kw": 34.742,
+      "initial_soc": 0.4996999382931867,
+      "best": {
+        "max_kwh": 54.01591259645918,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.020501790250558094,
+        "earliest_power": "2025-05-20T21:39:50.521017",
+        "usable_minutes": 419
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00137",
+      "battery_kwh": 42.73726114649681,
+      "power_kw": 26.924,
+      "initial_soc": 0.9843927988658973,
+      "best": {
+        "max_kwh": 23.11021868443152,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 8,
+        "entry_soc": 0.45924895361887574,
+        "earliest_power": "2025-05-20T20:27:10.771531",
+        "usable_minutes": 733
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00138",
+      "battery_kwh": 50.94076433121019,
+      "power_kw": 32.093,
+      "initial_soc": 0.420276955986636,
+      "best": {
+        "max_kwh": 46.20045254538008,
+        "station": "CS1",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.06148319395817792,
+        "earliest_power": "2025-05-20T23:51:21.955334",
+        "usable_minutes": 97
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00139",
+      "battery_kwh": 82.22464244616143,
+      "power_kw": 51.802,
+      "initial_soc": 0.9341587701354125,
+      "best": {
+        "max_kwh": 20.554215089527432,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.7500236610577443,
+        "earliest_power": "2025-05-20T19:57:49.967205",
+        "usable_minutes": 711
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00140",
+      "battery_kwh": 50.85414012738853,
+      "power_kw": 32.038,
+      "initial_soc": 0.7892700490857665,
+      "best": {
+        "max_kwh": 21.358273618336465,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.5800091484226368,
+        "earliest_power": "2025-05-20T07:19:56.098663",
+        "usable_minutes": 1141
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00141",
+      "battery_kwh": 48.66847133757962,
+      "power_kw": 30.661,
+      "initial_soc": 0.6673655626361511,
+      "best": {
+        "max_kwh": 40.90918133832933,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.15943155365266026,
+        "earliest_power": "2025-05-20T14:53:12.242830",
+        "usable_minutes": 770
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00142",
+      "battery_kwh": 53.51910828025478,
+      "power_kw": 33.717,
+      "initial_soc": 0.5396617429236483,
+      "best": {
+        "max_kwh": 45.130767445949736,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.15673543718963306,
+        "earliest_power": "2025-05-20T12:33:26.572597",
+        "usable_minutes": 1104
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00143",
+      "battery_kwh": 61.14872611464968,
+      "power_kw": 38.524,
+      "initial_soc": 0.6500832123007019,
+      "best": {
+        "max_kwh": 46.11733757153733,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.24581687139204708,
+        "earliest_power": "2025-05-20T19:10:12.242830",
+        "usable_minutes": 715
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00144",
+      "battery_kwh": 64.262082853855,
+      "power_kw": 40.485,
+      "initial_soc": 0.6632114749164972,
+      "best": {
+        "max_kwh": 41.691858693333565,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.35122148486613336,
+        "earliest_power": "2025-05-20T15:29:01.477627",
+        "usable_minutes": 766
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00145",
+      "battery_kwh": 56.05807167516028,
+      "power_kw": 35.317,
+      "initial_soc": 0.4215122802394371,
+      "best": {
+        "max_kwh": 51.638572326755316,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 7,
+        "entry_soc": 0.026994463936857588,
+        "earliest_power": "2025-05-20T22:45:28.846287",
+        "usable_minutes": 95
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00146",
+      "battery_kwh": 37.91815286624204,
+      "power_kw": 23.888,
+      "initial_soc": 0.7546234576277383,
+      "best": {
+        "max_kwh": 25.592470307385383,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.3250602053938662,
+        "earliest_power": "2025-05-20T18:27:29.486787",
+        "usable_minutes": 1102
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00147",
+      "battery_kwh": 52.153028933092216,
+      "power_kw": 32.856,
+      "initial_soc": 0.5491798318007236,
+      "best": {
+        "max_kwh": 39.08822060989557,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.25050909967199897,
+        "earliest_power": "2025-05-20T21:46:18.881324",
+        "usable_minutes": 631
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00148",
+      "battery_kwh": 70.41624203821655,
+      "power_kw": 44.362,
+      "initial_soc": 0.5785277981344621,
+      "best": {
+        "max_kwh": 43.028653877994415,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.38893850860939505,
+        "earliest_power": "2025-05-20T13:21:52.085662",
+        "usable_minutes": 899
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00149",
+      "battery_kwh": 52.45668789808917,
+      "power_kw": 33.048,
+      "initial_soc": 0.6355337386292887,
+      "best": {
+        "max_kwh": 37.517256674321985,
+        "station": "CS9",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.2847955489067655,
+        "earliest_power": "2025-05-20T17:38:35.164697",
+        "usable_minutes": 895
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00150",
+      "battery_kwh": 51.1503164556962,
+      "power_kw": 32.225,
+      "initial_soc": 0.8424884721928944,
+      "best": {
+        "max_kwh": 15.195552168386557,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.7029235941961733,
+        "earliest_power": "2025-05-20T22:48:47.812700",
+        "usable_minutes": 1300
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00151",
+      "battery_kwh": 59.22611464968153,
+      "power_kw": 37.312,
+      "initial_soc": 0.5991338462132186,
+      "best": {
+        "max_kwh": 51.9438999267072,
+        "station": "CS4",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.12295614470150762,
+        "earliest_power": "2025-05-20T23:59:22.216201",
+        "usable_minutes": 125
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00152",
+      "battery_kwh": 50.147603978300175,
+      "power_kw": 31.593,
+      "initial_soc": 0.5585214672037956,
+      "best": {
+        "max_kwh": 34.31746952631924,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 2,
+        "entry_soc": 0.3156708037104013,
+        "earliest_power": "2025-05-20T10:28:54.295764",
+        "usable_minutes": 1346
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00153",
+      "battery_kwh": 76.75530166036495,
+      "power_kw": 48.356,
+      "initial_soc": 0.8766916643001068,
+      "best": {
+        "max_kwh": 24.005931015591717,
+        "station": "CS10",
+        "candidate": "parking",
+        "leg_index": 5,
+        "entry_soc": 0.6872407443356067,
+        "earliest_power": "2025-05-20T17:57:58.303051",
+        "usable_minutes": 793
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00154",
+      "battery_kwh": 58.79274206805852,
+      "power_kw": 37.039,
+      "initial_soc": 0.6409995042948211,
+      "best": {
+        "max_kwh": 41.94181641275543,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 6,
+        "entry_soc": 0.28661574647762555,
+        "earliest_power": "2025-05-20T16:37:25.588950",
+        "usable_minutes": 974
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00155",
+      "battery_kwh": 62.89474765740589,
+      "power_kw": 39.624,
+      "initial_soc": 0.32555194302103674,
+      "best": {
+        "max_kwh": 60.48886254064365,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 3,
+        "entry_soc": 0.038252560132164604,
+        "earliest_power": "2025-05-20T06:38:53.483147",
+        "usable_minutes": 288
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00156",
+      "battery_kwh": 58.410828025477706,
+      "power_kw": 36.799,
+      "initial_soc": 0.8335677776328179,
+      "best": {
+        "max_kwh": 40.03277671257488,
+        "station": "CS8",
+        "candidate": "parking",
+        "leg_index": 7,
+        "entry_soc": 0.31463432267877905,
+        "earliest_power": "2025-05-20T20:35:49.912979",
+        "usable_minutes": 632
+      }
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00157",
+      "battery_kwh": 65.59713375796179,
+      "power_kw": 41.326,
+      "initial_soc": 0.9480616843851817,
+      "best": {
+        "max_kwh": 15.25364453623202,
+        "station": "CS2",
+        "candidate": "parking",
+        "leg_index": 4,
+        "entry_soc": 0.767464770754856,
+        "earliest_power": "2025-05-20T20:38:29.377800",
+        "usable_minutes": 1329
+      }
+    }
+  ]
+}

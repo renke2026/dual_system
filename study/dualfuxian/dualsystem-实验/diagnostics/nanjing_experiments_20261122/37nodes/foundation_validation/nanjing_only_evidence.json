@@ -1,0 +1,4314 @@
+{
+  "traffic_scope": "In-area road-active operating-EV minutes vs moving taxi GPS minutes, both normalized by day",
+  "charging_reference": {
+    "source": "https://doi.org/10.3390/su16114842",
+    "scope": "Passenger-operating EV fast-charge orders, downtown Nanjing, March to August 2021",
+    "duration_min_bands": [
+      "<20",
+      "20–90",
+      ">90–120"
+    ],
+    "duration_counts": [
+      400127,
+      6647523,
+      1304983
+    ],
+    "energy_kwh_bands": [
+      "<10",
+      "10–20",
+      "20–40",
+      "40–60",
+      "60–90",
+      ">90–200"
+    ],
+    "energy_counts": [
+      35243,
+      1416372,
+      3896355,
+      1707807,
+      1173346,
+      1185219
+    ]
+  },
+  "feeder_reference": "V2Sim B0 engineering feeder; independent balanced AC sweep at the metered nodal loads",
+  "private_charge_start_reference": {
+    "source": "https://doi.org/10.46830/wrirpt.19.00061",
+    "pdf_sha256": "5f26000c57c901eb9f603a2203c0e69b150223bfd1916e667225fa56b3487939",
+    "figure": "Figure 11 on printed page 35",
+    "observed_year": 2018,
+    "scope": "Nanjing private PEV charging starts, all charging modes combined, daily-average shares",
+    "method": "The Nanjing legend color and 24 line vertices were checked against Figure 11. The vertical axes at 0% and 9% give the percent scale.",
+    "percent_by_hour": [
+      2.712,
+      1.583,
+      0.798,
+      0.503,
+      0.454,
+      0.65,
+      0.994,
+      2.957,
+      4.724,
+      6.295,
+      6.639,
+      6.295,
+      5.902,
+      6.442,
+      5.951,
+      6.786,
+      6.737,
+      7.08,
+      5.461,
+      5.068,
+      4.773,
+      5.362,
+      3.448,
+      2.614
+    ],
+    "peak_hour": 17
+  },
+  "runs": [
+    {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\matched_slow_and_fast_rule\\results\\results\\20261123_011113_601624\\run_manifest.json",
+      "seed": 42,
+      "policy": "pure_rule",
+      "controlled_vehicles": 320,
+      "traffic_only_vehicles": 9680,
+      "policy_vehicle_counts": {
+        "pure_rule": 320
+      },
+      "activity_outcomes": {
+        "planned": 1245,
+        "arrived": 1245,
+        "on_time": 1214,
+        "late_minutes": 2585.4333333333334,
+        "late_by_at_least_hour": 16,
+        "outcome_counts": {
+          "arrived": 1245
+        },
+        "unfinished_reasons": {},
+        "assigned_policy": {
+          "planned": 120,
+          "arrived": 120,
+          "on_time": 114,
+          "late_minutes": 635.3333333333333,
+          "late_by_at_least_hour": 5,
+          "outcome_counts": {
+            "arrived": 120
+          },
+          "unfinished_reasons": {}
+        },
+        "daily_mileage_km_by_role": {
+          "COMMUTER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              17.053649999999998,
+              24.242265,
+              35.557695
+            ]
+          },
+          "GIG_WORKER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              59.5514375,
+              77.11946499999999,
+              93.4737825
+            ]
+          }
+        }
+      },
+      "background_activity_outcomes": {
+        "day": 1,
+        "vehicles_with_planned_itineraries": 9680,
+        "scheduled_for_day": 30704,
+        "arrived_during_day": 30703,
+        "on_road_at_cutoff": 1,
+        "awaiting_road_insertion_at_cutoff": 0,
+        "collision_aborted_road_legs": 0
+      },
+      "traffic": {
+        "reference": {
+          "source": "https://doi.org/10.17632/v7pspdn6sh.1",
+          "date": "2019-10-18",
+          "gps_sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2",
+          "case_bounding_box": [
+            118.57614,
+            31.9337,
+            118.95954,
+            32.1965
+          ],
+          "unique_local_moving_taxis": 6883,
+          "moving_vehicle_minutes_by_hour": [
+            13356,
+            11327,
+            10812,
+            13276,
+            21653,
+            23951,
+            28787,
+            26421,
+            31739,
+            36774,
+            33710,
+            30755,
+            37334,
+            42545,
+            44524,
+            34310,
+            29535,
+            27760,
+            25745,
+            23681,
+            20636,
+            18059,
+            15241,
+            12635
+          ],
+          "screen": {
+            "records": 3742439,
+            "in_extent_records": 1678155,
+            "outside_day": 12510
+          }
+        },
+        "simulated_operating_road_minutes_by_hour": [
+          415,
+          269,
+          319,
+          375,
+          510,
+          819,
+          636,
+          732,
+          932,
+          1121,
+          744,
+          664,
+          826,
+          732,
+          712,
+          542,
+          356,
+          339,
+          480,
+          471,
+          551,
+          321,
+          141,
+          74
+        ],
+        "reference_peak_hour": 14,
+        "simulated_peak_hour": 9,
+        "distance": {
+          "jsd_bits": 0.019178821378506912,
+          "common_part": 0.8727300406337628
+        }
+      },
+      "operating_ev_public_fast_charge": {
+        "all_operating_evs": {
+          "completed_sessions": 93,
+          "duration_counts": [
+            11,
+            78,
+            2
+          ],
+          "energy_counts": [
+            4,
+            35,
+            46,
+            8,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.05367604256052057,
+          "energy_jsd_bits": 0.19046658843798364
+        },
+        "policy_operating_evs": {
+          "completed_sessions": 9,
+          "duration_counts": [
+            0,
+            9,
+            0
+          ],
+          "energy_counts": [
+            0,
+            3,
+            6,
+            0,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.11045784049142097,
+          "energy_jsd_bits": 0.2649345184766827
+        }
+      },
+      "operating_ev_fast_charge_station_visits": {
+        "all_operating_evs": {
+          "visits": 93,
+          "connected_without_energy": 0,
+          "delivery_started": 93,
+          "outcomes": {
+            "completed": 93
+          }
+        },
+        "policy_operating_evs": {
+          "visits": 9,
+          "connected_without_energy": 0,
+          "delivery_started": 9,
+          "outcomes": {
+            "completed": 9
+          }
+        }
+      },
+      "positive_power_starts_by_hour": {
+        "COMMUTER": {
+          "FCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            13,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            11,
+            11,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "SCS": [
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            54,
+            0
+          ]
+        },
+        "GIG_WORKER": {
+          "FCS": [
+            5,
+            2,
+            3,
+            2,
+            3,
+            3,
+            7,
+            6,
+            13,
+            7,
+            1,
+            7,
+            7,
+            4,
+            3,
+            5,
+            4,
+            2,
+            3,
+            2,
+            3,
+            0,
+            1,
+            0
+          ],
+          "SCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metered_charging": {
+        "energy_kwh": 2933.4647298666505,
+        "session_energy_kwh": 2933.4300000000003,
+        "meter_difference_kwh": -0.03472986665019562,
+        "meter_rounding_kwh": 1.1350240010000001,
+        "meter_balanced": true,
+        "battery_balance_kwh": {
+          "controlled": -4.092726157978177e-12,
+          "background": 0.0
+        },
+        "controlled_initial_battery_kwh": 6424.813571015346,
+        "controlled_final_battery_kwh": 6521.186683204688,
+        "controlled_battery_reset_kwh": null,
+        "curtailed_energy_kwh": 0.0,
+        "sessions_with_power": 227,
+        "completed_sessions": 173,
+        "connections_ended_without_power": 0,
+        "completed_by_role": {
+          "GIG_WORKER": 93,
+          "COMMUTER": 80
+        },
+        "completed_by_type": {
+          "FCS": 143,
+          "SCS": 30
+        },
+        "completed_starts_by_hour": [
+          35,
+          2,
+          3,
+          2,
+          3,
+          3,
+          8,
+          19,
+          23,
+          7,
+          1,
+          7,
+          7,
+          4,
+          3,
+          5,
+          15,
+          13,
+          7,
+          2,
+          3,
+          0,
+          1,
+          0
+        ],
+        "completed_early_energy_kwh": 492.33,
+        "assigned_policy_session_kwh": 302.63,
+        "assigned_policy_session_cost": 544.7199999999999,
+        "cost": 5917.060000000004,
+        "minimum_voltage_pu": 1.0754374436208052,
+        "solver_steps": {
+          "optimal": 1440
+        },
+        "steps_above_branch_current_limit": 0,
+        "steps_below_curtailment_threshold": 0
+      },
+      "engineering_feeder_verification": {
+        "run_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\matched_slow_and_fast_rule\\results\\results\\20261123_011113_601624\\run_manifest.json",
+        "base_voltage_kv": 35.0,
+        "slack_voltage_pu": {
+          "b1": 1.1
+        },
+        "intervals": 1440,
+        "nodes_per_interval": 33,
+        "max_system_meter_balance_error_mw": 4.000001219139904e-09,
+        "max_abs_voltage_difference_pu": 0.00019453584734585583,
+        "voltage_rmse_pu": 7.455835659095609e-05,
+        "min_ac_voltage_pu": 1.075243386986842,
+        "min_logged_voltage_pu": 1.075437444,
+        "max_ac_voltage_pu": 1.1,
+        "ac_thermal_violations": 0,
+        "max_ac_feeder_loss_kw": 125.61261121703008,
+        "metered_ev_energy_kwh": 2933.464729866667,
+        "peak_ev_load_mw": 0.518275
+      },
+      "private_charge_start_time": {
+        "simulated_counts_by_hour": [
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          13,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          11,
+          4,
+          0,
+          0,
+          0,
+          54,
+          0
+        ],
+        "simulated_peak_hour": 22,
+        "distance": {
+          "jsd_bits": 0.544732650191455,
+          "common_part": 0.3132642649386265
+        },
+        "timing_prior_used": false
+      }
+    },
+    {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\early_unplug_dual\\results\\results\\20261123_014435_348301\\run_manifest.json",
+      "seed": 42,
+      "policy": "full",
+      "controlled_vehicles": 320,
+      "traffic_only_vehicles": 9680,
+      "policy_vehicle_counts": {
+        "pure_rule": 288,
+        "full": 32
+      },
+      "activity_outcomes": {
+        "planned": 1245,
+        "arrived": 1244,
+        "on_time": 1199,
+        "late_minutes": 1906.3333333333335,
+        "late_by_at_least_hour": 9,
+        "outcome_counts": {
+          "arrived": 1244,
+          "IDLE": 1
+        },
+        "unfinished_reasons": {
+          "day_close_idle": 1
+        },
+        "assigned_policy": {
+          "planned": 120,
+          "arrived": 119,
+          "on_time": 100,
+          "late_minutes": 538.1166666666667,
+          "late_by_at_least_hour": 3,
+          "outcome_counts": {
+            "arrived": 119,
+            "IDLE": 1
+          },
+          "unfinished_reasons": {
+            "day_close_idle": 1
+          }
+        },
+        "daily_mileage_km_by_role": {
+          "COMMUTER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              17.4838425,
+              25.28166,
+              36.084762500000004
+            ]
+          },
+          "GIG_WORKER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              60.476712500000005,
+              79.05713500000002,
+              100.33532499999998
+            ]
+          }
+        }
+      },
+      "background_activity_outcomes": {
+        "day": 1,
+        "vehicles_with_planned_itineraries": 9680,
+        "scheduled_for_day": 30704,
+        "arrived_during_day": 30704,
+        "on_road_at_cutoff": 0,
+        "awaiting_road_insertion_at_cutoff": 0,
+        "collision_aborted_road_legs": 0
+      },
+      "traffic": {
+        "reference": {
+          "source": "https://doi.org/10.17632/v7pspdn6sh.1",
+          "date": "2019-10-18",
+          "gps_sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2",
+          "case_bounding_box": [
+            118.57614,
+            31.9337,
+            118.95954,
+            32.1965
+          ],
+          "unique_local_moving_taxis": 6883,
+          "moving_vehicle_minutes_by_hour": [
+            13356,
+            11327,
+            10812,
+            13276,
+            21653,
+            23951,
+            28787,
+            26421,
+            31739,
+            36774,
+            33710,
+            30755,
+            37334,
+            42545,
+            44524,
+            34310,
+            29535,
+            27760,
+            25745,
+            23681,
+            20636,
+            18059,
+            15241,
+            12635
+          ],
+          "screen": {
+            "records": 3742439,
+            "in_extent_records": 1678155,
+            "outside_day": 12510
+          }
+        },
+        "simulated_operating_road_minutes_by_hour": [
+          413,
+          276,
+          317,
+          381,
+          501,
+          833,
+          601,
+          718,
+          944,
+          1126,
+          720,
+          651,
+          825,
+          769,
+          760,
+          542,
+          366,
+          383,
+          501,
+          463,
+          550,
+          306,
+          144,
+          90
+        ],
+        "reference_peak_hour": 14,
+        "simulated_peak_hour": 9,
+        "distance": {
+          "jsd_bits": 0.017181098870091054,
+          "common_part": 0.8800570941665105
+        }
+      },
+      "operating_ev_public_fast_charge": {
+        "all_operating_evs": {
+          "completed_sessions": 113,
+          "duration_counts": [
+            33,
+            76,
+            2
+          ],
+          "energy_counts": [
+            24,
+            40,
+            41,
+            8,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.12066479673138641,
+          "energy_jsd_bits": 0.26949886912102394
+        },
+        "policy_operating_evs": {
+          "completed_sessions": 29,
+          "duration_counts": [
+            22,
+            7,
+            0
+          ],
+          "energy_counts": [
+            20,
+            8,
+            1,
+            0,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.4629933244533702,
+          "energy_jsd_bits": 0.6958600516784692
+        }
+      },
+      "operating_ev_fast_charge_station_visits": {
+        "all_operating_evs": {
+          "visits": 141,
+          "connected_without_energy": 28,
+          "delivery_started": 113,
+          "outcomes": {
+            "completed": 141
+          }
+        },
+        "policy_operating_evs": {
+          "visits": 57,
+          "connected_without_energy": 28,
+          "delivery_started": 29,
+          "outcomes": {
+            "completed": 57
+          }
+        }
+      },
+      "positive_power_starts_by_hour": {
+        "COMMUTER": {
+          "FCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            13,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            11,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "SCS": [
+            30,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            55,
+            0
+          ]
+        },
+        "GIG_WORKER": {
+          "FCS": [
+            6,
+            3,
+            4,
+            1,
+            4,
+            2,
+            7,
+            5,
+            16,
+            8,
+            2,
+            5,
+            9,
+            5,
+            4,
+            7,
+            6,
+            3,
+            3,
+            1,
+            6,
+            2,
+            2,
+            2
+          ],
+          "SCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metered_charging": {
+        "energy_kwh": 2912.7300790499944,
+        "session_energy_kwh": 2912.6900000000005,
+        "meter_difference_kwh": -0.04007904999389211,
+        "meter_rounding_kwh": 1.440024001,
+        "meter_balanced": true,
+        "battery_balance_kwh": {
+          "controlled": -4.092726157978177e-12,
+          "background": 0.0
+        },
+        "controlled_initial_battery_kwh": 6424.813571015346,
+        "controlled_final_battery_kwh": 6448.0104287976,
+        "controlled_battery_reset_kwh": null,
+        "curtailed_energy_kwh": 0.0,
+        "sessions_with_power": 248,
+        "completed_sessions": 197,
+        "connections_ended_without_power": 40,
+        "completed_by_role": {
+          "GIG_WORKER": 113,
+          "COMMUTER": 84
+        },
+        "completed_by_type": {
+          "FCS": 161,
+          "SCS": 36
+        },
+        "completed_starts_by_hour": [
+          36,
+          4,
+          4,
+          1,
+          4,
+          2,
+          8,
+          18,
+          26,
+          8,
+          2,
+          5,
+          9,
+          5,
+          4,
+          7,
+          15,
+          15,
+          7,
+          1,
+          6,
+          2,
+          6,
+          2
+        ],
+        "completed_early_energy_kwh": 484.54,
+        "assigned_policy_session_kwh": 286.74,
+        "assigned_policy_session_cost": 525.94,
+        "cost": 5885.090000000004,
+        "minimum_voltage_pu": 1.0754935341995584,
+        "solver_steps": {
+          "optimal": 1440
+        },
+        "steps_above_branch_current_limit": 0,
+        "steps_below_curtailment_threshold": 0
+      },
+      "engineering_feeder_verification": {
+        "run_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\early_unplug_dual\\results\\results\\20261123_014435_348301\\run_manifest.json",
+        "base_voltage_kv": 35.0,
+        "slack_voltage_pu": {
+          "b1": 1.1
+        },
+        "intervals": 1440,
+        "nodes_per_interval": 33,
+        "max_system_meter_balance_error_mw": 4.000000330961484e-09,
+        "max_abs_voltage_difference_pu": 0.00019343556200146494,
+        "voltage_rmse_pu": 7.461372664203758e-05,
+        "min_ac_voltage_pu": 1.0753000984379986,
+        "min_logged_voltage_pu": 1.075493534,
+        "max_ac_voltage_pu": 1.1,
+        "ac_thermal_violations": 0,
+        "max_ac_feeder_loss_kw": 125.4575125236363,
+        "metered_ev_energy_kwh": 2912.73007905,
+        "peak_ev_load_mw": 0.520777385
+      },
+      "private_charge_start_time": {
+        "simulated_counts_by_hour": [
+          30,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          13,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9,
+          12,
+          4,
+          0,
+          0,
+          0,
+          55,
+          0
+        ],
+        "simulated_peak_hour": 22,
+        "distance": {
+          "jsd_bits": 0.5388832961659263,
+          "common_part": 0.3198451973943852
+        },
+        "timing_prior_used": false
+      }
+    },
+    {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\timing_calibrated_rule\\results\\results\\20261123_015616_332616\\run_manifest.json",
+      "seed": 42,
+      "policy": "pure_rule",
+      "controlled_vehicles": 320,
+      "traffic_only_vehicles": 9680,
+      "policy_vehicle_counts": {
+        "pure_rule": 320
+      },
+      "activity_outcomes": {
+        "planned": 1245,
+        "arrived": 1245,
+        "on_time": 1211,
+        "late_minutes": 2506.249999999999,
+        "late_by_at_least_hour": 15,
+        "outcome_counts": {
+          "arrived": 1245
+        },
+        "unfinished_reasons": {},
+        "assigned_policy": {
+          "planned": 120,
+          "arrived": 120,
+          "on_time": 113,
+          "late_minutes": 301.35,
+          "late_by_at_least_hour": 2,
+          "outcome_counts": {
+            "arrived": 120
+          },
+          "unfinished_reasons": {}
+        },
+        "daily_mileage_km_by_role": {
+          "COMMUTER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              17.053649999999998,
+              24.242265,
+              35.557695
+            ]
+          },
+          "GIG_WORKER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              59.55033,
+              77.11802,
+              93.478005
+            ]
+          }
+        }
+      },
+      "background_activity_outcomes": {
+        "day": 1,
+        "vehicles_with_planned_itineraries": 9680,
+        "scheduled_for_day": 30704,
+        "arrived_during_day": 30704,
+        "on_road_at_cutoff": 0,
+        "awaiting_road_insertion_at_cutoff": 0,
+        "collision_aborted_road_legs": 0
+      },
+      "traffic": {
+        "reference": {
+          "source": "https://doi.org/10.17632/v7pspdn6sh.1",
+          "date": "2019-10-18",
+          "gps_sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2",
+          "case_bounding_box": [
+            118.57614,
+            31.9337,
+            118.95954,
+            32.1965
+          ],
+          "unique_local_moving_taxis": 6883,
+          "moving_vehicle_minutes_by_hour": [
+            13356,
+            11327,
+            10812,
+            13276,
+            21653,
+            23951,
+            28787,
+            26421,
+            31739,
+            36774,
+            33710,
+            30755,
+            37334,
+            42545,
+            44524,
+            34310,
+            29535,
+            27760,
+            25745,
+            23681,
+            20636,
+            18059,
+            15241,
+            12635
+          ],
+          "screen": {
+            "records": 3742439,
+            "in_extent_records": 1678155,
+            "outside_day": 12510
+          }
+        },
+        "simulated_operating_road_minutes_by_hour": [
+          451,
+          177,
+          267,
+          340,
+          387,
+          602,
+          640,
+          445,
+          635,
+          835,
+          907,
+          716,
+          710,
+          896,
+          848,
+          690,
+          618,
+          503,
+          423,
+          606,
+          444,
+          385,
+          254,
+          87
+        ],
+        "reference_peak_hour": 14,
+        "simulated_peak_hour": 10,
+        "distance": {
+          "jsd_bits": 0.007254611693092916,
+          "common_part": 0.9312100950386563
+        }
+      },
+      "operating_ev_public_fast_charge": {
+        "all_operating_evs": {
+          "completed_sessions": 93,
+          "duration_counts": [
+            11,
+            78,
+            2
+          ],
+          "energy_counts": [
+            4,
+            35,
+            46,
+            8,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.05367604256052057,
+          "energy_jsd_bits": 0.19046658843798364
+        },
+        "policy_operating_evs": {
+          "completed_sessions": 9,
+          "duration_counts": [
+            0,
+            9,
+            0
+          ],
+          "energy_counts": [
+            0,
+            3,
+            6,
+            0,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.11045784049142097,
+          "energy_jsd_bits": 0.2649345184766827
+        }
+      },
+      "operating_ev_fast_charge_station_visits": {
+        "all_operating_evs": {
+          "visits": 93,
+          "connected_without_energy": 0,
+          "delivery_started": 93,
+          "outcomes": {
+            "completed": 93
+          }
+        },
+        "policy_operating_evs": {
+          "visits": 9,
+          "connected_without_energy": 0,
+          "delivery_started": 9,
+          "outcomes": {
+            "completed": 9
+          }
+        }
+      },
+      "positive_power_starts_by_hour": {
+        "COMMUTER": {
+          "FCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            13,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            11,
+            11,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "SCS": [
+            8,
+            3,
+            3,
+            4,
+            4,
+            3,
+            2,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            3,
+            0,
+            5,
+            10,
+            11
+          ]
+        },
+        "GIG_WORKER": {
+          "FCS": [
+            3,
+            1,
+            4,
+            1,
+            1,
+            3,
+            6,
+            5,
+            7,
+            7,
+            8,
+            6,
+            5,
+            8,
+            4,
+            3,
+            2,
+            8,
+            2,
+            3,
+            1,
+            4,
+            1,
+            0
+          ],
+          "SCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metered_charging": {
+        "energy_kwh": 2827.736786433328,
+        "session_energy_kwh": 2827.6899999999996,
+        "meter_difference_kwh": -0.046786433328179555,
+        "meter_rounding_kwh": 1.025024001,
+        "meter_balanced": true,
+        "battery_balance_kwh": {
+          "controlled": 2.5920599000528455e-11,
+          "background": 0.0
+        },
+        "controlled_initial_battery_kwh": 6424.813571015346,
+        "controlled_final_battery_kwh": 6415.590749386195,
+        "controlled_battery_reset_kwh": null,
+        "curtailed_energy_kwh": 0.0,
+        "sessions_with_power": 204,
+        "completed_sessions": 173,
+        "connections_ended_without_power": 0,
+        "completed_by_role": {
+          "GIG_WORKER": 93,
+          "COMMUTER": 80
+        },
+        "completed_by_type": {
+          "FCS": 143,
+          "SCS": 30
+        },
+        "completed_starts_by_hour": [
+          11,
+          4,
+          7,
+          5,
+          5,
+          6,
+          9,
+          21,
+          17,
+          7,
+          8,
+          6,
+          5,
+          8,
+          4,
+          3,
+          13,
+          19,
+          6,
+          3,
+          1,
+          4,
+          1,
+          0
+        ],
+        "completed_early_energy_kwh": 356.63000000000005,
+        "assigned_policy_session_kwh": 300.03999999999996,
+        "assigned_policy_session_cost": 610.92,
+        "cost": 5899.299999999997,
+        "minimum_voltage_pu": 1.0753926583881641,
+        "solver_steps": {
+          "optimal": 1440
+        },
+        "steps_above_branch_current_limit": 0,
+        "steps_below_curtailment_threshold": 0
+      },
+      "engineering_feeder_verification": {
+        "run_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\timing_calibrated_rule\\results\\results\\20261123_015616_332616\\run_manifest.json",
+        "base_voltage_kv": 35.0,
+        "slack_voltage_pu": {
+          "b1": 1.1
+        },
+        "intervals": 1440,
+        "nodes_per_interval": 33,
+        "max_system_meter_balance_error_mw": 4.000002107318323e-09,
+        "max_abs_voltage_difference_pu": 0.00019475027226212305,
+        "voltage_rmse_pu": 7.477113644721105e-05,
+        "min_ac_voltage_pu": 1.0751994021497768,
+        "min_logged_voltage_pu": 1.075392658,
+        "max_ac_voltage_pu": 1.1,
+        "ac_thermal_violations": 0,
+        "max_ac_feeder_loss_kw": 126.41322985721212,
+        "metered_ev_energy_kwh": 2827.7367864333332,
+        "peak_ev_load_mw": 0.490471
+      },
+      "private_charge_start_time": {
+        "simulated_counts_by_hour": [
+          8,
+          3,
+          3,
+          4,
+          4,
+          3,
+          3,
+          16,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          11,
+          6,
+          3,
+          0,
+          5,
+          10,
+          11
+        ],
+        "simulated_peak_hour": 7,
+        "distance": {
+          "jsd_bits": 0.35214936166601707,
+          "common_part": 0.47786416340113913
+        },
+        "timing_prior_used": true
+      }
+    },
+    {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\calibrated_foundation_rule\\results\\results\\20261123_015940_867957\\run_manifest.json",
+      "seed": 42,
+      "policy": "pure_rule",
+      "controlled_vehicles": 320,
+      "traffic_only_vehicles": 9680,
+      "policy_vehicle_counts": {
+        "pure_rule": 320
+      },
+      "activity_outcomes": {
+        "planned": 1245,
+        "arrived": 1245,
+        "on_time": 1210,
+        "late_minutes": 1872.133333333334,
+        "late_by_at_least_hour": 10,
+        "outcome_counts": {
+          "arrived": 1245
+        },
+        "unfinished_reasons": {},
+        "assigned_policy": {
+          "planned": 120,
+          "arrived": 120,
+          "on_time": 113,
+          "late_minutes": 403.68333333333334,
+          "late_by_at_least_hour": 2,
+          "outcome_counts": {
+            "arrived": 120
+          },
+          "unfinished_reasons": {}
+        },
+        "daily_mileage_km_by_role": {
+          "COMMUTER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              17.053649999999998,
+              24.242265,
+              35.557695
+            ]
+          },
+          "GIG_WORKER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              55.81681,
+              77.224665,
+              93.0449025
+            ]
+          }
+        }
+      },
+      "background_activity_outcomes": {
+        "day": 1,
+        "vehicles_with_planned_itineraries": 9680,
+        "scheduled_for_day": 30704,
+        "arrived_during_day": 30702,
+        "on_road_at_cutoff": 2,
+        "awaiting_road_insertion_at_cutoff": 0,
+        "collision_aborted_road_legs": 0
+      },
+      "traffic": {
+        "reference": {
+          "source": "https://doi.org/10.17632/v7pspdn6sh.1",
+          "date": "2019-10-18",
+          "gps_sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2",
+          "case_bounding_box": [
+            118.57614,
+            31.9337,
+            118.95954,
+            32.1965
+          ],
+          "unique_local_moving_taxis": 6883,
+          "moving_vehicle_minutes_by_hour": [
+            13356,
+            11327,
+            10812,
+            13276,
+            21653,
+            23951,
+            28787,
+            26421,
+            31739,
+            36774,
+            33710,
+            30755,
+            37334,
+            42545,
+            44524,
+            34310,
+            29535,
+            27760,
+            25745,
+            23681,
+            20636,
+            18059,
+            15241,
+            12635
+          ],
+          "screen": {
+            "records": 3742439,
+            "in_extent_records": 1678155,
+            "outside_day": 12510
+          }
+        },
+        "simulated_operating_road_minutes_by_hour": [
+          448,
+          187,
+          257,
+          372,
+          410,
+          572,
+          606,
+          453,
+          640,
+          868,
+          917,
+          674,
+          727,
+          856,
+          881,
+          692,
+          588,
+          495,
+          382,
+          508,
+          397,
+          385,
+          239,
+          94
+        ],
+        "reference_peak_hour": 14,
+        "simulated_peak_hour": 10,
+        "distance": {
+          "jsd_bits": 0.006994005488995517,
+          "common_part": 0.9360801148445936
+        }
+      },
+      "operating_ev_public_fast_charge": {
+        "all_operating_evs": {
+          "completed_sessions": 72,
+          "duration_counts": [
+            4,
+            64,
+            3
+          ],
+          "energy_counts": [
+            2,
+            17,
+            42,
+            11,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.027729917613022716,
+          "energy_jsd_bits": 0.15096453641819976
+        },
+        "policy_operating_evs": {
+          "completed_sessions": 9,
+          "duration_counts": [
+            0,
+            9,
+            0
+          ],
+          "energy_counts": [
+            0,
+            3,
+            5,
+            1,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.11045784049142097,
+          "energy_jsd_bits": 0.16635034537312982
+        }
+      },
+      "operating_ev_fast_charge_station_visits": {
+        "all_operating_evs": {
+          "visits": 72,
+          "connected_without_energy": 0,
+          "delivery_started": 72,
+          "outcomes": {
+            "completed": 72
+          }
+        },
+        "policy_operating_evs": {
+          "visits": 9,
+          "connected_without_energy": 0,
+          "delivery_started": 9,
+          "outcomes": {
+            "completed": 9
+          }
+        }
+      },
+      "positive_power_starts_by_hour": {
+        "COMMUTER": {
+          "FCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            13,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            11,
+            11,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "SCS": [
+            8,
+            3,
+            3,
+            4,
+            4,
+            3,
+            2,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            3,
+            1,
+            4,
+            10,
+            11
+          ]
+        },
+        "GIG_WORKER": {
+          "FCS": [
+            2,
+            0,
+            3,
+            2,
+            1,
+            1,
+            5,
+            3,
+            6,
+            11,
+            6,
+            4,
+            4,
+            5,
+            6,
+            5,
+            4,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "SCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metered_charging": {
+        "energy_kwh": 2610.8515033166673,
+        "session_energy_kwh": 2610.83,
+        "meter_difference_kwh": -0.02150331666734928,
+        "meter_rounding_kwh": 0.920024001,
+        "meter_balanced": true,
+        "battery_balance_kwh": {
+          "controlled": 8.185452315956354e-12,
+          "background": 0.0
+        },
+        "controlled_initial_battery_kwh": 6680.348858336097,
+        "controlled_final_battery_kwh": 6465.635511395593,
+        "controlled_battery_reset_kwh": null,
+        "curtailed_energy_kwh": 0.0,
+        "sessions_with_power": 183,
+        "completed_sessions": 152,
+        "connections_ended_without_power": 0,
+        "completed_by_role": {
+          "GIG_WORKER": 72,
+          "COMMUTER": 80
+        },
+        "completed_by_type": {
+          "FCS": 122,
+          "SCS": 30
+        },
+        "completed_starts_by_hour": [
+          10,
+          3,
+          6,
+          6,
+          5,
+          4,
+          8,
+          19,
+          16,
+          11,
+          6,
+          4,
+          4,
+          5,
+          6,
+          5,
+          15,
+          12,
+          5,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "completed_early_energy_kwh": 301.25000000000006,
+        "assigned_policy_session_kwh": 328.05999999999995,
+        "assigned_policy_session_cost": 680.8999999999999,
+        "cost": 5393.809999999999,
+        "minimum_voltage_pu": 1.0754766131300193,
+        "solver_steps": {
+          "optimal": 1440
+        },
+        "steps_above_branch_current_limit": 0,
+        "steps_below_curtailment_threshold": 0
+      },
+      "engineering_feeder_verification": {
+        "run_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\calibrated_foundation_rule\\results\\results\\20261123_015940_867957\\run_manifest.json",
+        "base_voltage_kv": 35.0,
+        "slack_voltage_pu": {
+          "b1": 1.1
+        },
+        "intervals": 1440,
+        "nodes_per_interval": 33,
+        "max_system_meter_balance_error_mw": 4.000002107318323e-09,
+        "max_abs_voltage_difference_pu": 0.00019216342266137332,
+        "voltage_rmse_pu": 7.450166664078551e-05,
+        "min_ac_voltage_pu": 1.0752844495773386,
+        "min_logged_voltage_pu": 1.075476613,
+        "max_ac_voltage_pu": 1.1,
+        "ac_thermal_violations": 0,
+        "max_ac_feeder_loss_kw": 124.45544472490612,
+        "metered_ev_energy_kwh": 2610.851503316667,
+        "peak_ev_load_mw": 0.378765
+      },
+      "private_charge_start_time": {
+        "simulated_counts_by_hour": [
+          8,
+          3,
+          3,
+          4,
+          4,
+          3,
+          3,
+          16,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          11,
+          6,
+          3,
+          1,
+          4,
+          10,
+          11
+        ],
+        "simulated_peak_hour": 7,
+        "distance": {
+          "jsd_bits": 0.3397298051393968,
+          "common_part": 0.47786416340113913
+        },
+        "timing_prior_used": true
+      }
+    },
+    {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\calibrated_foundation_dual\\results\\results\\20261123_020137_205101\\run_manifest.json",
+      "seed": 42,
+      "policy": "full",
+      "controlled_vehicles": 320,
+      "traffic_only_vehicles": 9680,
+      "policy_vehicle_counts": {
+        "pure_rule": 288,
+        "full": 32
+      },
+      "activity_outcomes": {
+        "planned": 1245,
+        "arrived": 1245,
+        "on_time": 1205,
+        "late_minutes": 1915.2500000000007,
+        "late_by_at_least_hour": 12,
+        "outcome_counts": {
+          "arrived": 1245
+        },
+        "unfinished_reasons": {},
+        "assigned_policy": {
+          "planned": 120,
+          "arrived": 120,
+          "on_time": 106,
+          "late_minutes": 463.7833333333333,
+          "late_by_at_least_hour": 4,
+          "outcome_counts": {
+            "arrived": 120
+          },
+          "unfinished_reasons": {}
+        },
+        "daily_mileage_km_by_role": {
+          "COMMUTER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              17.862045000000002,
+              25.00577,
+              35.557695
+            ]
+          },
+          "GIG_WORKER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              57.656125,
+              78.86905999999999,
+              93.92088000000001
+            ]
+          }
+        }
+      },
+      "background_activity_outcomes": {
+        "day": 1,
+        "vehicles_with_planned_itineraries": 9680,
+        "scheduled_for_day": 30704,
+        "arrived_during_day": 30703,
+        "on_road_at_cutoff": 1,
+        "awaiting_road_insertion_at_cutoff": 0,
+        "collision_aborted_road_legs": 0
+      },
+      "traffic": {
+        "reference": {
+          "source": "https://doi.org/10.17632/v7pspdn6sh.1",
+          "date": "2019-10-18",
+          "gps_sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2",
+          "case_bounding_box": [
+            118.57614,
+            31.9337,
+            118.95954,
+            32.1965
+          ],
+          "unique_local_moving_taxis": 6883,
+          "moving_vehicle_minutes_by_hour": [
+            13356,
+            11327,
+            10812,
+            13276,
+            21653,
+            23951,
+            28787,
+            26421,
+            31739,
+            36774,
+            33710,
+            30755,
+            37334,
+            42545,
+            44524,
+            34310,
+            29535,
+            27760,
+            25745,
+            23681,
+            20636,
+            18059,
+            15241,
+            12635
+          ],
+          "screen": {
+            "records": 3742439,
+            "in_extent_records": 1678155,
+            "outside_day": 12510
+          }
+        },
+        "simulated_operating_road_minutes_by_hour": [
+          446,
+          193,
+          259,
+          365,
+          432,
+          597,
+          579,
+          439,
+          653,
+          874,
+          949,
+          709,
+          743,
+          832,
+          855,
+          727,
+          569,
+          490,
+          440,
+          628,
+          466,
+          352,
+          256,
+          92
+        ],
+        "reference_peak_hour": 14,
+        "simulated_peak_hour": 10,
+        "distance": {
+          "jsd_bits": 0.007350757031330087,
+          "common_part": 0.9275269243345878
+        }
+      },
+      "operating_ev_public_fast_charge": {
+        "all_operating_evs": {
+          "completed_sessions": 96,
+          "duration_counts": [
+            29,
+            63,
+            3
+          ],
+          "energy_counts": [
+            26,
+            18,
+            42,
+            10,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.1123572354994531,
+          "energy_jsd_bits": 0.2576061647808183
+        },
+        "policy_operating_evs": {
+          "completed_sessions": 33,
+          "duration_counts": [
+            25,
+            8,
+            0
+          ],
+          "energy_counts": [
+            24,
+            4,
+            5,
+            0,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.46194181821700053,
+          "energy_jsd_bits": 0.6113148526930015
+        }
+      },
+      "operating_ev_fast_charge_station_visits": {
+        "all_operating_evs": {
+          "visits": 104,
+          "connected_without_energy": 8,
+          "delivery_started": 96,
+          "outcomes": {
+            "completed": 104
+          }
+        },
+        "policy_operating_evs": {
+          "visits": 41,
+          "connected_without_energy": 8,
+          "delivery_started": 33,
+          "outcomes": {
+            "completed": 41
+          }
+        }
+      },
+      "positive_power_starts_by_hour": {
+        "COMMUTER": {
+          "FCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            14,
+            13,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            14,
+            11,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "SCS": [
+            8,
+            3,
+            3,
+            4,
+            4,
+            3,
+            2,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            3,
+            0,
+            5,
+            9,
+            11
+          ]
+        },
+        "GIG_WORKER": {
+          "FCS": [
+            3,
+            1,
+            4,
+            2,
+            1,
+            2,
+            6,
+            3,
+            6,
+            14,
+            7,
+            6,
+            4,
+            5,
+            6,
+            7,
+            6,
+            4,
+            3,
+            0,
+            2,
+            1,
+            2,
+            1
+          ],
+          "SCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metered_charging": {
+        "energy_kwh": 2684.821846583339,
+        "session_energy_kwh": 2684.8100000000004,
+        "meter_difference_kwh": -0.01184658333841071,
+        "meter_rounding_kwh": 1.115024001,
+        "meter_balanced": true,
+        "battery_balance_kwh": {
+          "controlled": -1.3642420526593924e-11,
+          "background": 0.0
+        },
+        "controlled_initial_battery_kwh": 6680.348858336097,
+        "controlled_final_battery_kwh": 6509.203363951131,
+        "controlled_battery_reset_kwh": null,
+        "curtailed_energy_kwh": 0.0,
+        "sessions_with_power": 213,
+        "completed_sessions": 183,
+        "connections_ended_without_power": 9,
+        "completed_by_role": {
+          "GIG_WORKER": 96,
+          "COMMUTER": 87
+        },
+        "completed_by_type": {
+          "FCS": 153,
+          "SCS": 30
+        },
+        "completed_starts_by_hour": [
+          11,
+          4,
+          7,
+          6,
+          5,
+          5,
+          9,
+          20,
+          19,
+          14,
+          7,
+          6,
+          4,
+          5,
+          6,
+          7,
+          20,
+          15,
+          7,
+          0,
+          2,
+          1,
+          2,
+          1
+        ],
+        "completed_early_energy_kwh": 350.54,
+        "assigned_policy_session_kwh": 402.0399999999999,
+        "assigned_policy_session_cost": 848.06,
+        "cost": 5560.409999999997,
+        "minimum_voltage_pu": 1.0752821219726958,
+        "solver_steps": {
+          "optimal": 1440
+        },
+        "steps_above_branch_current_limit": 0,
+        "steps_below_curtailment_threshold": 0
+      },
+      "engineering_feeder_verification": {
+        "run_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\calibrated_foundation_dual\\results\\results\\20261123_020137_205101\\run_manifest.json",
+        "base_voltage_kv": 35.0,
+        "slack_voltage_pu": {
+          "b1": 1.1
+        },
+        "intervals": 1440,
+        "nodes_per_interval": 33,
+        "max_system_meter_balance_error_mw": 4.000002107318323e-09,
+        "max_abs_voltage_difference_pu": 0.00019508528222189625,
+        "voltage_rmse_pu": 7.471795861125236e-05,
+        "min_ac_voltage_pu": 1.0750873294208356,
+        "min_logged_voltage_pu": 1.075282122,
+        "max_ac_voltage_pu": 1.1,
+        "ac_thermal_violations": 0,
+        "max_ac_feeder_loss_kw": 124.52295685249658,
+        "metered_ev_energy_kwh": 2684.8218465833334,
+        "peak_ev_load_mw": 0.420409821
+      },
+      "private_charge_start_time": {
+        "simulated_counts_by_hour": [
+          8,
+          3,
+          3,
+          4,
+          4,
+          3,
+          3,
+          17,
+          13,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          14,
+          11,
+          6,
+          3,
+          0,
+          5,
+          9,
+          11
+        ],
+        "simulated_peak_hour": 7,
+        "distance": {
+          "jsd_bits": 0.3515095464744078,
+          "common_part": 0.47139615693313264
+        },
+        "timing_prior_used": true
+      }
+    },
+    {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\route_recovery_dual\\results\\results\\20261123_021235_196399\\run_manifest.json",
+      "seed": 42,
+      "policy": "full",
+      "controlled_vehicles": 320,
+      "traffic_only_vehicles": 9680,
+      "policy_vehicle_counts": {
+        "pure_rule": 288,
+        "full": 32
+      },
+      "activity_outcomes": {
+        "planned": 1245,
+        "arrived": 1245,
+        "on_time": 1209,
+        "late_minutes": 1738.5666666666666,
+        "late_by_at_least_hour": 10,
+        "outcome_counts": {
+          "arrived": 1245
+        },
+        "unfinished_reasons": {},
+        "assigned_policy": {
+          "planned": 120,
+          "arrived": 120,
+          "on_time": 108,
+          "late_minutes": 524.0,
+          "late_by_at_least_hour": 3,
+          "outcome_counts": {
+            "arrived": 120
+          },
+          "unfinished_reasons": {}
+        },
+        "daily_mileage_km_by_role": {
+          "COMMUTER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              17.4838425,
+              24.79916,
+              35.557695
+            ]
+          },
+          "GIG_WORKER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              55.81681,
+              77.224665,
+              93.049125
+            ]
+          }
+        }
+      },
+      "background_activity_outcomes": {
+        "day": 1,
+        "vehicles_with_planned_itineraries": 9680,
+        "scheduled_for_day": 30704,
+        "arrived_during_day": 30703,
+        "on_road_at_cutoff": 1,
+        "awaiting_road_insertion_at_cutoff": 0,
+        "collision_aborted_road_legs": 0
+      },
+      "traffic": {
+        "reference": {
+          "source": "https://doi.org/10.17632/v7pspdn6sh.1",
+          "date": "2019-10-18",
+          "gps_sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2",
+          "case_bounding_box": [
+            118.57614,
+            31.9337,
+            118.95954,
+            32.1965
+          ],
+          "unique_local_moving_taxis": 6883,
+          "moving_vehicle_minutes_by_hour": [
+            13356,
+            11327,
+            10812,
+            13276,
+            21653,
+            23951,
+            28787,
+            26421,
+            31739,
+            36774,
+            33710,
+            30755,
+            37334,
+            42545,
+            44524,
+            34310,
+            29535,
+            27760,
+            25745,
+            23681,
+            20636,
+            18059,
+            15241,
+            12635
+          ],
+          "screen": {
+            "records": 3742439,
+            "in_extent_records": 1678155,
+            "outside_day": 12510
+          }
+        },
+        "simulated_operating_road_minutes_by_hour": [
+          448,
+          187,
+          257,
+          369,
+          416,
+          567,
+          604,
+          427,
+          632,
+          869,
+          918,
+          680,
+          732,
+          866,
+          862,
+          724,
+          581,
+          471,
+          342,
+          488,
+          388,
+          385,
+          234,
+          92
+        ],
+        "reference_peak_hour": 14,
+        "simulated_peak_hour": 10,
+        "distance": {
+          "jsd_bits": 0.00789839766839208,
+          "common_part": 0.9320691540427276
+        }
+      },
+      "operating_ev_public_fast_charge": {
+        "all_operating_evs": {
+          "completed_sessions": 73,
+          "duration_counts": [
+            7,
+            62,
+            3
+          ],
+          "energy_counts": [
+            5,
+            16,
+            42,
+            10,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.032572271138869645,
+          "energy_jsd_bits": 0.16718795154301322
+        },
+        "policy_operating_evs": {
+          "completed_sessions": 10,
+          "duration_counts": [
+            3,
+            7,
+            0
+          ],
+          "energy_counts": [
+            3,
+            2,
+            5,
+            0,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.15371390128651735,
+          "energy_jsd_bits": 0.3587509301789319
+        }
+      },
+      "operating_ev_fast_charge_station_visits": {
+        "all_operating_evs": {
+          "visits": 74,
+          "connected_without_energy": 1,
+          "delivery_started": 73,
+          "outcomes": {
+            "completed": 74
+          }
+        },
+        "policy_operating_evs": {
+          "visits": 11,
+          "connected_without_energy": 1,
+          "delivery_started": 10,
+          "outcomes": {
+            "completed": 11
+          }
+        }
+      },
+      "positive_power_starts_by_hour": {
+        "COMMUTER": {
+          "FCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            12,
+            11,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            11,
+            11,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "SCS": [
+            8,
+            3,
+            3,
+            4,
+            4,
+            3,
+            2,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            3,
+            1,
+            4,
+            10,
+            11
+          ]
+        },
+        "GIG_WORKER": {
+          "FCS": [
+            2,
+            0,
+            3,
+            2,
+            1,
+            1,
+            5,
+            3,
+            5,
+            12,
+            6,
+            5,
+            4,
+            6,
+            5,
+            5,
+            4,
+            2,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "SCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metered_charging": {
+        "energy_kwh": 2571.0059354500077,
+        "session_energy_kwh": 2570.97,
+        "meter_difference_kwh": -0.03593545000785525,
+        "meter_rounding_kwh": 0.935024001,
+        "meter_balanced": true,
+        "battery_balance_kwh": {
+          "controlled": 1.8189894035458565e-12,
+          "background": 0.0
+        },
+        "controlled_initial_battery_kwh": 6680.348858336097,
+        "controlled_final_battery_kwh": 6415.783387221614,
+        "controlled_battery_reset_kwh": null,
+        "curtailed_energy_kwh": 0.0,
+        "sessions_with_power": 185,
+        "completed_sessions": 154,
+        "connections_ended_without_power": 1,
+        "completed_by_role": {
+          "GIG_WORKER": 73,
+          "COMMUTER": 81
+        },
+        "completed_by_type": {
+          "FCS": 123,
+          "SCS": 31
+        },
+        "completed_starts_by_hour": [
+          10,
+          3,
+          6,
+          6,
+          5,
+          4,
+          8,
+          18,
+          17,
+          12,
+          6,
+          5,
+          4,
+          6,
+          5,
+          5,
+          15,
+          13,
+          4,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "completed_early_energy_kwh": 301.1700000000001,
+        "assigned_policy_session_kwh": 288.67,
+        "assigned_policy_session_cost": 567.92,
+        "cost": 5286.099999999998,
+        "minimum_voltage_pu": 1.0754868817776366,
+        "solver_steps": {
+          "optimal": 1440
+        },
+        "steps_above_branch_current_limit": 0,
+        "steps_below_curtailment_threshold": 0
+      },
+      "engineering_feeder_verification": {
+        "run_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\route_recovery_dual\\results\\results\\20261123_021235_196399\\run_manifest.json",
+        "base_voltage_kv": 35.0,
+        "slack_voltage_pu": {
+          "b1": 1.1
+        },
+        "intervals": 1440,
+        "nodes_per_interval": 33,
+        "max_system_meter_balance_error_mw": 4.999999525523435e-09,
+        "max_abs_voltage_difference_pu": 0.00019197618881894307,
+        "voltage_rmse_pu": 7.450612116920859e-05,
+        "min_ac_voltage_pu": 1.0752949058111811,
+        "min_logged_voltage_pu": 1.075486882,
+        "max_ac_voltage_pu": 1.1,
+        "ac_thermal_violations": 0,
+        "max_ac_feeder_loss_kw": 123.37727827415381,
+        "metered_ev_energy_kwh": 2571.0059354499995,
+        "peak_ev_load_mw": 0.374144
+      },
+      "private_charge_start_time": {
+        "simulated_counts_by_hour": [
+          8,
+          3,
+          3,
+          4,
+          4,
+          3,
+          3,
+          15,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          11,
+          6,
+          3,
+          1,
+          4,
+          10,
+          11
+        ],
+        "simulated_peak_hour": 7,
+        "distance": {
+          "jsd_bits": 0.33851961838038663,
+          "common_part": 0.476738037275013
+        },
+        "timing_prior_used": true
+      }
+    },
+    {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\departure_window_rule\\results\\results\\20261123_022924_236650\\run_manifest.json",
+      "seed": 42,
+      "policy": "pure_rule",
+      "controlled_vehicles": 320,
+      "traffic_only_vehicles": 9680,
+      "policy_vehicle_counts": {
+        "pure_rule": 320
+      },
+      "activity_outcomes": {
+        "planned": 1245,
+        "arrived": 1245,
+        "on_time": 1215,
+        "late_minutes": 1566.1999999999998,
+        "late_by_at_least_hour": 10,
+        "outcome_counts": {
+          "arrived": 1245
+        },
+        "unfinished_reasons": {},
+        "assigned_policy": {
+          "planned": 120,
+          "arrived": 120,
+          "on_time": 114,
+          "late_minutes": 422.0499999999999,
+          "late_by_at_least_hour": 4,
+          "outcome_counts": {
+            "arrived": 120
+          },
+          "unfinished_reasons": {}
+        },
+        "daily_mileage_km_by_role": {
+          "COMMUTER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              17.840925,
+              24.381155,
+              35.8676275
+            ]
+          },
+          "GIG_WORKER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              57.620885,
+              77.06810000000002,
+              93.4737825
+            ]
+          }
+        }
+      },
+      "background_activity_outcomes": {
+        "day": 1,
+        "vehicles_with_planned_itineraries": 9680,
+        "scheduled_for_day": 30704,
+        "arrived_during_day": 30702,
+        "on_road_at_cutoff": 2,
+        "awaiting_road_insertion_at_cutoff": 0,
+        "collision_aborted_road_legs": 0
+      },
+      "traffic": {
+        "reference": {
+          "source": "https://doi.org/10.17632/v7pspdn6sh.1",
+          "date": "2019-10-18",
+          "gps_sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2",
+          "case_bounding_box": [
+            118.57614,
+            31.9337,
+            118.95954,
+            32.1965
+          ],
+          "unique_local_moving_taxis": 6883,
+          "moving_vehicle_minutes_by_hour": [
+            13356,
+            11327,
+            10812,
+            13276,
+            21653,
+            23951,
+            28787,
+            26421,
+            31739,
+            36774,
+            33710,
+            30755,
+            37334,
+            42545,
+            44524,
+            34310,
+            29535,
+            27760,
+            25745,
+            23681,
+            20636,
+            18059,
+            15241,
+            12635
+          ],
+          "screen": {
+            "records": 3742439,
+            "in_extent_records": 1678155,
+            "outside_day": 12510
+          }
+        },
+        "simulated_operating_road_minutes_by_hour": [
+          448,
+          197,
+          264,
+          392,
+          399,
+          587,
+          614,
+          449,
+          617,
+          812,
+          903,
+          751,
+          693,
+          821,
+          876,
+          692,
+          567,
+          494,
+          345,
+          508,
+          483,
+          414,
+          255,
+          90
+        ],
+        "reference_peak_hour": 14,
+        "simulated_peak_hour": 10,
+        "distance": {
+          "jsd_bits": 0.00804311177075085,
+          "common_part": 0.9255572765585397
+        }
+      },
+      "operating_ev_public_fast_charge": {
+        "all_operating_evs": {
+          "completed_sessions": 85,
+          "duration_counts": [
+            8,
+            72,
+            3
+          ],
+          "energy_counts": [
+            5,
+            19,
+            55,
+            6,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.036247506217534683,
+          "energy_jsd_bits": 0.18833851006634075
+        },
+        "policy_operating_evs": {
+          "completed_sessions": 10,
+          "duration_counts": [
+            0,
+            10,
+            0
+          ],
+          "energy_counts": [
+            0,
+            3,
+            7,
+            0,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.11045784049142097,
+          "energy_jsd_bits": 0.26289968994813856
+        }
+      },
+      "operating_ev_fast_charge_station_visits": {
+        "all_operating_evs": {
+          "visits": 85,
+          "connected_without_energy": 0,
+          "delivery_started": 85,
+          "outcomes": {
+            "completed": 85
+          }
+        },
+        "policy_operating_evs": {
+          "visits": 10,
+          "connected_without_energy": 0,
+          "delivery_started": 10,
+          "outcomes": {
+            "completed": 10
+          }
+        }
+      },
+      "positive_power_starts_by_hour": {
+        "COMMUTER": {
+          "FCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            18,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            13,
+            14,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "SCS": [
+            8,
+            3,
+            3,
+            4,
+            4,
+            3,
+            2,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            3,
+            0,
+            5,
+            10,
+            11
+          ]
+        },
+        "GIG_WORKER": {
+          "FCS": [
+            2,
+            1,
+            5,
+            3,
+            4,
+            6,
+            6,
+            6,
+            6,
+            7,
+            5,
+            5,
+            3,
+            6,
+            4,
+            5,
+            3,
+            2,
+            0,
+            1,
+            2,
+            2,
+            1,
+            0
+          ],
+          "SCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metered_charging": {
+        "energy_kwh": 2915.341858216661,
+        "session_energy_kwh": 2915.3399999999992,
+        "meter_difference_kwh": -0.0018582166617306939,
+        "meter_rounding_kwh": 1.0700240010000002,
+        "meter_balanced": true,
+        "battery_balance_kwh": {
+          "controlled": 2.7284841053187847e-11,
+          "background": 0.0
+        },
+        "controlled_initial_battery_kwh": 6680.348858336097,
+        "controlled_final_battery_kwh": 6777.614774619628,
+        "controlled_battery_reset_kwh": null,
+        "curtailed_energy_kwh": 0.0,
+        "sessions_with_power": 213,
+        "completed_sessions": 182,
+        "connections_ended_without_power": 0,
+        "completed_by_role": {
+          "GIG_WORKER": 85,
+          "COMMUTER": 97
+        },
+        "completed_by_type": {
+          "FCS": 152,
+          "SCS": 30
+        },
+        "completed_starts_by_hour": [
+          10,
+          4,
+          8,
+          7,
+          8,
+          9,
+          11,
+          27,
+          22,
+          7,
+          5,
+          5,
+          3,
+          6,
+          4,
+          5,
+          16,
+          16,
+          3,
+          1,
+          2,
+          2,
+          1,
+          0
+        ],
+        "completed_early_energy_kwh": 633.5600000000001,
+        "assigned_policy_session_kwh": 345.99999999999994,
+        "assigned_policy_session_cost": 635.3499999999999,
+        "cost": 5709.960000000002,
+        "minimum_voltage_pu": 1.075784588472913,
+        "solver_steps": {
+          "optimal": 1440
+        },
+        "steps_above_branch_current_limit": 0,
+        "steps_below_curtailment_threshold": 0
+      },
+      "engineering_feeder_verification": {
+        "run_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\departure_window_rule\\results\\results\\20261123_022924_236650\\run_manifest.json",
+        "base_voltage_kv": 35.0,
+        "slack_voltage_pu": {
+          "b1": 1.1
+        },
+        "intervals": 1440,
+        "nodes_per_interval": 33,
+        "max_system_meter_balance_error_mw": 4.000002107318323e-09,
+        "max_abs_voltage_difference_pu": 0.00019110624499951712,
+        "voltage_rmse_pu": 7.419865957644123e-05,
+        "min_ac_voltage_pu": 1.0755939501504226,
+        "min_logged_voltage_pu": 1.075784588,
+        "max_ac_voltage_pu": 1.1,
+        "ac_thermal_violations": 0,
+        "max_ac_feeder_loss_kw": 123.79818698962895,
+        "metered_ev_energy_kwh": 2915.3418582166664,
+        "peak_ev_load_mw": 0.456543768
+      },
+      "private_charge_start_time": {
+        "simulated_counts_by_hour": [
+          8,
+          3,
+          3,
+          4,
+          4,
+          3,
+          5,
+          21,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13,
+          14,
+          5,
+          3,
+          0,
+          5,
+          10,
+          11
+        ],
+        "simulated_peak_hour": 7,
+        "distance": {
+          "jsd_bits": 0.35932629451980047,
+          "common_part": 0.453300537275013
+        },
+        "timing_prior_used": true
+      }
+    },
+    {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\departure_window_dual\\results\\results\\20261123_022924_246603\\run_manifest.json",
+      "seed": 42,
+      "policy": "full",
+      "controlled_vehicles": 320,
+      "traffic_only_vehicles": 9680,
+      "policy_vehicle_counts": {
+        "pure_rule": 288,
+        "full": 32
+      },
+      "activity_outcomes": {
+        "planned": 1245,
+        "arrived": 1245,
+        "on_time": 1215,
+        "late_minutes": 1428.9333333333332,
+        "late_by_at_least_hour": 8,
+        "outcome_counts": {
+          "arrived": 1245
+        },
+        "unfinished_reasons": {},
+        "assigned_policy": {
+          "planned": 120,
+          "arrived": 120,
+          "on_time": 113,
+          "late_minutes": 277.9333333333334,
+          "late_by_at_least_hour": 2,
+          "outcome_counts": {
+            "arrived": 120
+          },
+          "unfinished_reasons": {}
+        },
+        "daily_mileage_km_by_role": {
+          "COMMUTER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              17.94209,
+              24.38631,
+              35.8676275
+            ]
+          },
+          "GIG_WORKER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              59.44884,
+              77.054045,
+              93.478005
+            ]
+          }
+        }
+      },
+      "background_activity_outcomes": {
+        "day": 1,
+        "vehicles_with_planned_itineraries": 9680,
+        "scheduled_for_day": 30704,
+        "arrived_during_day": 30704,
+        "on_road_at_cutoff": 0,
+        "awaiting_road_insertion_at_cutoff": 0,
+        "collision_aborted_road_legs": 0
+      },
+      "traffic": {
+        "reference": {
+          "source": "https://doi.org/10.17632/v7pspdn6sh.1",
+          "date": "2019-10-18",
+          "gps_sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2",
+          "case_bounding_box": [
+            118.57614,
+            31.9337,
+            118.95954,
+            32.1965
+          ],
+          "unique_local_moving_taxis": 6883,
+          "moving_vehicle_minutes_by_hour": [
+            13356,
+            11327,
+            10812,
+            13276,
+            21653,
+            23951,
+            28787,
+            26421,
+            31739,
+            36774,
+            33710,
+            30755,
+            37334,
+            42545,
+            44524,
+            34310,
+            29535,
+            27760,
+            25745,
+            23681,
+            20636,
+            18059,
+            15241,
+            12635
+          ],
+          "screen": {
+            "records": 3742439,
+            "in_extent_records": 1678155,
+            "outside_day": 12510
+          }
+        },
+        "simulated_operating_road_minutes_by_hour": [
+          448,
+          197,
+          266,
+          399,
+          410,
+          572,
+          611,
+          451,
+          637,
+          826,
+          893,
+          766,
+          724,
+          839,
+          834,
+          673,
+          590,
+          485,
+          359,
+          546,
+          334,
+          357,
+          224,
+          82
+        ],
+        "reference_peak_hour": 14,
+        "simulated_peak_hour": 10,
+        "distance": {
+          "jsd_bits": 0.008690143044184098,
+          "common_part": 0.9246290401842825
+        }
+      },
+      "operating_ev_public_fast_charge": {
+        "all_operating_evs": {
+          "completed_sessions": 81,
+          "duration_counts": [
+            9,
+            67,
+            3
+          ],
+          "energy_counts": [
+            5,
+            19,
+            50,
+            7,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.03848081555967103,
+          "energy_jsd_bits": 0.18131969596011438
+        },
+        "policy_operating_evs": {
+          "completed_sessions": 6,
+          "duration_counts": [
+            1,
+            5,
+            0
+          ],
+          "energy_counts": [
+            0,
+            3,
+            2,
+            1,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.10352639338470264,
+          "energy_jsd_bits": 0.20196027514558137
+        }
+      },
+      "operating_ev_fast_charge_station_visits": {
+        "all_operating_evs": {
+          "visits": 82,
+          "connected_without_energy": 1,
+          "delivery_started": 81,
+          "outcomes": {
+            "completed": 82
+          }
+        },
+        "policy_operating_evs": {
+          "visits": 7,
+          "connected_without_energy": 1,
+          "delivery_started": 6,
+          "outcomes": {
+            "completed": 7
+          }
+        }
+      },
+      "positive_power_starts_by_hour": {
+        "COMMUTER": {
+          "FCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            15,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            13,
+            16,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "SCS": [
+            8,
+            3,
+            3,
+            4,
+            4,
+            3,
+            2,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            3,
+            0,
+            5,
+            10,
+            11
+          ]
+        },
+        "GIG_WORKER": {
+          "FCS": [
+            2,
+            1,
+            4,
+            3,
+            3,
+            6,
+            7,
+            5,
+            5,
+            7,
+            5,
+            5,
+            2,
+            6,
+            3,
+            5,
+            3,
+            3,
+            1,
+            1,
+            2,
+            2,
+            0,
+            0
+          ],
+          "SCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metered_charging": {
+        "energy_kwh": 2764.839714633336,
+        "session_energy_kwh": 2764.8499999999995,
+        "meter_difference_kwh": 0.010285366663538298,
+        "meter_rounding_kwh": 1.0400240010000001,
+        "meter_balanced": true,
+        "battery_balance_kwh": {
+          "controlled": -1.2732925824820995e-11,
+          "background": 0.0
+        },
+        "controlled_initial_battery_kwh": 6680.348858336097,
+        "controlled_final_battery_kwh": 6623.219125789523,
+        "controlled_battery_reset_kwh": null,
+        "curtailed_energy_kwh": 0.0,
+        "sessions_with_power": 206,
+        "completed_sessions": 175,
+        "connections_ended_without_power": 1,
+        "completed_by_role": {
+          "GIG_WORKER": 81,
+          "COMMUTER": 94
+        },
+        "completed_by_type": {
+          "FCS": 145,
+          "SCS": 30
+        },
+        "completed_starts_by_hour": [
+          10,
+          4,
+          7,
+          7,
+          7,
+          9,
+          11,
+          23,
+          20,
+          7,
+          5,
+          5,
+          2,
+          6,
+          3,
+          5,
+          16,
+          19,
+          4,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "completed_early_energy_kwh": 565.1899999999998,
+        "assigned_policy_session_kwh": 195.72000000000003,
+        "assigned_policy_session_cost": 395.13,
+        "cost": 5476.080000000003,
+        "minimum_voltage_pu": 1.075786178829559,
+        "solver_steps": {
+          "optimal": 1440
+        },
+        "steps_above_branch_current_limit": 0,
+        "steps_below_curtailment_threshold": 0
+      },
+      "engineering_feeder_verification": {
+        "run_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\departure_window_dual\\results\\results\\20261123_022924_246603\\run_manifest.json",
+        "base_voltage_kv": 35.0,
+        "slack_voltage_pu": {
+          "b1": 1.1
+        },
+        "intervals": 1440,
+        "nodes_per_interval": 33,
+        "max_system_meter_balance_error_mw": 5.000000413701855e-09,
+        "max_abs_voltage_difference_pu": 0.00018997915051555125,
+        "voltage_rmse_pu": 7.426909429190148e-05,
+        "min_ac_voltage_pu": 1.0755961998494845,
+        "min_logged_voltage_pu": 1.075786179,
+        "max_ac_voltage_pu": 1.1,
+        "ac_thermal_violations": 0,
+        "max_ac_feeder_loss_kw": 123.37727827415381,
+        "metered_ev_energy_kwh": 2764.839714633334,
+        "peak_ev_load_mw": 0.421410286
+      },
+      "private_charge_start_time": {
+        "simulated_counts_by_hour": [
+          8,
+          3,
+          3,
+          4,
+          4,
+          3,
+          4,
+          18,
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13,
+          16,
+          5,
+          3,
+          0,
+          5,
+          10,
+          11
+        ],
+        "simulated_peak_hour": 7,
+        "distance": {
+          "jsd_bits": 0.35366316266304215,
+          "common_part": 0.45573803727501305
+        },
+        "timing_prior_used": true
+      }
+    },
+    {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\nanjing_public_tariff\\rule\\results\\results\\20261123_023354_408798\\run_manifest.json",
+      "seed": 42,
+      "policy": "pure_rule",
+      "controlled_vehicles": 320,
+      "traffic_only_vehicles": 9680,
+      "policy_vehicle_counts": {
+        "pure_rule": 320
+      },
+      "activity_outcomes": {
+        "planned": 1245,
+        "arrived": 1245,
+        "on_time": 1215,
+        "late_minutes": 1566.1999999999998,
+        "late_by_at_least_hour": 10,
+        "outcome_counts": {
+          "arrived": 1245
+        },
+        "unfinished_reasons": {},
+        "assigned_policy": {
+          "planned": 239,
+          "arrived": 239,
+          "on_time": 229,
+          "late_minutes": 633.8333333333333,
+          "late_by_at_least_hour": 6,
+          "outcome_counts": {
+            "arrived": 239
+          },
+          "unfinished_reasons": {}
+        },
+        "daily_mileage_km_by_role": {
+          "COMMUTER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              17.840925,
+              24.381155,
+              35.8676275
+            ]
+          },
+          "GIG_WORKER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              57.620885,
+              77.06810000000002,
+              93.4737825
+            ]
+          }
+        }
+      },
+      "background_activity_outcomes": {
+        "day": 1,
+        "vehicles_with_planned_itineraries": 9680,
+        "scheduled_for_day": 30704,
+        "arrived_during_day": 30702,
+        "on_road_at_cutoff": 2,
+        "awaiting_road_insertion_at_cutoff": 0,
+        "collision_aborted_road_legs": 0
+      },
+      "traffic": {
+        "reference": {
+          "source": "https://doi.org/10.17632/v7pspdn6sh.1",
+          "date": "2019-10-18",
+          "gps_sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2",
+          "case_bounding_box": [
+            118.57614,
+            31.9337,
+            118.95954,
+            32.1965
+          ],
+          "unique_local_moving_taxis": 6883,
+          "moving_vehicle_minutes_by_hour": [
+            13356,
+            11327,
+            10812,
+            13276,
+            21653,
+            23951,
+            28787,
+            26421,
+            31739,
+            36774,
+            33710,
+            30755,
+            37334,
+            42545,
+            44524,
+            34310,
+            29535,
+            27760,
+            25745,
+            23681,
+            20636,
+            18059,
+            15241,
+            12635
+          ],
+          "screen": {
+            "records": 3742439,
+            "in_extent_records": 1678155,
+            "outside_day": 12510
+          }
+        },
+        "simulated_operating_road_minutes_by_hour": [
+          448,
+          197,
+          264,
+          392,
+          399,
+          587,
+          614,
+          449,
+          617,
+          812,
+          903,
+          751,
+          693,
+          821,
+          876,
+          692,
+          567,
+          494,
+          345,
+          508,
+          483,
+          414,
+          255,
+          90
+        ],
+        "reference_peak_hour": 14,
+        "simulated_peak_hour": 10,
+        "distance": {
+          "jsd_bits": 0.00804311177075085,
+          "common_part": 0.9255572765585397
+        }
+      },
+      "operating_ev_public_fast_charge": {
+        "all_operating_evs": {
+          "completed_sessions": 85,
+          "duration_counts": [
+            8,
+            72,
+            3
+          ],
+          "energy_counts": [
+            5,
+            19,
+            55,
+            6,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.036247506217534683,
+          "energy_jsd_bits": 0.18833851006634075
+        },
+        "policy_operating_evs": {
+          "completed_sessions": 17,
+          "duration_counts": [
+            0,
+            16,
+            1
+          ],
+          "energy_counts": [
+            0,
+            5,
+            11,
+            1,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.04485067763937017,
+          "energy_jsd_bits": 0.18648147396293746
+        }
+      },
+      "operating_ev_fast_charge_station_visits": {
+        "all_operating_evs": {
+          "visits": 85,
+          "connected_without_energy": 0,
+          "delivery_started": 85,
+          "outcomes": {
+            "completed": 85
+          }
+        },
+        "policy_operating_evs": {
+          "visits": 17,
+          "connected_without_energy": 0,
+          "delivery_started": 17,
+          "outcomes": {
+            "completed": 17
+          }
+        }
+      },
+      "positive_power_starts_by_hour": {
+        "COMMUTER": {
+          "FCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            18,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            13,
+            14,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "SCS": [
+            8,
+            3,
+            3,
+            4,
+            4,
+            3,
+            2,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            3,
+            0,
+            5,
+            10,
+            11
+          ]
+        },
+        "GIG_WORKER": {
+          "FCS": [
+            2,
+            1,
+            5,
+            3,
+            4,
+            6,
+            6,
+            6,
+            6,
+            7,
+            5,
+            5,
+            3,
+            6,
+            4,
+            5,
+            3,
+            2,
+            0,
+            1,
+            2,
+            2,
+            1,
+            0
+          ],
+          "SCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metered_charging": {
+        "energy_kwh": 2915.341858216661,
+        "session_energy_kwh": 2915.3399999999992,
+        "meter_difference_kwh": -0.0018582166617306939,
+        "meter_rounding_kwh": 1.0700240010000002,
+        "meter_balanced": true,
+        "battery_balance_kwh": {
+          "controlled": 2.7284841053187847e-11,
+          "background": 0.0
+        },
+        "controlled_initial_battery_kwh": 6680.348858336097,
+        "controlled_final_battery_kwh": 6777.614774619628,
+        "controlled_battery_reset_kwh": null,
+        "curtailed_energy_kwh": 0.0,
+        "sessions_with_power": 213,
+        "completed_sessions": 182,
+        "connections_ended_without_power": 0,
+        "completed_by_role": {
+          "GIG_WORKER": 85,
+          "COMMUTER": 97
+        },
+        "completed_by_type": {
+          "FCS": 152,
+          "SCS": 30
+        },
+        "completed_starts_by_hour": [
+          10,
+          4,
+          8,
+          7,
+          8,
+          9,
+          11,
+          27,
+          22,
+          7,
+          5,
+          5,
+          3,
+          6,
+          4,
+          5,
+          16,
+          16,
+          3,
+          1,
+          2,
+          2,
+          1,
+          0
+        ],
+        "completed_early_energy_kwh": 633.5600000000001,
+        "assigned_policy_session_kwh": 612.64,
+        "assigned_policy_session_cost": 605.2,
+        "cost": 2996.9900000000007,
+        "minimum_voltage_pu": 1.075784588472913,
+        "solver_steps": {
+          "optimal": 1440
+        },
+        "steps_above_branch_current_limit": 0,
+        "steps_below_curtailment_threshold": 0
+      },
+      "engineering_feeder_verification": {
+        "run_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\nanjing_public_tariff\\rule\\results\\results\\20261123_023354_408798\\run_manifest.json",
+        "base_voltage_kv": 35.0,
+        "slack_voltage_pu": {
+          "b1": 1.1
+        },
+        "intervals": 1440,
+        "nodes_per_interval": 33,
+        "max_system_meter_balance_error_mw": 4.000002107318323e-09,
+        "max_abs_voltage_difference_pu": 0.00019110624499951712,
+        "voltage_rmse_pu": 7.419865957644115e-05,
+        "min_ac_voltage_pu": 1.0755939501504226,
+        "min_logged_voltage_pu": 1.075784588,
+        "max_ac_voltage_pu": 1.1,
+        "ac_thermal_violations": 0,
+        "max_ac_feeder_loss_kw": 123.79818698962895,
+        "metered_ev_energy_kwh": 2915.3418582166664,
+        "peak_ev_load_mw": 0.456543768
+      },
+      "public_tariff_preparation": {
+        "scope": "Representative retail scenario for independent public DC stations on a May 2025 Jiangsu tariff",
+        "supply_assumption": "1–10(20) kV two-part grid service, with time-of-use enabled",
+        "service_fee_scope": "Historical locally published operator fee used as a common scenario input",
+        "electricity_cny_per_kwh": {
+          "peak": 1.0871,
+          "flat": 0.6322,
+          "valley": 0.2646
+        },
+        "service_fee_cny_per_kwh": 0.406,
+        "retail_cny_per_kwh": {
+          "peak": 1.4931,
+          "flat": 1.0382,
+          "valley": 0.6706
+        },
+        "period_starts_hour": {
+          "0": "valley",
+          "8": "peak",
+          "11": "flat",
+          "17": "peak",
+          "22": "flat"
+        },
+        "fast_stations": 10,
+        "sources": {
+          "tou_periods": "https://fgw.nanjing.gov.cn/njsfzhggwyh/202405/t20240527_4675200.html",
+          "electricity_rates": "https://www.jintan.gov.cn/html/czjt/2025/JFKEQAOD_0623/280982.html",
+          "historical_nanjing_service_fee": "https://js.cri.cn/20190920/c39d2862-5496-b0aa-ba74-fa42947e78b7.html"
+        },
+        "station_input_sha256": "3354a5d50b814d7b6289797296fa748e2077510c07fedf578531abe8841da36f",
+        "station_output_sha256": "df58a4468a62ae35ae969e08be032c0e2a6e5b493fe29307342755a50fe6ffa0"
+      },
+      "private_charge_start_time": {
+        "simulated_counts_by_hour": [
+          8,
+          3,
+          3,
+          4,
+          4,
+          3,
+          5,
+          21,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13,
+          14,
+          5,
+          3,
+          0,
+          5,
+          10,
+          11
+        ],
+        "simulated_peak_hour": 7,
+        "distance": {
+          "jsd_bits": 0.35932629451980047,
+          "common_part": 0.453300537275013
+        },
+        "timing_prior_used": true
+      }
+    },
+    {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\nanjing_public_tariff\\dual\\results\\results\\20261123_023704_716626\\run_manifest.json",
+      "seed": 42,
+      "policy": "full",
+      "controlled_vehicles": 320,
+      "traffic_only_vehicles": 9680,
+      "policy_vehicle_counts": {
+        "pure_rule": 256,
+        "full": 64
+      },
+      "activity_outcomes": {
+        "planned": 1245,
+        "arrived": 1245,
+        "on_time": 1213,
+        "late_minutes": 1451.4833333333331,
+        "late_by_at_least_hour": 7,
+        "outcome_counts": {
+          "arrived": 1245
+        },
+        "unfinished_reasons": {},
+        "assigned_policy": {
+          "planned": 239,
+          "arrived": 239,
+          "on_time": 228,
+          "late_minutes": 877.3666666666668,
+          "late_by_at_least_hour": 4,
+          "outcome_counts": {
+            "arrived": 239
+          },
+          "unfinished_reasons": {}
+        },
+        "daily_mileage_km_by_role": {
+          "COMMUTER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              17.94209,
+              24.383285,
+              35.333194999999996
+            ]
+          },
+          "GIG_WORKER": {
+            "vehicle_days": 160,
+            "q25_q50_q75": [
+              57.619527500000004,
+              77.06810000000002,
+              93.478005
+            ]
+          }
+        }
+      },
+      "background_activity_outcomes": {
+        "day": 1,
+        "vehicles_with_planned_itineraries": 9680,
+        "scheduled_for_day": 30704,
+        "arrived_during_day": 30704,
+        "on_road_at_cutoff": 0,
+        "awaiting_road_insertion_at_cutoff": 0,
+        "collision_aborted_road_legs": 0
+      },
+      "traffic": {
+        "reference": {
+          "source": "https://doi.org/10.17632/v7pspdn6sh.1",
+          "date": "2019-10-18",
+          "gps_sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2",
+          "case_bounding_box": [
+            118.57614,
+            31.9337,
+            118.95954,
+            32.1965
+          ],
+          "unique_local_moving_taxis": 6883,
+          "moving_vehicle_minutes_by_hour": [
+            13356,
+            11327,
+            10812,
+            13276,
+            21653,
+            23951,
+            28787,
+            26421,
+            31739,
+            36774,
+            33710,
+            30755,
+            37334,
+            42545,
+            44524,
+            34310,
+            29535,
+            27760,
+            25745,
+            23681,
+            20636,
+            18059,
+            15241,
+            12635
+          ],
+          "screen": {
+            "records": 3742439,
+            "in_extent_records": 1678155,
+            "outside_day": 12510
+          }
+        },
+        "simulated_operating_road_minutes_by_hour": [
+          448,
+          197,
+          264,
+          395,
+          398,
+          576,
+          613,
+          460,
+          643,
+          812,
+          917,
+          735,
+          696,
+          843,
+          857,
+          744,
+          530,
+          480,
+          374,
+          518,
+          375,
+          319,
+          235,
+          88
+        ],
+        "reference_peak_hour": 14,
+        "simulated_peak_hour": 10,
+        "distance": {
+          "jsd_bits": 0.008112622109621171,
+          "common_part": 0.9247286649058358
+        }
+      },
+      "operating_ev_public_fast_charge": {
+        "all_operating_evs": {
+          "completed_sessions": 79,
+          "duration_counts": [
+            8,
+            66,
+            2
+          ],
+          "energy_counts": [
+            5,
+            14,
+            53,
+            7,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.04604586457163205,
+          "energy_jsd_bits": 0.18307022901017178
+        },
+        "policy_operating_evs": {
+          "completed_sessions": 11,
+          "duration_counts": [
+            0,
+            10,
+            0
+          ],
+          "energy_counts": [
+            0,
+            0,
+            9,
+            2,
+            0,
+            0
+          ],
+          "duration_jsd_bits": 0.11045784049142097,
+          "energy_jsd_bits": 0.2511115183066822
+        }
+      },
+      "operating_ev_fast_charge_station_visits": {
+        "all_operating_evs": {
+          "visits": 79,
+          "connected_without_energy": 0,
+          "delivery_started": 79,
+          "outcomes": {
+            "completed": 79
+          }
+        },
+        "policy_operating_evs": {
+          "visits": 11,
+          "connected_without_energy": 0,
+          "delivery_started": 11,
+          "outcomes": {
+            "completed": 11
+          }
+        }
+      },
+      "positive_power_starts_by_hour": {
+        "COMMUTER": {
+          "FCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            14,
+            14,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            13,
+            14,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "SCS": [
+            8,
+            3,
+            3,
+            4,
+            4,
+            3,
+            2,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            3,
+            0,
+            5,
+            10,
+            11
+          ]
+        },
+        "GIG_WORKER": {
+          "FCS": [
+            2,
+            1,
+            5,
+            2,
+            3,
+            6,
+            7,
+            4,
+            5,
+            8,
+            5,
+            5,
+            2,
+            6,
+            3,
+            4,
+            3,
+            3,
+            0,
+            1,
+            2,
+            2,
+            0,
+            0
+          ],
+          "SCS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metered_charging": {
+        "energy_kwh": 2765.4991282833403,
+        "session_energy_kwh": 2765.4800000000005,
+        "meter_difference_kwh": -0.019128283339796326,
+        "meter_rounding_kwh": 1.0100240010000001,
+        "meter_balanced": true,
+        "battery_balance_kwh": {
+          "controlled": -2.2737367544323206e-12,
+          "background": 0.0
+        },
+        "controlled_initial_battery_kwh": 6680.348858336097,
+        "controlled_final_battery_kwh": 6629.085474502415,
+        "controlled_battery_reset_kwh": null,
+        "curtailed_energy_kwh": 0.0,
+        "sessions_with_power": 201,
+        "completed_sessions": 170,
+        "connections_ended_without_power": 0,
+        "completed_by_role": {
+          "GIG_WORKER": 79,
+          "COMMUTER": 91
+        },
+        "completed_by_type": {
+          "FCS": 139,
+          "SCS": 31
+        },
+        "completed_starts_by_hour": [
+          10,
+          4,
+          8,
+          6,
+          7,
+          9,
+          11,
+          21,
+          19,
+          8,
+          5,
+          5,
+          2,
+          6,
+          3,
+          4,
+          17,
+          17,
+          3,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "completed_early_energy_kwh": 579.41,
+        "assigned_policy_session_kwh": 462.7799999999999,
+        "assigned_policy_session_cost": 479.5300000000001,
+        "cost": 2875.8200000000015,
+        "minimum_voltage_pu": 1.0757491191944157,
+        "solver_steps": {
+          "optimal": 1440
+        },
+        "steps_above_branch_current_limit": 0,
+        "steps_below_curtailment_threshold": 0
+      },
+      "engineering_feeder_verification": {
+        "run_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\nanjing_experiments_20261122\\37nodes\\foundation_validation\\nanjing_public_tariff\\dual\\results\\results\\20261123_023704_716626\\run_manifest.json",
+        "base_voltage_kv": 35.0,
+        "slack_voltage_pu": {
+          "b1": 1.1
+        },
+        "intervals": 1440,
+        "nodes_per_interval": 33,
+        "max_system_meter_balance_error_mw": 4.000000330961484e-09,
+        "max_abs_voltage_difference_pu": 0.00019045702865949643,
+        "voltage_rmse_pu": 7.436678420421944e-05,
+        "min_ac_voltage_pu": 1.0755586619713404,
+        "min_logged_voltage_pu": 1.075749119,
+        "max_ac_voltage_pu": 1.1,
+        "ac_thermal_violations": 0,
+        "max_ac_feeder_loss_kw": 123.60912162422204,
+        "metered_ev_energy_kwh": 2765.4991282833334,
+        "peak_ev_load_mw": 0.370262748
+      },
+      "public_tariff_preparation": {
+        "scope": "Representative retail scenario for independent public DC stations on a May 2025 Jiangsu tariff",
+        "supply_assumption": "1–10(20) kV two-part grid service, with time-of-use enabled",
+        "service_fee_scope": "Historical locally published operator fee used as a common scenario input",
+        "electricity_cny_per_kwh": {
+          "peak": 1.0871,
+          "flat": 0.6322,
+          "valley": 0.2646
+        },
+        "service_fee_cny_per_kwh": 0.406,
+        "retail_cny_per_kwh": {
+          "peak": 1.4931,
+          "flat": 1.0382,
+          "valley": 0.6706
+        },
+        "period_starts_hour": {
+          "0": "valley",
+          "8": "peak",
+          "11": "flat",
+          "17": "peak",
+          "22": "flat"
+        },
+        "fast_stations": 10,
+        "sources": {
+          "tou_periods": "https://fgw.nanjing.gov.cn/njsfzhggwyh/202405/t20240527_4675200.html",
+          "electricity_rates": "https://www.jintan.gov.cn/html/czjt/2025/JFKEQAOD_0623/280982.html",
+          "historical_nanjing_service_fee": "https://js.cri.cn/20190920/c39d2862-5496-b0aa-ba74-fa42947e78b7.html"
+        },
+        "station_input_sha256": "3354a5d50b814d7b6289797296fa748e2077510c07fedf578531abe8841da36f",
+        "station_output_sha256": "df58a4468a62ae35ae969e08be032c0e2a6e5b493fe29307342755a50fe6ffa0"
+      },
+      "private_charge_start_time": {
+        "simulated_counts_by_hour": [
+          8,
+          3,
+          3,
+          4,
+          4,
+          3,
+          4,
+          17,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          14,
+          14,
+          5,
+          3,
+          0,
+          5,
+          10,
+          11
+        ],
+        "simulated_peak_hour": 7,
+        "distance": {
+          "jsd_bits": 0.3525201968959887,
+          "common_part": 0.4582954143241933
+        },
+        "timing_prior_used": true
+      }
+    }
+  ]
+}

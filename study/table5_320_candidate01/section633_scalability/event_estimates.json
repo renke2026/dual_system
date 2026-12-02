@@ -1,0 +1,205 @@
+{
+  "source_day": "D:\\dual-system1120\\table5_320_candidate01\\event_figure_run\\event_figure_seed42\\attempt_1\\results\\20261125_010020_635518\\run_manifest.json",
+  "source_day_sha256": "2200556c3b96e78e4e1a21c808f2540e34f3ef6339105b4ff4586e399cb0ff0d",
+  "source_night": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed42\\attempt_1\\results\\20261124_232332_438609\\run_manifest.json",
+  "source_night_sha256": "de8df4967f8a40f10fe96e0b031ac126eacbb8bcb3fa4fe26fa52dbe72f4c8e6",
+  "floor_s": 139.4525342999259,
+  "rows": [
+    {
+      "n": 64,
+      "primary": {
+        "total_wall_s": 4869.285734299926,
+        "estimated_completed_replies": 2115
+      },
+      "clock_window_sensitivity": [
+        {
+          "total_wall_s": 4869.285734299926,
+          "estimated_completed_replies": 2115
+        },
+        {
+          "total_wall_s": 4957.407734299925,
+          "estimated_completed_replies": 1995
+        },
+        {
+          "total_wall_s": 5084.1403342999265,
+          "estimated_completed_replies": 2031
+        },
+        {
+          "total_wall_s": 4852.928534299926,
+          "estimated_completed_replies": 2127
+        },
+        {
+          "total_wall_s": 4926.214934299926,
+          "estimated_completed_replies": 2115
+        },
+        {
+          "total_wall_s": 4908.309734299926,
+          "estimated_completed_replies": 2085
+        }
+      ],
+      "day_minute_sample_n": 240,
+      "source_day_calls_in_primary": 1724,
+      "sampled_night_vehicles": 64,
+      "estimated_night_replies": 99
+    },
+    {
+      "n": 160,
+      "primary": {
+        "total_wall_s": 8600.259034299926,
+        "estimated_completed_replies": 5054
+      },
+      "clock_window_sensitivity": [
+        {
+          "total_wall_s": 8600.259034299926,
+          "estimated_completed_replies": 5054
+        },
+        {
+          "total_wall_s": 8488.722034299926,
+          "estimated_completed_replies": 5012
+        },
+        {
+          "total_wall_s": 8448.467434299926,
+          "estimated_completed_replies": 4850
+        },
+        {
+          "total_wall_s": 8507.904034299921,
+          "estimated_completed_replies": 5108
+        },
+        {
+          "total_wall_s": 8407.234234299927,
+          "estimated_completed_replies": 4988
+        },
+        {
+          "total_wall_s": 8512.597234299925,
+          "estimated_completed_replies": 5126
+        }
+      ],
+      "day_minute_sample_n": 240,
+      "source_day_calls_in_primary": 1724,
+      "sampled_night_vehicles": 64,
+      "estimated_night_replies": 248
+    },
+    {
+      "n": 320,
+      "primary": {
+        "total_wall_s": 14494.64263429993,
+        "estimated_completed_replies": 10839
+      },
+      "clock_window_sensitivity": [
+        {
+          "total_wall_s": 14494.64263429993,
+          "estimated_completed_replies": 10839
+        },
+        {
+          "total_wall_s": 14231.267834299924,
+          "estimated_completed_replies": 10593
+        },
+        {
+          "total_wall_s": 13565.74783429992,
+          "estimated_completed_replies": 9825
+        },
+        {
+          "total_wall_s": 14325.884234299916,
+          "estimated_completed_replies": 10569
+        },
+        {
+          "total_wall_s": 14394.449834299929,
+          "estimated_completed_replies": 10743
+        },
+        {
+          "total_wall_s": 14251.32463429993,
+          "estimated_completed_replies": 10557
+        }
+      ],
+      "day_minute_sample_n": 240,
+      "source_day_calls_in_primary": 1724,
+      "sampled_night_vehicles": 64,
+      "estimated_night_replies": 495
+    },
+    {
+      "n": 640,
+      "primary": {
+        "total_wall_s": 22704.41283429993,
+        "estimated_completed_replies": 17981
+      },
+      "clock_window_sensitivity": [
+        {
+          "total_wall_s": 22704.41283429993,
+          "estimated_completed_replies": 17981
+        },
+        {
+          "total_wall_s": 22177.360834299932,
+          "estimated_completed_replies": 17627
+        },
+        {
+          "total_wall_s": 21344.871634299918,
+          "estimated_completed_replies": 16631
+        },
+        {
+          "total_wall_s": 22597.963234299914,
+          "estimated_completed_replies": 17801
+        },
+        {
+          "total_wall_s": 22559.00823429993,
+          "estimated_completed_replies": 17933
+        },
+        {
+          "total_wall_s": 22619.895634299934,
+          "estimated_completed_replies": 17765
+        }
+      ],
+      "day_minute_sample_n": 240,
+      "source_day_calls_in_primary": 1724,
+      "sampled_night_vehicles": 64,
+      "estimated_night_replies": 995
+    },
+    {
+      "n": 1024,
+      "primary": {
+        "total_wall_s": 31754.854834299942,
+        "estimated_completed_replies": 26105
+      },
+      "clock_window_sensitivity": [
+        {
+          "total_wall_s": 31754.854834299942,
+          "estimated_completed_replies": 26105
+        },
+        {
+          "total_wall_s": 31225.94343429992,
+          "estimated_completed_replies": 25739
+        },
+        {
+          "total_wall_s": 30302.875834299917,
+          "estimated_completed_replies": 24581
+        },
+        {
+          "total_wall_s": 31944.29463429993,
+          "estimated_completed_replies": 26075
+        },
+        {
+          "total_wall_s": 31663.41123429994,
+          "estimated_completed_replies": 26189
+        },
+        {
+          "total_wall_s": 31979.46123429991,
+          "estimated_completed_replies": 26075
+        }
+      ],
+      "day_minute_sample_n": 240,
+      "source_day_calls_in_primary": 1724,
+      "sampled_night_vehicles": 64,
+      "estimated_night_replies": 1595
+    }
+  ],
+  "method": "Archived decision-serving latencies for 240 systematically spaced workday minutes from the separate Figure 5 event trace, expanded sixfold. One minute per six-minute block with a rotating offset by hour and block. At each minute, distribute jobs onto four slots; sum these barrier times and the measured all-rule fixed-fleet floor. Approximate event nighttime work using two shared reflection routines from 64 matched seed-42 Table 5 dual-system vehicles; retain both stages. At N<=320 use corresponding observed IDs; above 320 replicate sampled vehicle traces within the eight input strata. The rule-only floor includes world setup. Fixed service rates and event mix within each stratum across scale are assumptions. The five alternate phases are sensitivity checks, not confidence intervals. Independent seed-42 Table 5 event-day clock used only for validation.",
+  "validation": {
+    "n": 320,
+    "manifest": "D:\\dual-system1120\\table5_320_candidate01\\event_table_run\\event_table_seed42\\attempt_1\\results\\20261125_055235_887330\\run_manifest.json",
+    "measured_wall_s": 14380.948448099953,
+    "measured_completed_replies": 10169,
+    "predicted_wall_s": 14494.64263429993,
+    "predicted_completed_replies": 10839,
+    "wall_relative_error": 0.007905889281940807,
+    "replies_relative_error": 0.06588651784836268
+  }
+}

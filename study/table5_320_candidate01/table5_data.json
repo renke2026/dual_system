@@ -1,0 +1,274 @@
+{
+  "n": 5,
+  "reference_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\f5_parked_fast_recheck\\runs\\full\\attempt_1\\results\\20261124_181828_459226\\run_manifest.json",
+  "policy_vehicles": 320,
+  "offline_seed": 42,
+  "run_configuration": "D:\\dual-system1120\\table5_320_candidate01\\jobs.json",
+  "seeds": [
+    {
+      "seed": 42,
+      "api_attempts": 661,
+      "successful_calls": 661,
+      "calls_by_type": {
+        "decision": 169,
+        "reflection_evolution": 320,
+        "reflection_schedule": 172
+      },
+      "prompt_tokens": 521411,
+      "completion_tokens": 78613,
+      "total_tokens": 600024,
+      "controller_wall_s": 932.4898446999723,
+      "remote_api_cost_usd": 0.0,
+      "grid_steps": 1440,
+      "energy_balance_kwh": {
+        "controlled": 2.3646862246096134e-11,
+        "background": 0.0
+      },
+      "model_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed42\\attempt_1\\results\\20261124_232332_438609\\run_manifest.json"
+    },
+    {
+      "seed": 123,
+      "api_attempts": 698,
+      "successful_calls": 698,
+      "calls_by_type": {
+        "decision": 205,
+        "reflection_evolution": 320,
+        "reflection_schedule": 173
+      },
+      "prompt_tokens": 562590,
+      "completion_tokens": 88080,
+      "total_tokens": 650670,
+      "controller_wall_s": 1010.4254722999758,
+      "remote_api_cost_usd": 0.0,
+      "grid_steps": 1440,
+      "energy_balance_kwh": {
+        "controlled": -1.000444171950221e-11,
+        "background": 0.0
+      },
+      "model_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed123\\attempt_1\\results\\20261124_233927_939307\\run_manifest.json"
+    },
+    {
+      "seed": 456,
+      "api_attempts": 669,
+      "successful_calls": 669,
+      "calls_by_type": {
+        "decision": 180,
+        "reflection_evolution": 320,
+        "reflection_schedule": 169
+      },
+      "prompt_tokens": 534083,
+      "completion_tokens": 80373,
+      "total_tokens": 614456,
+      "controller_wall_s": 932.6622729999945,
+      "remote_api_cost_usd": 0.0,
+      "grid_steps": 1440,
+      "energy_balance_kwh": {
+        "controlled": 3.637978807091713e-11,
+        "background": 0.0
+      },
+      "model_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed456\\attempt_1\\results\\20261124_235641_324399\\run_manifest.json"
+    },
+    {
+      "seed": 789,
+      "api_attempts": 676,
+      "successful_calls": 676,
+      "calls_by_type": {
+        "decision": 187,
+        "reflection_evolution": 320,
+        "reflection_schedule": 169
+      },
+      "prompt_tokens": 541689,
+      "completion_tokens": 83298,
+      "total_tokens": 624987,
+      "controller_wall_s": 973.0830567000085,
+      "remote_api_cost_usd": 0.0,
+      "grid_steps": 1440,
+      "energy_balance_kwh": {
+        "controlled": 7.275957614183426e-11,
+        "background": 0.0
+      },
+      "model_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed789\\attempt_1\\results\\20261125_001236_192644\\run_manifest.json"
+    },
+    {
+      "seed": 1024,
+      "api_attempts": 692,
+      "successful_calls": 691,
+      "calls_by_type": {
+        "decision": 197,
+        "reflection_evolution": 320,
+        "reflection_schedule": 174
+      },
+      "prompt_tokens": 555145,
+      "completion_tokens": 89647,
+      "total_tokens": 644792,
+      "controller_wall_s": 1064.3148567999597,
+      "remote_api_cost_usd": 0.0,
+      "grid_steps": 1440,
+      "energy_balance_kwh": {
+        "controlled": 3.9108272176235914e-11,
+        "background": 0.0
+      },
+      "model_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+      "manifest": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed1024\\attempt_1\\results\\20261125_002911_858052\\run_manifest.json"
+    }
+  ],
+  "mean_and_sample_sd": {
+    "api_attempts": {
+      "mean": 679.2,
+      "sample_sd": 15.514509338035799
+    },
+    "prompt_tokens": {
+      "mean": 542983.6,
+      "sample_sd": 16420.903684024215
+    },
+    "completion_tokens": {
+      "mean": 84002.2,
+      "sample_sd": 4775.004890049852
+    },
+    "total_tokens": {
+      "mean": 626985.8,
+      "sample_sd": 21011.49588201659
+    },
+    "controller_wall_s": {
+      "mean": 982.5951006999821,
+      "sample_sd": 56.006586805558335
+    },
+    "remote_api_cost_usd": {
+      "mean": 0.0,
+      "sample_sd": 0.0
+    }
+  },
+  "event_triggered": {
+    "seed": 42,
+    "api_attempts": 10175,
+    "successful_calls": 10169,
+    "calls_by_type": {
+      "decision": 9584,
+      "reflection_evolution": 320,
+      "reflection_schedule": 265
+    },
+    "prompt_tokens": 9766246,
+    "completion_tokens": 2150719,
+    "total_tokens": 11916965,
+    "controller_wall_s": 14363.642162899952,
+    "remote_api_cost_usd": 0.0,
+    "grid_steps": 1440,
+    "energy_balance_kwh": {
+      "controlled": -9.094947017729282e-12,
+      "background": 0.0
+    },
+    "model_sha256": "290402e907826be8e15ff88eb323bbcc40d77c630c5458b79cbdb69147215338",
+    "manifest": "D:\\dual-system1120\\table5_320_candidate01\\event_table_run\\event_table_seed42\\attempt_1\\results\\20261125_055235_887330\\run_manifest.json"
+  },
+  "pure_llm_estimate": {
+    "mode": "extrapolation",
+    "estimated_daily_api_calls": 460800,
+    "estimated_input_tokens": 544144800,
+    "estimated_output_tokens": 89316000,
+    "estimated_total_tokens": 633460800,
+    "estimated_wall_s": 523423.90398983366,
+    "remote_api_cost_usd": 0.0,
+    "source_manifest": "D:\\dual-system1120\\table5_320_candidate01\\pure_probe_retry1\\results\\20261125_005406_016169\\run_manifest.json",
+    "probe_requests": 192,
+    "probe_batches": [
+      {
+        "time": "00:01",
+        "calls": 24,
+        "batch_wall_s": 29.073729399999138,
+        "state_counts": {
+          "IDLE": 24
+        },
+        "prompt_tokens": 32367,
+        "completion_tokens": 4865
+      },
+      {
+        "time": "00:02",
+        "calls": 24,
+        "batch_wall_s": 25.835023499967065,
+        "state_counts": {
+          "IDLE": 11,
+          "DRIVING_TO_CHARGE": 11,
+          "CHARGING": 2
+        },
+        "prompt_tokens": 24392,
+        "completion_tokens": 4633
+      },
+      {
+        "time": "08:30",
+        "calls": 24,
+        "batch_wall_s": 27.321393899968825,
+        "state_counts": {
+          "IDLE": 24
+        },
+        "prompt_tokens": 30953,
+        "completion_tokens": 4524
+      },
+      {
+        "time": "08:31",
+        "calls": 24,
+        "batch_wall_s": 26.85185310000088,
+        "state_counts": {
+          "IDLE": 17,
+          "DRIVING_TO_CHARGE": 5,
+          "CHARGING": 2
+        },
+        "prompt_tokens": 27542,
+        "completion_tokens": 4541
+      },
+      {
+        "time": "13:00",
+        "calls": 24,
+        "batch_wall_s": 26.914527199987788,
+        "state_counts": {
+          "IDLE": 24
+        },
+        "prompt_tokens": 30617,
+        "completion_tokens": 4678
+      },
+      {
+        "time": "13:01",
+        "calls": 24,
+        "batch_wall_s": 26.043532599986065,
+        "state_counts": {
+          "IDLE": 19,
+          "DRIVING_TO_CHARGE": 3,
+          "CHARGING": 2
+        },
+        "prompt_tokens": 28039,
+        "completion_tokens": 4384
+      },
+      {
+        "time": "18:00",
+        "calls": 24,
+        "batch_wall_s": 28.694683599984273,
+        "state_counts": {
+          "IDLE": 21,
+          "DRIVING": 3
+        },
+        "prompt_tokens": 27829,
+        "completion_tokens": 4933
+      },
+      {
+        "time": "18:01",
+        "calls": 24,
+        "batch_wall_s": 27.304059999994934,
+        "state_counts": {
+          "IDLE": 14,
+          "CHARGING": 4,
+          "DRIVING": 2,
+          "DRIVING_TO_CHARGE": 4
+        },
+        "prompt_tokens": 24988,
+        "completion_tokens": 4657
+      }
+    ],
+    "extrapolation_factor": 2400.0,
+    "sampled_model_batch_wall_s": 218.03880329988897,
+    "physical_overhead_wall_s": 130.7760701001389,
+    "actual_request_attempts": 192
+  }
+}

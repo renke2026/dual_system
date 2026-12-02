@@ -1,0 +1,957 @@
+{
+  "scope": "Common range-reserve sensitivity. Map each SoC preference to reserve energy at the median taxi capacity, then convert that energy to each actual capacity. Under this case draw per kilometre, the preference is now invariant to battery size in distance units. Hard recovery constraints stay in place.",
+  "motivation": "The independently measured preferred range buffer varies by driver and distance. This conversion is a common scenario approximation and supplies no observation of individual Nanjing battery/comfort pairs.",
+  "sources": [
+    "https://doi.org/10.1049/iet-its.2014.0169",
+    "https://doi.org/10.1016/j.trf.2013.09.002"
+  ],
+  "prior_module": "diagnostics/fit320/f5_distance_reserves/distance_reserve_calibration.json",
+  "capacity_assumption": "diagnostics/fit320/f5_eligible_operating_capacity/capacity_proxy_calibration.json",
+  "reference_capacity_kwh": 52.5,
+  "source_fleet_sha256": "e97b419f3246f1f97f8ce60c9aca2d172f4e79a7fcef873685f86b9108fc13c0",
+  "candidate_fleet_sha256": "8217fc5afe13204e08456e32615f9bf8e7d314ecb92d89183b9c5b382bca5544",
+  "vehicles": [
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00001",
+      "old_reserve_soc": 0.31179254092539604,
+      "new_reserve_soc": 0.2873304396991229,
+      "interpreted_reserve_kwh": 16.369108398583293
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00002",
+      "old_reserve_soc": 0.40260931115472476,
+      "new_reserve_soc": 0.36829335188866535,
+      "interpreted_reserve_kwh": 21.13698883562305
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00003",
+      "old_reserve_soc": 0.4129639080000507,
+      "new_reserve_soc": 0.3902384650834529,
+      "interpreted_reserve_kwh": 21.68060517000266
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00004",
+      "old_reserve_soc": 0.4438130364497967,
+      "new_reserve_soc": 0.4501259955133506,
+      "interpreted_reserve_kwh": 23.300184413614325
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00005",
+      "old_reserve_soc": 0.07863489816780687,
+      "new_reserve_soc": 0.09576727785343393,
+      "interpreted_reserve_kwh": 4.128332153809861
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00006",
+      "old_reserve_soc": 0.23059228645045857,
+      "new_reserve_soc": 0.12745077447761533,
+      "interpreted_reserve_kwh": 12.106095038649075
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00007",
+      "old_reserve_soc": 0.4466175026725009,
+      "new_reserve_soc": 0.4477256133807772,
+      "interpreted_reserve_kwh": 23.447418890306295
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00008",
+      "old_reserve_soc": 0.4005600119843016,
+      "new_reserve_soc": 0.4042283505491883,
+      "interpreted_reserve_kwh": 21.029400629175832
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00009",
+      "old_reserve_soc": 0.47045546556548656,
+      "new_reserve_soc": 0.39435269216105956,
+      "interpreted_reserve_kwh": 24.698911942188044
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00010",
+      "old_reserve_soc": 0.5804626704151944,
+      "new_reserve_soc": 0.44576459499077614,
+      "interpreted_reserve_kwh": 30.474290196797707
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00011",
+      "old_reserve_soc": 0.5074396596644505,
+      "new_reserve_soc": 0.5108109811536539,
+      "interpreted_reserve_kwh": 26.64058213238365
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00012",
+      "old_reserve_soc": 0.49872309819766364,
+      "new_reserve_soc": 0.4375672081424496,
+      "interpreted_reserve_kwh": 26.18296265537734
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00013",
+      "old_reserve_soc": 0.5596544549299068,
+      "new_reserve_soc": 0.4663622098863913,
+      "interpreted_reserve_kwh": 29.381858883820108
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00014",
+      "old_reserve_soc": 0.48128997526408984,
+      "new_reserve_soc": 0.47091111536756625,
+      "interpreted_reserve_kwh": 25.267723701364716
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00015",
+      "old_reserve_soc": 0.36504037270326817,
+      "new_reserve_soc": 0.19796207427600787,
+      "interpreted_reserve_kwh": 19.16461956692158
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00016",
+      "old_reserve_soc": 0.40875720866599435,
+      "new_reserve_soc": 0.3077486782123004,
+      "interpreted_reserve_kwh": 21.459753454964705
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00017",
+      "old_reserve_soc": 0.41717060733410694,
+      "new_reserve_soc": 0.49116576523249317,
+      "interpreted_reserve_kwh": 21.901456885040613
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00018",
+      "old_reserve_soc": 0.3492632373616764,
+      "new_reserve_soc": 0.3387423938287484,
+      "interpreted_reserve_kwh": 18.336319961488012
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00019",
+      "old_reserve_soc": 0.4255840060022195,
+      "new_reserve_soc": 0.6132275419289545,
+      "interpreted_reserve_kwh": 22.343160315116524
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00020",
+      "old_reserve_soc": 0.4424108033384446,
+      "new_reserve_soc": 0.3774994956923818,
+      "interpreted_reserve_kwh": 23.226567175268343
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00021",
+      "old_reserve_soc": 0.36898465653866613,
+      "new_reserve_soc": 0.3111377584048978,
+      "interpreted_reserve_kwh": 19.371694468279973
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00022",
+      "old_reserve_soc": 0.41997507355681113,
+      "new_reserve_soc": 0.3438964572436795,
+      "interpreted_reserve_kwh": 22.048691361732583
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00023",
+      "old_reserve_soc": 0.3985667853041507,
+      "new_reserve_soc": 0.21020563415826746,
+      "interpreted_reserve_kwh": 20.92475622846791
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00024",
+      "old_reserve_soc": 0.2721802440566188,
+      "new_reserve_soc": 0.21420516469292825,
+      "interpreted_reserve_kwh": 14.289462812972486
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00025",
+      "old_reserve_soc": 0.418572840445459,
+      "new_reserve_soc": 0.370896588644312,
+      "interpreted_reserve_kwh": 21.975074123386598
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00026",
+      "old_reserve_soc": 0.4241817728908674,
+      "new_reserve_soc": 0.3684019032772746,
+      "interpreted_reserve_kwh": 22.26954307677054
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00027",
+      "old_reserve_soc": 0.4648465331200782,
+      "new_reserve_soc": 0.4591120797346046,
+      "interpreted_reserve_kwh": 24.404442988804103
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00028",
+      "old_reserve_soc": 0.46905323245413444,
+      "new_reserve_soc": 0.2750904081638309,
+      "interpreted_reserve_kwh": 24.62529470384206
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00029",
+      "old_reserve_soc": 0.3453189535262785,
+      "new_reserve_soc": 0.1838056905005871,
+      "interpreted_reserve_kwh": 18.129245060129623
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00030",
+      "old_reserve_soc": 0.3887060757156558,
+      "new_reserve_soc": 0.36109854395619956,
+      "interpreted_reserve_kwh": 20.40706897507193
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00031",
+      "old_reserve_soc": 0.33348610202008466,
+      "new_reserve_soc": 0.21059442836342263,
+      "interpreted_reserve_kwh": 17.508020356054445
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00032",
+      "old_reserve_soc": 0.42979070533627584,
+      "new_reserve_soc": 0.23529180322094412,
+      "interpreted_reserve_kwh": 22.56401203015448
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00033",
+      "old_reserve_soc": 0.5219672621090954,
+      "new_reserve_soc": 0.29414237361802575,
+      "interpreted_reserve_kwh": 27.403281260727507
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00034",
+      "old_reserve_soc": 0.16749165235136237,
+      "new_reserve_soc": 0.16749165235136237,
+      "interpreted_reserve_kwh": 8.793311748446525
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00035",
+      "old_reserve_soc": 0.448019735783853,
+      "new_reserve_soc": 0.3712839907245263,
+      "interpreted_reserve_kwh": 23.521036128652284
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00036",
+      "old_reserve_soc": 0.39067821763335475,
+      "new_reserve_soc": 0.3144523691445212,
+      "interpreted_reserve_kwh": 20.510606425751124
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00037",
+      "old_reserve_soc": 0.4382041040043883,
+      "new_reserve_soc": 0.25440736467967046,
+      "interpreted_reserve_kwh": 23.005715460230387
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00038",
+      "old_reserve_soc": 0.3709567984563651,
+      "new_reserve_soc": 0.28252227167133337,
+      "interpreted_reserve_kwh": 19.475231918959167
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00039",
+      "old_reserve_soc": 0.38673393379795684,
+      "new_reserve_soc": 0.31372377163583504,
+      "interpreted_reserve_kwh": 20.303531524392735
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00040",
+      "old_reserve_soc": 0.47547893428623195,
+      "new_reserve_soc": 0.310474743537778,
+      "interpreted_reserve_kwh": 24.962644050027176
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00041",
+      "old_reserve_soc": 0.32362539243158983,
+      "new_reserve_soc": 0.3309983120670785,
+      "interpreted_reserve_kwh": 16.990333102658465
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00042",
+      "old_reserve_soc": 0.2536967073427698,
+      "new_reserve_soc": 0.21972926043431573,
+      "interpreted_reserve_kwh": 13.319077135495414
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00043",
+      "old_reserve_soc": 0.44100857022709256,
+      "new_reserve_soc": 0.2754737428743526,
+      "interpreted_reserve_kwh": 23.152949936922358
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00044",
+      "old_reserve_soc": 0.4592376006746698,
+      "new_reserve_soc": 0.33821489869292737,
+      "interpreted_reserve_kwh": 24.109974035420162
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00045",
+      "old_reserve_soc": 0.3847617918802579,
+      "new_reserve_soc": 0.3899085372675444,
+      "interpreted_reserve_kwh": 20.19999407371354
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00046",
+      "old_reserve_soc": 0.4958175777087347,
+      "new_reserve_soc": 0.4806345263030452,
+      "interpreted_reserve_kwh": 26.03042282970857
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00047",
+      "old_reserve_soc": 0.2213505180935341,
+      "new_reserve_soc": 0.19316634433191576,
+      "interpreted_reserve_kwh": 11.62090219991054
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00048",
+      "old_reserve_soc": 0.46063983378602186,
+      "new_reserve_soc": 0.35272207146565143,
+      "interpreted_reserve_kwh": 24.183591273766147
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00049",
+      "old_reserve_soc": 0.5335893440648112,
+      "new_reserve_soc": 0.3606871852368315,
+      "interpreted_reserve_kwh": 28.013440563402586
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00050",
+      "old_reserve_soc": 0.29528466494892996,
+      "new_reserve_soc": 0.29898456493354897,
+      "interpreted_reserve_kwh": 15.502444909818824
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00051",
+      "old_reserve_soc": 0.3098203990076971,
+      "new_reserve_soc": 0.35021697655856876,
+      "interpreted_reserve_kwh": 16.2655709479041
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00052",
+      "old_reserve_soc": 0.3394025277731816,
+      "new_reserve_soc": 0.34279617875117313,
+      "interpreted_reserve_kwh": 17.818632708092032
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00053",
+      "old_reserve_soc": 0.37292894037406404,
+      "new_reserve_soc": 0.3846709120416002,
+      "interpreted_reserve_kwh": 19.578769369638362
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00054",
+      "old_reserve_soc": 0.4676509993427823,
+      "new_reserve_soc": 0.32957948639293433,
+      "interpreted_reserve_kwh": 24.55167746549607
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00055",
+      "old_reserve_soc": 0.4841954957530188,
+      "new_reserve_soc": 0.5018911230975724,
+      "interpreted_reserve_kwh": 25.420263527033487
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00056",
+      "old_reserve_soc": 0.23521317062892083,
+      "new_reserve_soc": 0.24303267507914708,
+      "interpreted_reserve_kwh": 12.348691458018344
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00057",
+      "old_reserve_soc": 0.37490108229176305,
+      "new_reserve_soc": 0.2937800097241487,
+      "interpreted_reserve_kwh": 19.68230682031756
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00058",
+      "old_reserve_soc": 0.22597140227199633,
+      "new_reserve_soc": 0.2033616059715287,
+      "interpreted_reserve_kwh": 11.863498619279808
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00059",
+      "old_reserve_soc": 0.5045341391755216,
+      "new_reserve_soc": 0.5066239437356688,
+      "interpreted_reserve_kwh": 26.488042306714885
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00060",
+      "old_reserve_soc": 0.5248727825980243,
+      "new_reserve_soc": 0.367743446413928,
+      "interpreted_reserve_kwh": 27.555821086396275
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00061",
+      "old_reserve_soc": 0.41436614111140274,
+      "new_reserve_soc": 0.23581361163999126,
+      "interpreted_reserve_kwh": 21.754222408348642
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00062",
+      "old_reserve_soc": 0.4536286682292614,
+      "new_reserve_soc": 0.3603757930926628,
+      "interpreted_reserve_kwh": 23.815505082036225
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00063",
+      "old_reserve_soc": 0.4508242020065572,
+      "new_reserve_soc": 0.3237391633935974,
+      "interpreted_reserve_kwh": 23.668270605344254
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00064",
+      "old_reserve_soc": 0.3630682307855692,
+      "new_reserve_soc": 0.407157857162301,
+      "interpreted_reserve_kwh": 19.061082116242385
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00065",
+      "old_reserve_soc": 0.40465861032514794,
+      "new_reserve_soc": 0.24740144279373302,
+      "interpreted_reserve_kwh": 21.244577042070265
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00066",
+      "old_reserve_soc": 0.4067079094955712,
+      "new_reserve_soc": 0.22696988891667103,
+      "interpreted_reserve_kwh": 21.352165248517487
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00067",
+      "old_reserve_soc": 0.32954181818468675,
+      "new_reserve_soc": 0.21276951079532802,
+      "interpreted_reserve_kwh": 17.300945454696055
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00068",
+      "old_reserve_soc": 0.6012708859004817,
+      "new_reserve_soc": 0.6082966476053073,
+      "interpreted_reserve_kwh": 31.56672150977529
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00069",
+      "old_reserve_soc": 0.21672963391507186,
+      "new_reserve_soc": 0.23925934459876377,
+      "interpreted_reserve_kwh": 11.378305780541272
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00070",
+      "old_reserve_soc": 0.5394003850426691,
+      "new_reserve_soc": 0.3562527383424537,
+      "interpreted_reserve_kwh": 28.318520214740126
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00071",
+      "old_reserve_soc": 0.2860428965920055,
+      "new_reserve_soc": 0.3396026784336598,
+      "interpreted_reserve_kwh": 15.017252071080287
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00072",
+      "old_reserve_soc": 0.20286698137968512,
+      "new_reserve_soc": 0.1475191511540614,
+      "interpreted_reserve_kwh": 10.650516522433469
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00073",
+      "old_reserve_soc": 0.3058761151722991,
+      "new_reserve_soc": 0.25167569543008694,
+      "interpreted_reserve_kwh": 16.058496046545702
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00074",
+      "old_reserve_soc": 0.38278964996255893,
+      "new_reserve_soc": 0.38166729242906605,
+      "interpreted_reserve_kwh": 20.096456623034342
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00075",
+      "old_reserve_soc": 0.5306838235758822,
+      "new_reserve_soc": 0.44621013236699275,
+      "interpreted_reserve_kwh": 27.860900737733814
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00076",
+      "old_reserve_soc": 0.376873224209462,
+      "new_reserve_soc": 0.3192130640024487,
+      "interpreted_reserve_kwh": 19.785844270996755
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00077",
+      "old_reserve_soc": 0.5277783030869533,
+      "new_reserve_soc": 0.5304037776551462,
+      "interpreted_reserve_kwh": 27.708360912065046
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00078",
+      "old_reserve_soc": 0.34729109544397746,
+      "new_reserve_soc": 0.19961397533982161,
+      "interpreted_reserve_kwh": 18.232782510808818
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00079",
+      "old_reserve_soc": 0.4311929384476279,
+      "new_reserve_soc": 0.5162590215713282,
+      "interpreted_reserve_kwh": 22.637629268500465
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00080",
+      "old_reserve_soc": 0.49000653673087674,
+      "new_reserve_soc": 0.45800066666714884,
+      "interpreted_reserve_kwh": 25.72534317837103
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00081",
+      "old_reserve_soc": 0.4101594417773465,
+      "new_reserve_soc": 0.4789294723506723,
+      "interpreted_reserve_kwh": 21.53337069331069
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00082",
+      "old_reserve_soc": 0.20748786555814736,
+      "new_reserve_soc": 0.15717838677141094,
+      "interpreted_reserve_kwh": 10.893112941802736
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00083",
+      "old_reserve_soc": 0.2629384756996943,
+      "new_reserve_soc": 0.26337303721697075,
+      "interpreted_reserve_kwh": 13.804269974233952
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00084",
+      "old_reserve_soc": 0.35123537927937537,
+      "new_reserve_soc": 0.267943811261613,
+      "interpreted_reserve_kwh": 18.439857412167207
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00085",
+      "old_reserve_soc": 0.46624876623143025,
+      "new_reserve_soc": 0.4788913825296968,
+      "interpreted_reserve_kwh": 24.47806022715009
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00086",
+      "old_reserve_soc": 0.4929120572198057,
+      "new_reserve_soc": 0.38107093207187137,
+      "interpreted_reserve_kwh": 25.8778830040398
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00087",
+      "old_reserve_soc": 0.3275696762669878,
+      "new_reserve_soc": 0.3084120231458847,
+      "interpreted_reserve_kwh": 17.19740800401686
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00088",
+      "old_reserve_soc": 0.43259517155898,
+      "new_reserve_soc": 0.5407972732487875,
+      "interpreted_reserve_kwh": 22.71124650684645
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00089",
+      "old_reserve_soc": 0.3808175080448599,
+      "new_reserve_soc": 0.34541309199088693,
+      "interpreted_reserve_kwh": 19.992919172355144
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00090",
+      "old_reserve_soc": 0.1439273654420307,
+      "new_reserve_soc": 0.11513414121567997,
+      "interpreted_reserve_kwh": 7.556186685706611
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00091",
+      "old_reserve_soc": 0.23983405480738307,
+      "new_reserve_soc": 0.26684559529030255,
+      "interpreted_reserve_kwh": 12.591287877387611
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00092",
+      "old_reserve_soc": 0.4522264351179093,
+      "new_reserve_soc": 0.4107638317768877,
+      "interpreted_reserve_kwh": 23.741887843690236
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00093",
+      "old_reserve_soc": 0.39265035955105376,
+      "new_reserve_soc": 0.39957289635413173,
+      "interpreted_reserve_kwh": 20.614143876430322
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00094",
+      "old_reserve_soc": 0.3965946433864517,
+      "new_reserve_soc": 0.42458340831297325,
+      "interpreted_reserve_kwh": 20.82121877778871
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00095",
+      "old_reserve_soc": 0.3532075211970744,
+      "new_reserve_soc": 0.3229127292786164,
+      "interpreted_reserve_kwh": 18.543394862846405
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00096",
+      "old_reserve_soc": 0.25831759152123207,
+      "new_reserve_soc": 0.259818026835441,
+      "interpreted_reserve_kwh": 13.561673554864683
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00097",
+      "old_reserve_soc": 0.4269862391135716,
+      "new_reserve_soc": 0.45031176000327733,
+      "interpreted_reserve_kwh": 22.41677755346251
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00098",
+      "old_reserve_soc": 0.4157683742227548,
+      "new_reserve_soc": 0.42776713199244276,
+      "interpreted_reserve_kwh": 21.827839646694628
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00099",
+      "old_reserve_soc": 0.5132507006423085,
+      "new_reserve_soc": 0.30410809273012085,
+      "interpreted_reserve_kwh": 26.945661783721196
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00100",
+      "old_reserve_soc": 0.36109608886787026,
+      "new_reserve_soc": 0.2693812461251984,
+      "interpreted_reserve_kwh": 18.957544665563187
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00101",
+      "old_reserve_soc": 0.19105593926069409,
+      "new_reserve_soc": 0.19248512820166366,
+      "interpreted_reserve_kwh": 10.030436811186439
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00102",
+      "old_reserve_soc": 0.43960633711574043,
+      "new_reserve_soc": 0.44682643358191165,
+      "interpreted_reserve_kwh": 23.079332698576373
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00103",
+      "old_reserve_soc": 0.3946225014687527,
+      "new_reserve_soc": 0.21200825236094156,
+      "interpreted_reserve_kwh": 20.717681327109517
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00104",
+      "old_reserve_soc": 0.29066378077046773,
+      "new_reserve_soc": 0.226237277839475,
+      "interpreted_reserve_kwh": 15.259848490449556
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00105",
+      "old_reserve_soc": 0.4213773066681632,
+      "new_reserve_soc": 0.3813981716589618,
+      "interpreted_reserve_kwh": 22.12230860007857
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00106",
+      "old_reserve_soc": 0.2444549389858453,
+      "new_reserve_soc": 0.17314249675319812,
+      "interpreted_reserve_kwh": 12.833884296756878
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00107",
+      "old_reserve_soc": 0.33743038585548263,
+      "new_reserve_soc": 0.34023731792939205,
+      "interpreted_reserve_kwh": 17.715095257412838
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00108",
+      "old_reserve_soc": 0.4634443000087261,
+      "new_reserve_soc": 0.4375867309920779,
+      "interpreted_reserve_kwh": 24.33082575045812
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00109",
+      "old_reserve_soc": 0.3216532505138909,
+      "new_reserve_soc": 0.28030099036430145,
+      "interpreted_reserve_kwh": 16.88679565197927
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00110",
+      "old_reserve_soc": 0.4339974046703321,
+      "new_reserve_soc": 0.5026202353463413,
+      "interpreted_reserve_kwh": 22.784863745192435
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00111",
+      "old_reserve_soc": 0.34137466969088054,
+      "new_reserve_soc": 0.3497421743038896,
+      "interpreted_reserve_kwh": 17.922170158771227
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00112",
+      "old_reserve_soc": 0.5103451801533795,
+      "new_reserve_soc": 0.3409730505621592,
+      "interpreted_reserve_kwh": 26.793121958052424
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00113",
+      "old_reserve_soc": 0.35912394695017125,
+      "new_reserve_soc": 0.26222889780316405,
+      "interpreted_reserve_kwh": 18.85400721488399
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00114",
+      "old_reserve_soc": 0.41156167488869855,
+      "new_reserve_soc": 0.32032879129268166,
+      "interpreted_reserve_kwh": 21.606987931656676
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00115",
+      "old_reserve_soc": 0.28142201241354325,
+      "new_reserve_soc": 0.22396757127519493,
+      "interpreted_reserve_kwh": 14.77465565171102
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00116",
+      "old_reserve_soc": 0.47257341379730305,
+      "new_reserve_soc": 0.28291683545419094,
+      "interpreted_reserve_kwh": 24.810104224358412
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00117",
+      "old_reserve_soc": 0.43680187089303624,
+      "new_reserve_soc": 0.33628703323191356,
+      "interpreted_reserve_kwh": 22.932098221884402
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00118",
+      "old_reserve_soc": 0.5190617416201664,
+      "new_reserve_soc": 0.4985517031974851,
+      "interpreted_reserve_kwh": 27.250741435058735
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00119",
+      "old_reserve_soc": 0.45783536756331766,
+      "new_reserve_soc": 0.39357644782546974,
+      "interpreted_reserve_kwh": 24.036356797074177
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00120",
+      "old_reserve_soc": 0.31573682476079395,
+      "new_reserve_soc": 0.30854950241162415,
+      "interpreted_reserve_kwh": 16.576183299941682
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00121",
+      "old_reserve_soc": 0.5364948645537402,
+      "new_reserve_soc": 0.550109960948461,
+      "interpreted_reserve_kwh": 28.16598038907136
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00122",
+      "old_reserve_soc": 0.37884536612716097,
+      "new_reserve_soc": 0.275210347847821,
+      "interpreted_reserve_kwh": 19.88938172167595
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00123",
+      "old_reserve_soc": 0.4871010162419478,
+      "new_reserve_soc": 0.3691456537690702,
+      "interpreted_reserve_kwh": 25.57280335270226
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00124",
+      "old_reserve_soc": 0.120363078532699,
+      "new_reserve_soc": 0.12728175664172228,
+      "interpreted_reserve_kwh": 6.319061622966697
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00125",
+      "old_reserve_soc": 0.313764682843095,
+      "new_reserve_soc": 0.24755642499838168,
+      "interpreted_reserve_kwh": 16.472645849262488
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00126",
+      "old_reserve_soc": 0.4783844547751609,
+      "new_reserve_soc": 0.28940402922131375,
+      "interpreted_reserve_kwh": 25.115183875695948
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00127",
+      "old_reserve_soc": 0.462042066897374,
+      "new_reserve_soc": 0.34814874703711096,
+      "interpreted_reserve_kwh": 24.257208512112133
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00128",
+      "old_reserve_soc": 0.3354582439377837,
+      "new_reserve_soc": 0.2702251692695149,
+      "interpreted_reserve_kwh": 17.611557806733643
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00129",
+      "old_reserve_soc": 0.3571518050324723,
+      "new_reserve_soc": 0.371134935669054,
+      "interpreted_reserve_kwh": 18.750469764204794
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00130",
+      "old_reserve_soc": 0.5492503471872632,
+      "new_reserve_soc": 0.38956224411456836,
+      "interpreted_reserve_kwh": 28.835643227331317
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00131",
+      "old_reserve_soc": 0.43539963778168417,
+      "new_reserve_soc": 0.38286155968366814,
+      "interpreted_reserve_kwh": 22.858480983538417
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00132",
+      "old_reserve_soc": 0.4564331344519656,
+      "new_reserve_soc": 0.5243159024605527,
+      "interpreted_reserve_kwh": 23.962739558728195
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00133",
+      "old_reserve_soc": 0.21210874973660962,
+      "new_reserve_soc": 0.1468243608134891,
+      "interpreted_reserve_kwh": 11.135709361172005
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00134",
+      "old_reserve_soc": 0.3078482570899981,
+      "new_reserve_soc": 0.33463311583057725,
+      "interpreted_reserve_kwh": 16.1620334972249
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00135",
+      "old_reserve_soc": 0.30390397325460017,
+      "new_reserve_soc": 0.18779528768188541,
+      "interpreted_reserve_kwh": 15.95495859586651
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00136",
+      "old_reserve_soc": 0.3315139601023857,
+      "new_reserve_soc": 0.31560440299859566,
+      "interpreted_reserve_kwh": 17.40448290537525
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00137",
+      "old_reserve_soc": 0.2999055491273922,
+      "new_reserve_soc": 0.3684148423834763,
+      "interpreted_reserve_kwh": 15.74504132918809
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00138",
+      "old_reserve_soc": 0.3433468116085795,
+      "new_reserve_soc": 0.3538562455060476,
+      "interpreted_reserve_kwh": 18.025707609450425
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00139",
+      "old_reserve_soc": 0.4550309013406135,
+      "new_reserve_soc": 0.29053482763423616,
+      "interpreted_reserve_kwh": 23.88912232038221
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00140",
+      "old_reserve_soc": 0.4452152695611488,
+      "new_reserve_soc": 0.45962436083688446,
+      "interpreted_reserve_kwh": 23.373801651960314
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00141",
+      "old_reserve_soc": 0.4227795397795153,
+      "new_reserve_soc": 0.45606375602937527,
+      "interpreted_reserve_kwh": 22.195925838424554
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00142",
+      "old_reserve_soc": 0.3177089666784929,
+      "new_reserve_soc": 0.31165916784855435,
+      "interpreted_reserve_kwh": 16.679720750620877
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00143",
+      "old_reserve_soc": 0.5161562211312374,
+      "new_reserve_soc": 0.44315234889084504,
+      "interpreted_reserve_kwh": 27.098201609389964
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00144",
+      "old_reserve_soc": 0.26755935987815654,
+      "new_reserve_soc": 0.2185871632195402,
+      "interpreted_reserve_kwh": 14.046866393603219
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00145",
+      "old_reserve_soc": 0.3196811085961919,
+      "new_reserve_soc": 0.29939057302138444,
+      "interpreted_reserve_kwh": 16.783258201300075
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00146",
+      "old_reserve_soc": 0.5908667781578381,
+      "new_reserve_soc": 0.8180911650077657,
+      "interpreted_reserve_kwh": 31.020505853286497
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00147",
+      "old_reserve_soc": 0.3255975343492888,
+      "new_reserve_soc": 0.32776371580004693,
+      "interpreted_reserve_kwh": 17.093870553337663
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00148",
+      "old_reserve_soc": 0.4283884722249237,
+      "new_reserve_soc": 0.31939214790250275,
+      "interpreted_reserve_kwh": 22.490394791808495
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00149",
+      "old_reserve_soc": 0.276801128235081,
+      "new_reserve_soc": 0.2770296756168456,
+      "interpreted_reserve_kwh": 14.532059232341753
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00150",
+      "old_reserve_soc": 0.4494219688952051,
+      "new_reserve_soc": 0.4612806919275808,
+      "interpreted_reserve_kwh": 23.594653366998266
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00151",
+      "old_reserve_soc": 0.24907582316430757,
+      "new_reserve_soc": 0.2207891028049476,
+      "interpreted_reserve_kwh": 13.076480716126147
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00152",
+      "old_reserve_soc": 0.3670125146209672,
+      "new_reserve_soc": 0.3842288661675337,
+      "interpreted_reserve_kwh": 19.268157017600778
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00153",
+      "old_reserve_soc": 0.5016286186865926,
+      "new_reserve_soc": 0.34310988181087804,
+      "interpreted_reserve_kwh": 26.33550248104611
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00154",
+      "old_reserve_soc": 0.35517966311477334,
+      "new_reserve_soc": 0.31716384808076986,
+      "interpreted_reserve_kwh": 18.6469323135256
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00155",
+      "old_reserve_soc": 0.30193183133690116,
+      "new_reserve_soc": 0.2520309204757704,
+      "interpreted_reserve_kwh": 15.851421145187311
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00156",
+      "old_reserve_soc": 0.5700585626725507,
+      "new_reserve_soc": 0.5123720301868491,
+      "interpreted_reserve_kwh": 29.928074540308913
+    },
+    {
+      "vehicle": "agent_fleet_GIG_WORKER_00157",
+      "old_reserve_soc": 0.6361852591315327,
+      "new_reserve_soc": 0.5091644130007679,
+      "interpreted_reserve_kwh": 33.39972610440547
+    }
+  ]
+}

@@ -1,0 +1,1329 @@
+{
+  "cells": [
+    {
+      "table": "6",
+      "row": "Dual-system",
+      "column": "API calls",
+      "printed": "679.20 ± 15.51",
+      "recalculated": [
+        679.2,
+        15.514509338035799
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Dual-system",
+      "column": "Input tokens(M)",
+      "printed": "0.543 ± 0.016",
+      "recalculated": [
+        0.5429836,
+        0.01642090368402424
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Dual-system",
+      "column": "Output tokens(M)",
+      "printed": "0.084 ± 0.005",
+      "recalculated": [
+        0.0840022,
+        0.004775004890049854
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Dual-system",
+      "column": "Total tokens(M)",
+      "printed": "0.627 ± 0.021",
+      "recalculated": [
+        0.6269858,
+        0.021011495882016586
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Dual-system",
+      "column": "Wall-clocktime (h)",
+      "printed": "0.273 ± 0.016",
+      "recalculated": [
+        0.2729430835277728,
+        0.015557385223766205
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Event-triggered LLM",
+      "column": "API calls",
+      "printed": "10,819.25 ± 849.53",
+      "recalculated": [
+        10819.25,
+        849.525897192075
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Event-triggered LLM",
+      "column": "Input tokens(M)",
+      "printed": "10.398 ± 0.799",
+      "recalculated": [
+        10.3978425,
+        0.7989505808723922
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Event-triggered LLM",
+      "column": "Output tokens(M)",
+      "printed": "2.280 ± 0.185",
+      "recalculated": [
+        2.2796995,
+        0.18467275821752024
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Event-triggered LLM",
+      "column": "Total tokens(M)",
+      "printed": "12.678 ± 0.983",
+      "recalculated": [
+        12.677541999999999,
+        0.9830258749795625
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Event-triggered LLM",
+      "column": "Wall-clocktime (h)",
+      "printed": "4.360 ± 0.383",
+      "recalculated": [
+        4.359969655597221,
+        0.38321783267021725
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Pure-LLM",
+      "column": "API calls",
+      "printed": "460,800",
+      "recalculated": 460800,
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Pure-LLM",
+      "column": "Input tokens(M)",
+      "printed": "544.145 ± 26.072",
+      "recalculated": [
+        544.1448,
+        26.07232205999306
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Pure-LLM",
+      "column": "Output tokens(M)",
+      "printed": "89.316 ± 2.688",
+      "recalculated": [
+        89.316,
+        2.68752424361158
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Pure-LLM",
+      "column": "Total tokens(M)",
+      "printed": "633.461 ± 23.749",
+      "recalculated": [
+        633.4608000000001,
+        23.749076115082865
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "6",
+      "row": "Pure-LLM",
+      "column": "Wall-clocktime (h)",
+      "printed": "145.4 ± 3.4",
+      "recalculated": [
+        145.3955288860649,
+        3.4071061220965877
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Malformed JSON in raw replies",
+      "column": "UnmaskedLLM",
+      "printed": "68.23 ± 3.36",
+      "recalculated": [
+        68.22916666666667,
+        3.355234043418005
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Malformed JSON in raw replies",
+      "column": "PromptMasking",
+      "printed": "41.25 ± 1.45",
+      "recalculated": [
+        41.25,
+        1.4452538464074596
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Malformed JSON in raw replies",
+      "column": "Prompt +Pydantic",
+      "printed": "41.25 ± 1.45",
+      "recalculated": [
+        41.25,
+        1.4452538464074596
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Malformed JSON in raw replies",
+      "column": "Dual-system",
+      "printed": "41.25 ± 1.45",
+      "recalculated": [
+        41.25,
+        1.4452538464074596
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Invalid station in raw replies",
+      "column": "UnmaskedLLM",
+      "printed": "6.98 ± 0.70",
+      "recalculated": [
+        6.979166666666667,
+        0.6987712429686843
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Invalid station in raw replies",
+      "column": "PromptMasking",
+      "printed": "0.62 ± 0.23",
+      "recalculated": [
+        0.625,
+        0.23292374765622811
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Invalid station in raw replies",
+      "column": "Prompt +Pydantic",
+      "printed": "0.62 ± 0.23",
+      "recalculated": [
+        0.625,
+        0.23292374765622811
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Invalid station in raw replies",
+      "column": "Dual-system",
+      "printed": "0.62 ± 0.23",
+      "recalculated": [
+        0.625,
+        0.23292374765622811
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Physically infeasible action in raw replies",
+      "column": "UnmaskedLLM",
+      "printed": "64.38 ± 2.35",
+      "recalculated": [
+        64.375,
+        2.346641734597669
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Physically infeasible action in raw replies",
+      "column": "PromptMasking",
+      "printed": "0.21 ± 0.29",
+      "recalculated": [
+        0.20833333333333334,
+        0.285272165367274
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Physically infeasible action in raw replies",
+      "column": "Prompt +Pydantic",
+      "printed": "0.21 ± 0.29",
+      "recalculated": [
+        0.20833333333333334,
+        0.285272165367274
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Physically infeasible action in raw replies",
+      "column": "Dual-system",
+      "printed": "0.21 ± 0.29",
+      "recalculated": [
+        0.20833333333333334,
+        0.285272165367274
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Raw replies with any generation defect",
+      "column": "UnmaskedLLM",
+      "printed": "88.75 ± 0.95",
+      "recalculated": [
+        88.75,
+        0.9461407356554673
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Raw replies with any generation defect",
+      "column": "PromptMasking",
+      "printed": "42.50 ± 2.04",
+      "recalculated": [
+        42.5,
+        2.037250751625827
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Raw replies with any generation defect",
+      "column": "Prompt +Pydantic",
+      "printed": "42.50 ± 2.04",
+      "recalculated": [
+        42.5,
+        2.037250751625827
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Raw replies with any generation defect",
+      "column": "Dual-system",
+      "printed": "42.50 ± 2.04",
+      "recalculated": [
+        42.5,
+        2.037250751625827
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Automatic repair by Pydantic",
+      "column": "UnmaskedLLM",
+      "printed": "—",
+      "recalculated": null,
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Automatic repair by Pydantic",
+      "column": "PromptMasking",
+      "printed": "—",
+      "recalculated": null,
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Automatic repair by Pydantic",
+      "column": "Prompt +Pydantic",
+      "printed": "41.25 ± 1.45",
+      "recalculated": [
+        41.25,
+        1.4452538464074596
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Automatic repair by Pydantic",
+      "column": "Dual-system",
+      "printed": "41.25 ± 1.45",
+      "recalculated": [
+        41.25,
+        1.4452538464074596
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Blocked by the FSM",
+      "column": "UnmaskedLLM",
+      "printed": "—",
+      "recalculated": null,
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Blocked by the FSM",
+      "column": "PromptMasking",
+      "printed": "—",
+      "recalculated": null,
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Blocked by the FSM",
+      "column": "Prompt +Pydantic",
+      "printed": "—",
+      "recalculated": null,
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Blocked by the FSM",
+      "column": "Dual-system",
+      "printed": "1.56 ± 0.82",
+      "recalculated": [
+        1.5625,
+        0.8235098073355154
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Invalid or non-executable final action",
+      "column": "UnmaskedLLM",
+      "printed": "88.75 ± 0.95",
+      "recalculated": [
+        88.75,
+        0.9461407356554673
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Invalid or non-executable final action",
+      "column": "PromptMasking",
+      "printed": "42.50 ± 2.04",
+      "recalculated": [
+        42.5,
+        2.037250751625827
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Invalid or non-executable final action",
+      "column": "Prompt +Pydantic",
+      "printed": "1.56 ± 0.82",
+      "recalculated": [
+        1.5625,
+        0.8235098073355154
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "7",
+      "row": "Invalid or non-executable final action",
+      "column": "Dual-system",
+      "printed": "0.00 ± 0.00",
+      "recalculated": [
+        0.0,
+        0.0
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "Full Model (this study)",
+      "column": "Scheduled departureto actual arrival ↓(min/trip leg)",
+      "printed": "18.294",
+      "recalculated": 18.294444444444444,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "Full Model (this study)",
+      "column": "Mean chargingcost ↓(CNY/kWh)",
+      "printed": "1.0859",
+      "recalculated": 1.0859199213257076,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "Full Model (this study)",
+      "column": "Energy-adjustedcost ↓(CNY/vehicle)",
+      "printed": "19.973",
+      "recalculated": 19.972675273322558,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "No Memory (no retrieval)",
+      "column": "Scheduled departureto actual arrival ↓(min/trip leg)",
+      "printed": "18.495",
+      "recalculated": 18.494642857142857,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "No Memory (no retrieval)",
+      "column": "Mean chargingcost ↓(CNY/kWh)",
+      "printed": "1.1107",
+      "recalculated": 1.1107414036838814,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "No Memory (no retrieval)",
+      "column": "Energy-adjustedcost ↓(CNY/vehicle)",
+      "printed": "21.409",
+      "recalculated": 21.40887059201301,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "No Neg.-Utility Bias",
+      "column": "Scheduled departureto actual arrival ↓(min/trip leg)",
+      "printed": "19.160",
+      "recalculated": 19.159523809523808,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "No Neg.-Utility Bias",
+      "column": "Mean chargingcost ↓(CNY/kWh)",
+      "printed": "1.1384",
+      "recalculated": 1.138375422713898,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "No Neg.-Utility Bias",
+      "column": "Energy-adjustedcost ↓(CNY/vehicle)",
+      "printed": "23.194",
+      "recalculated": 23.194337619858366,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "Fixed Personality (no evolution)",
+      "column": "Scheduled departureto actual arrival ↓(min/trip leg)",
+      "printed": "18.696",
+      "recalculated": 18.695833333333333,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "Fixed Personality (no evolution)",
+      "column": "Mean chargingcost ↓(CNY/kWh)",
+      "printed": "1.1058",
+      "recalculated": 1.1058165838178458,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "Fixed Personality (no evolution)",
+      "column": "Energy-adjustedcost ↓(CNY/vehicle)",
+      "printed": "22.041",
+      "recalculated": 22.041438737358046,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "No Reflection (memory w/o distillation)",
+      "column": "Scheduled departureto actual arrival ↓(min/trip leg)",
+      "printed": "18.699",
+      "recalculated": 18.698809523809523,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "No Reflection (memory w/o distillation)",
+      "column": "Mean chargingcost ↓(CNY/kWh)",
+      "printed": "1.1082",
+      "recalculated": 1.1082122019055287,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "No Reflection (memory w/o distillation)",
+      "column": "Energy-adjustedcost ↓(CNY/vehicle)",
+      "printed": "21.502",
+      "recalculated": 21.50207853313536,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "System 1 Only (Pure-Rule)",
+      "column": "Scheduled departureto actual arrival ↓(min/trip leg)",
+      "printed": "18.335",
+      "recalculated": 18.334920634920636,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "System 1 Only (Pure-Rule)",
+      "column": "Mean chargingcost ↓(CNY/kWh)",
+      "printed": "1.1029",
+      "recalculated": 1.1029313490621928,
+      "status": "matched"
+    },
+    {
+      "table": "8",
+      "row": "System 1 Only (Pure-Rule)",
+      "column": "Energy-adjustedcost ↓(CNY/vehicle)",
+      "printed": "21.439",
+      "recalculated": 21.439293204107038,
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Default",
+      "column": "Peak Load(MW)",
+      "printed": "9.612 ± 0.049",
+      "recalculated": [
+        9.611919272,
+        0.048831101669056784
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Default",
+      "column": "Min Voltage(p.u.)",
+      "printed": "0.97248 ± 0.00024",
+      "recalculated": [
+        0.9724818356,
+        0.00023839563824092576
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Default",
+      "column": "Peak PriceMultiplier",
+      "printed": "1.25 ± 0.01",
+      "recalculated": [
+        1.248,
+        0.008366600265340763
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Default",
+      "column": "LLM Calls",
+      "printed": "679.2 ± 15.5",
+      "recalculated": [
+        679.2,
+        15.514509338035799
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Mild",
+      "column": "Peak Load(MW)",
+      "printed": "9.620 ± 0.055",
+      "recalculated": [
+        9.6199885768,
+        0.055476926335231144
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Mild",
+      "column": "Min Voltage(p.u.)",
+      "printed": "0.97233 ± 0.00020",
+      "recalculated": [
+        0.9723302264,
+        0.00020408565603023294
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Mild",
+      "column": "Peak PriceMultiplier",
+      "printed": "1.00 ± 0.00",
+      "recalculated": [
+        1.0,
+        0.0
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Mild",
+      "column": "LLM Calls",
+      "printed": "644.0 ± 4.9",
+      "recalculated": [
+        644,
+        4.898979485566356
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Extreme",
+      "column": "Peak Load(MW)",
+      "printed": "9.593 ± 0.040",
+      "recalculated": [
+        9.5929623876,
+        0.039944678602408926
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Extreme",
+      "column": "Min Voltage(p.u.)",
+      "printed": "0.97250 ± 0.00009",
+      "recalculated": [
+        0.9724975621999999,
+        8.890523304449038e-05
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Extreme",
+      "column": "Peak PriceMultiplier",
+      "printed": "2.05 ± 0.01",
+      "recalculated": [
+        2.046,
+        0.008944271909999142
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Extreme",
+      "column": "LLM Calls",
+      "printed": "741.6 ± 19.1",
+      "recalculated": [
+        741.6,
+        19.112822920751398
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Mild",
+      "column": "Peak Load(MW)",
+      "printed": "9.580 ± 0.040",
+      "recalculated": [
+        9.5796570322,
+        0.04030709592658446
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Mild",
+      "column": "Min Voltage(p.u.)",
+      "printed": "0.97252 ± 0.00022",
+      "recalculated": [
+        0.9725248918,
+        0.0002171292062233757
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Mild",
+      "column": "Peak PriceMultiplier",
+      "printed": "1.25 ± 0.00",
+      "recalculated": [
+        1.248,
+        0.004472135954999583
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Mild",
+      "column": "LLM Calls",
+      "printed": "675.2 ± 9.6",
+      "recalculated": [
+        675.2,
+        9.628083921528727
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Extreme",
+      "column": "Peak Load(MW)",
+      "printed": "9.598 ± 0.029",
+      "recalculated": [
+        9.598382272,
+        0.02912887746411861
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Extreme",
+      "column": "Min Voltage(p.u.)",
+      "printed": "0.97250 ± 0.00008",
+      "recalculated": [
+        0.9725012926,
+        8.190462563433809e-05
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Extreme",
+      "column": "Peak PriceMultiplier",
+      "printed": "1.25 ± 0.00",
+      "recalculated": [
+        1.248,
+        0.004472135954999583
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.1",
+      "row": "Extreme",
+      "column": "LLM Calls",
+      "printed": "705.4 ± 7.1",
+      "recalculated": [
+        705.4,
+        7.092249290598858
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.2",
+      "row": "Disabled",
+      "column": "Withheld at 0.940 p.u.(kWh)",
+      "printed": "0.00 ± 0.00",
+      "recalculated": [
+        0.0,
+        0.0
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.2",
+      "row": "Disabled",
+      "column": "Withheld at 0.930 p.u.(kWh)",
+      "printed": "0.00 ± 0.00",
+      "recalculated": [
+        0.0,
+        0.0
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.2",
+      "row": "Mild",
+      "column": "Withheld at 0.940 p.u.(kWh)",
+      "printed": "2.16 ± 0.74",
+      "recalculated": [
+        2.1620512836,
+        0.7376167087520749
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.2",
+      "row": "Mild",
+      "column": "Withheld at 0.930 p.u.(kWh)",
+      "printed": "8.39 ± 1.54",
+      "recalculated": [
+        8.386635404,
+        1.535630656252735
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.2",
+      "row": "Default",
+      "column": "Withheld at 0.940 p.u.(kWh)",
+      "printed": "4.31 ± 1.47",
+      "recalculated": [
+        4.3137911142,
+        1.4687354938028148
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.2",
+      "row": "Default",
+      "column": "Withheld at 0.930 p.u.(kWh)",
+      "printed": "16.73 ± 3.05",
+      "recalculated": [
+        16.7289876848,
+        3.0531765111572486
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.2",
+      "row": "Strong",
+      "column": "Withheld at 0.940 p.u.(kWh)",
+      "printed": "6.46 ± 2.19",
+      "recalculated": [
+        6.455305055,
+        2.19343376532903
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "C.2",
+      "row": "Strong",
+      "column": "Withheld at 0.930 p.u.(kWh)",
+      "printed": "25.03 ± 4.55",
+      "recalculated": [
+        25.027444372399998,
+        4.552891028886337
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Invalid JSON rate (%)",
+      "column": "Qwen2.5-7B-Instruct",
+      "printed": "0.00 ± 0.00",
+      "recalculated": [
+        0.0,
+        0.0
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Invalid JSON rate (%)",
+      "column": "Qwen2.5-3B-Instruct",
+      "printed": "0.00 ± 0.00",
+      "recalculated": [
+        0.0,
+        0.0
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Invalid JSON rate (%)",
+      "column": "Llama-3.1-8B-Instruct",
+      "printed": "0.00 ± 0.00",
+      "recalculated": [
+        0.0,
+        0.0
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Invalid station ID (%)",
+      "column": "Qwen2.5-7B-Instruct",
+      "printed": "0.00 ± 0.00",
+      "recalculated": [
+        0.0,
+        0.0
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Invalid station ID (%)",
+      "column": "Qwen2.5-3B-Instruct",
+      "printed": "0.40 ± 0.66",
+      "recalculated": [
+        0.3956228956228956,
+        0.6571589307839001
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Invalid station ID (%)",
+      "column": "Llama-3.1-8B-Instruct",
+      "printed": "0.26 ± 0.39",
+      "recalculated": [
+        0.2564102564102564,
+        0.38879514955163114
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Final illegal action (%)",
+      "column": "Qwen2.5-7B-Instruct",
+      "printed": "0.00 ± 0.00",
+      "recalculated": [
+        0.0,
+        0.0
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Final illegal action (%)",
+      "column": "Qwen2.5-3B-Instruct",
+      "printed": "0.00 ± 0.00",
+      "recalculated": [
+        0.0,
+        0.0
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Final illegal action (%)",
+      "column": "Llama-3.1-8B-Instruct",
+      "printed": "0.00 ± 0.00",
+      "recalculated": [
+        0.0,
+        0.0
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Total tokens (M)",
+      "column": "Qwen2.5-7B-Instruct",
+      "printed": "0.627 ± 0.021",
+      "recalculated": [
+        0.6269858,
+        0.021011495882016586
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Total tokens (M)",
+      "column": "Qwen2.5-3B-Instruct",
+      "printed": "0.678 ± 0.014",
+      "recalculated": [
+        0.6776816,
+        0.01394765606831485
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Total tokens (M)",
+      "column": "Llama-3.1-8B-Instruct",
+      "printed": "0.736 ± 0.019",
+      "recalculated": [
+        0.7361688,
+        0.018759873632303577
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Token reduction vs. Pure-LLM (%)",
+      "column": "Qwen2.5-7B-Instruct",
+      "printed": "99.901 ± 0.003",
+      "recalculated": [
+        99.90102216269736,
+        0.0033169370357235147
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Token reduction vs. Pure-LLM (%)",
+      "column": "Qwen2.5-3B-Instruct",
+      "printed": "99.885 ± 0.002",
+      "recalculated": [
+        99.88536983735844,
+        0.0023592526100450102
+      ],
+      "status": "matched"
+    },
+    {
+      "table": "D.3",
+      "row": "Token reduction vs. Pure-LLM (%)",
+      "column": "Llama-3.1-8B-Instruct",
+      "printed": "99.878 ± 0.003",
+      "recalculated": [
+        99.8776775495392,
+        0.0031171569795382242
+      ],
+      "status": "matched"
+    }
+  ],
+  "table6_by_seed": {
+    "dual/42": [
+      661,
+      0.521411,
+      0.078613,
+      0.600024,
+      0.25902495686110344
+    ],
+    "dual/123": [
+      698,
+      0.56259,
+      0.08808,
+      0.65067,
+      0.2806737423055488
+    ],
+    "dual/456": [
+      669,
+      0.534083,
+      0.080373,
+      0.614456,
+      0.25907285361110954
+    ],
+    "dual/789": [
+      676,
+      0.541689,
+      0.083298,
+      0.624987,
+      0.2703008490833357
+    ],
+    "dual/1024": [
+      692,
+      0.555145,
+      0.089647,
+      0.644792,
+      0.2956430157777666
+    ],
+    "event/42": [
+      10175,
+      9.766246,
+      2.150719,
+      11.916965,
+      3.989900600805542
+    ],
+    "event/123": [
+      12068,
+      11.554727,
+      2.552487,
+      14.107214,
+      4.89440207444445
+    ],
+    "event/456": [
+      10454,
+      9.994297,
+      2.186315,
+      12.180612,
+      4.2304015383888975
+    ],
+    "event/789": [
+      10580,
+      10.2761,
+      2.229277,
+      12.505377,
+      4.325174408749994
+    ],
+    "pure/windows": {
+      "00": [
+        544.8864,
+        91.1808,
+        636.0672,
+        146.45966775271546
+      ],
+      "08": [
+        561.552,
+        87.024,
+        648.576,
+        144.49831868605816
+      ],
+      "13": [
+        563.0976,
+        86.9952,
+        650.0928,
+        141.2578194860692
+      ],
+      "18": [
+        507.0432,
+        92.064,
+        599.1072,
+        149.36630961941682
+      ]
+    }
+  },
+  "table8_by_seed": {
+    "42": {
+      "full_day2": [
+        17.650198412698412,
+        1.0725311510539743,
+        18.67519817095337
+      ],
+      "no_retrieval": [
+        17.003968253968253,
+        1.1155389346646558,
+        19.402109776307526
+      ],
+      "no_negative_bias": [
+        17.82559523809524,
+        1.1189208012956657,
+        19.215031386588706
+      ],
+      "fixed_personality": [
+        18.291071428571428,
+        1.1073909157785324,
+        19.605519778355276
+      ],
+      "no_distillation": [
+        17.437698412698413,
+        1.1095596046536926,
+        19.509813486329755
+      ],
+      "system1_only": [
+        18.159920634920635,
+        1.0550105184386567,
+        18.333260597930106
+      ]
+    },
+    "123": {
+      "full_day2": [
+        18.294444444444444,
+        1.0859199213257076,
+        19.972675273322558
+      ],
+      "no_retrieval": [
+        18.494642857142857,
+        1.1107414036838814,
+        21.40887059201301
+      ],
+      "no_negative_bias": [
+        19.159523809523808,
+        1.138375422713898,
+        23.194337619858366
+      ],
+      "fixed_personality": [
+        18.695833333333333,
+        1.1058165838178458,
+        22.041438737358046
+      ],
+      "no_distillation": [
+        18.698809523809523,
+        1.1082122019055287,
+        21.50207853313536
+      ],
+      "system1_only": [
+        18.334920634920636,
+        1.1029313490621928,
+        21.439293204107038
+      ]
+    },
+    "456": {
+      "full_day2": [
+        18.2625,
+        1.1645871373176258,
+        23.36957819916124
+      ],
+      "no_retrieval": [
+        19.00218253968254,
+        1.1964255959369623,
+        22.985930695343136
+      ],
+      "no_negative_bias": [
+        19.05873015873016,
+        1.201669671335658,
+        22.469041553161887
+      ],
+      "fixed_personality": [
+        19.156944444444445,
+        1.1439897173199436,
+        21.87015369189408
+      ],
+      "no_distillation": [
+        18.918253968253968,
+        1.1705262494815798,
+        22.962568037079084
+      ],
+      "system1_only": [
+        18.891468253968252,
+        1.110286023053211,
+        20.864049603650844
+      ]
+    },
+    "789": {
+      "full_day2": [
+        18.353968253968254,
+        1.2035109193372326,
+        23.574994685947956
+      ],
+      "no_retrieval": [
+        18.34404761904762,
+        1.1569545141822142,
+        22.26005549830287
+      ],
+      "no_negative_bias": [
+        18.706150793650792,
+        1.146776142282901,
+        22.771496947610707
+      ],
+      "fixed_personality": [
+        18.042857142857144,
+        1.2096489486925792,
+        24.107737379522554
+      ],
+      "no_distillation": [
+        18.169047619047618,
+        1.1475563168921286,
+        22.3965186022903
+      ],
+      "system1_only": [
+        18.56904761904762,
+        1.16062594418462,
+        22.035139281570398
+      ]
+    },
+    "1024": {
+      "full_day2": [
+        18.021031746031746,
+        1.1375695270601245,
+        20.758302584439893
+      ],
+      "no_retrieval": [
+        17.599801587301588,
+        1.099977340930632,
+        19.578101229192626
+      ],
+      "no_negative_bias": [
+        17.16765873015873,
+        1.1760510616389326,
+        21.942119920540385
+      ],
+      "fixed_personality": [
+        17.608333333333334,
+        1.1390219656566654,
+        20.93132045248601
+      ],
+      "no_distillation": [
+        17.334920634920636,
+        1.177090986410212,
+        22.09942575782476
+      ],
+      "system1_only": [
+        17.824603174603176,
+        1.0797792258444432,
+        18.56293146609545
+      ]
+    }
+  }
+}

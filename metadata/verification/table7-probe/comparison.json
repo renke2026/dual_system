@@ -1,0 +1,151 @@
+{
+  "panel": "Original selector, limit 4, both prompt arms, seed 42",
+  "new_requests": 8,
+  "exact_text": 1,
+  "same_decision": 8,
+  "same_raw_error_set": 7,
+  "rows": [
+    {
+      "seed": 42,
+      "context": 0,
+      "state": "IDLE",
+      "arm": "masked",
+      "fresh_content_sha256": "2c31912c94efa8f540cf6dcec58d350a8516df1d8e5a7c5690df5c73e5db51f8",
+      "archived_content_sha256": "0859d7c2650476ca70d861faf87a8fce8c6c5ea4581eb0165caa7bfcc73048e6",
+      "exact_text": false,
+      "fresh_decision": "FIND_CHARGER",
+      "archived_decision": "FIND_CHARGER",
+      "same_applied_decision": true,
+      "fresh_raw_errors": [
+        "invalid_json"
+      ],
+      "archived_raw_errors": [
+        "invalid_json"
+      ],
+      "same_raw_errors": true
+    },
+    {
+      "seed": 42,
+      "context": 0,
+      "state": "IDLE",
+      "arm": "raw",
+      "fresh_content_sha256": "28020685008ea6cbb828c78c8148ffc69e0d6ab082ed7d41ba3c1c87f0344bf3",
+      "archived_content_sha256": "c9f31528d5bb167ba99dcbb1a1bfa1d2f41bd0fdd0b06e442d8bd9e207d40304",
+      "exact_text": false,
+      "fresh_decision": "STAY_AND_WAIT",
+      "archived_decision": "STAY_AND_WAIT",
+      "same_applied_decision": true,
+      "fresh_raw_errors": [
+        "invalid_json"
+      ],
+      "archived_raw_errors": [
+        "invalid_json"
+      ],
+      "same_raw_errors": true
+    },
+    {
+      "seed": 42,
+      "context": 2,
+      "state": "HUNTING",
+      "arm": "masked",
+      "fresh_content_sha256": "c2f854768bcd33cc6660daabaae67d1eadb59bac269250ad859dbc8ac8e61e73",
+      "archived_content_sha256": "93c5e8206f4ee2962a077bfb402d6f5d17ca901d8e12f1fd1d398df3fbd5aef8",
+      "exact_text": false,
+      "fresh_decision": "CHANGE_STATION",
+      "archived_decision": "CHANGE_STATION",
+      "same_applied_decision": true,
+      "fresh_raw_errors": [
+        "invalid_json"
+      ],
+      "archived_raw_errors": [],
+      "same_raw_errors": false
+    },
+    {
+      "seed": 42,
+      "context": 2,
+      "state": "HUNTING",
+      "arm": "raw",
+      "fresh_content_sha256": "f7501d4fbfc104a130f5650df91d6db4e8eec4d098e19360317602f5fbcc7bfa",
+      "archived_content_sha256": "e5f258b9a253e606715ade24bd3976f330788e363cd344da9339b10b5b99b1df",
+      "exact_text": false,
+      "fresh_decision": "CONTINUE_TO_STATION",
+      "archived_decision": "CONTINUE_TO_STATION",
+      "same_applied_decision": true,
+      "fresh_raw_errors": [
+        "invalid_json"
+      ],
+      "archived_raw_errors": [
+        "invalid_json"
+      ],
+      "same_raw_errors": true
+    },
+    {
+      "seed": 42,
+      "context": 3,
+      "state": "DRIVING",
+      "arm": "masked",
+      "fresh_content_sha256": "50e5741bd7aa446038910155cd4a5d38941c31765b7bb593f2c91c3bf033ebd6",
+      "archived_content_sha256": "46fc2a902c55a33ae5f1de2f7bec67387e0f9114dd4bd3f47f884a1ca5fcf9ed",
+      "exact_text": false,
+      "fresh_decision": "KEEP_ROUTE",
+      "archived_decision": "KEEP_ROUTE",
+      "same_applied_decision": true,
+      "fresh_raw_errors": [],
+      "archived_raw_errors": [],
+      "same_raw_errors": true
+    },
+    {
+      "seed": 42,
+      "context": 3,
+      "state": "DRIVING",
+      "arm": "raw",
+      "fresh_content_sha256": "089bebae3f51a81ed3e10a884a739821738aa4e1515559de602c9c6ae0f78824",
+      "archived_content_sha256": "86f7718f8a3b915a9ec4407235520d0394be12c8c1d79b9e9b4dbee871ee43cd",
+      "exact_text": false,
+      "fresh_decision": "KEEP_ROUTE",
+      "archived_decision": "KEEP_ROUTE",
+      "same_applied_decision": true,
+      "fresh_raw_errors": [
+        "infeasible_action"
+      ],
+      "archived_raw_errors": [
+        "infeasible_action"
+      ],
+      "same_raw_errors": true
+    },
+    {
+      "seed": 42,
+      "context": 5,
+      "state": "CHARGING",
+      "arm": "masked",
+      "fresh_content_sha256": "b4e706131f47ee4fde39700e46826cba7aa7a75e3fb45713970c0e0a37e08f1e",
+      "archived_content_sha256": "b4e706131f47ee4fde39700e46826cba7aa7a75e3fb45713970c0e0a37e08f1e",
+      "exact_text": true,
+      "fresh_decision": "UNPLUG_AND_LEAVE",
+      "archived_decision": "UNPLUG_AND_LEAVE",
+      "same_applied_decision": true,
+      "fresh_raw_errors": [],
+      "archived_raw_errors": [],
+      "same_raw_errors": true
+    },
+    {
+      "seed": 42,
+      "context": 5,
+      "state": "CHARGING",
+      "arm": "raw",
+      "fresh_content_sha256": "36177deb1c3ea66354c0250301483a512563712561c5bd390357d959ee9ca8ee",
+      "archived_content_sha256": "e9fe31e158e0832870bfb189197db1b7fa22751edcef77875c3338783637d9e3",
+      "exact_text": false,
+      "fresh_decision": "CONTINUE_CHARGING",
+      "archived_decision": "CONTINUE_CHARGING",
+      "same_applied_decision": true,
+      "fresh_raw_errors": [
+        "invalid_json"
+      ],
+      "archived_raw_errors": [
+        "invalid_json"
+      ],
+      "same_raw_errors": true
+    }
+  ]
+}

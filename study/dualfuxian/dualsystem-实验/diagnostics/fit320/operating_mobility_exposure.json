@@ -1,0 +1,87 @@
+{
+  "scope": "Investigate driving exposure before attributing public fast-charge energy gaps to charging decisions. Taxi GPS chords cover only consecutive observed in-domain moving minutes, with extreme GPS jumps reported. This quantity does not represent complete daily vehicle mileage.",
+  "source": "https://doi.org/10.17632/v7pspdn6sh.1",
+  "simulated": {
+    "n_operating_vehicles": 157,
+    "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\fit320\\v7\\work_energy_by_access\\attempt_1\\results\\20261124_000622_380053\\run_manifest.json",
+    "planned_distance_q25_q50_q75_km": [
+      37.827639999999995,
+      68.82670000000002,
+      102.45204
+    ],
+    "sumo_route_length_q25_q50_q75_km": [
+      40.28989,
+      71.18508,
+      102.68817999999999
+    ]
+  },
+  "calibration_observations": {
+    "vehicle_days": 4236,
+    "consecutive_1m_segments": 495023,
+    "segments_above_3_km_per_minute": 43,
+    "q25_q50_q75_valid_1m_segments_by_vehicle": [
+      38.0,
+      71.0,
+      148.0
+    ],
+    "q25_q50_q75_sum_of_observed_chords_km": [
+      23.14585800277034,
+      36.32173196652397,
+      65.03525145972378
+    ],
+    "source_sha256": "ccd75f4c50e43140e6b62312756f49fc221fbc68b72601d26064bb9e592df2bd",
+    "mapped_training_templates": {
+      "vehicle_days": 160,
+      "consecutive_1m_segments": 19374,
+      "segments_above_3_km_per_minute": 0,
+      "q25_q50_q75_valid_1m_segments_by_vehicle": [
+        43.75,
+        83.0,
+        160.25
+      ],
+      "q25_q50_q75_sum_of_observed_chords_km": [
+        23.153778784455945,
+        39.76181201596491,
+        70.15730709415497
+      ]
+    },
+    "paired_template_mapping": {
+      "mapped_distance_q25_q50_q75_km": [
+        39.768665,
+        69.74856000000001,
+        102.527965
+      ],
+      "difference_mapped_minus_observed_chords_q25_q50_q75_km": [
+        -8.376876340057656,
+        18.52043077760218,
+        53.77025052339728
+      ],
+      "mapped_distance_below_observed_chords_count": 56
+    }
+  },
+  "held_out_observations": {
+    "vehicle_days": 4310,
+    "consecutive_1m_segments": 486520,
+    "segments_above_3_km_per_minute": 60,
+    "q25_q50_q75_valid_1m_segments_by_vehicle": [
+      39.0,
+      68.0,
+      134.0
+    ],
+    "q25_q50_q75_sum_of_observed_chords_km": [
+      22.250453381591825,
+      35.38550527829862,
+      60.53054000407276
+    ],
+    "source_sha256": "c83a8bc4ec59b78fedc2e8640c164a5de7064d0401f82e21ab46f1ccfe4176c2"
+  },
+  "citywide_electric_taxi_average_distance_reference": {
+    "source": "https://doi.org/10.5281/zenodo.13852045",
+    "q25_q50_q75_km": [
+      64.01020408,
+      79.40540541,
+      95.40540541
+    ],
+    "scope": "Quantiles for the vehicle-level average daily distances of Nanjing electric taxis."
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "reference": {
+    "city_inventory": {
+      "year": 2025,
+      "motor_vehicles": 3817300,
+      "new_energy_vehicles": 592700,
+      "motor_vehicles_source": "https://tjj.nanjing.gov.cn/bmfw/njsj/202604/t20260403_5818444.html",
+      "new_energy_vehicles_source": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202609/t20260901_5902836.html"
+    },
+    "previous_year_vehicle_types": {
+      "year": 2024,
+      "motor_vehicles": 3596900,
+      "civil_autos": 3403309,
+      "passenger_autos": 3190161,
+      "large_passenger_autos": 18612,
+      "motor_vehicles_source": "https://tjj.nanjing.gov.cn/bmfw/njsj/202504/t20250401_5108490.html",
+      "vehicle_types_source": "https://tjj.nanjing.gov.cn/material/njnj_2025/jiaotongyunshu/8-6.html"
+    },
+    "ride_hailing": {
+      "vehicles": 57000,
+      "vehicles_source": "https://jtj.nanjing.gov.cn/njsjtysj/202601/t20260120_5772917.html",
+      "nev_share": 0.867,
+      "bev_share": 0.75,
+      "share_scope": "Jiangsu 2025 ride-hailing survey proportions used as a proxy for Nanjing",
+      "share_source": "https://imgs-b2b.100ec.cn/detail--6651989.html"
+    },
+    "patrol_taxis": {
+      "vehicles": 12000,
+      "nev_share": 0.95,
+      "bev_share": 0.95,
+      "scope": "Rounded Nanjing 2026 H1 operator disclosure, used as the closest available stock prior. Treating the electrified share as BEV is a modeling assumption.",
+      "source": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12520383&stockid=000421"
+    },
+    "national_bev_share_of_nevs": 0.6874,
+    "national_bev_share_source": "https://www.cqspb.gov.cn/bm/qgafj_63641/jfzx/202601/t20260130_15367582.html",
+    "national_bev_share_scope": "Ministry of Public Security 2025 year-end stock, 30.22 million BEVs in 43.97 million NEVs; used to split Nanjing NEVs before removing operating vehicles."
+  },
+  "estimated_civil_autos": 3611846.7140315273,
+  "estimated_nonlarge_passenger_autos": 3365885.6230921075,
+  "estimated_stock_by_role_and_powertrain": {
+    "COMMUTER": {
+      "BEV": 328746.1767088233,
+      "OTHER_NEV": 166209.14132705843,
+      "CONVENTIONAL": 2801930.3050562255
+    },
+    "GIG_WORKER": {
+      "BEV": 54150.0,
+      "OTHER_NEV": 6669.0,
+      "CONVENTIONAL": 8181.0
+    }
+  },
+  "interpretation": "Prior-year vehicle-type shares estimate the passenger denominator. After excluding registered hired rides, ordinary passenger powertrain shares are proxied by the remaining automotive stock. Registered stocks give composition priors; daily activation and road capacity are scenario inputs. Other NEVs contribute road demand without metered charging.",
+  "reference_sha256": "547666ee8e30f228a69fc6924607faf5be02fffe487a89b985fd23b820756bf2",
+  "source_manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\local_fit\\scored_rule\\rule_calibrated_42\\attempt_1\\results\\20261123_101019_638776\\run_manifest.json",
+  "seed": 42,
+  "vehicles": 9764,
+  "rule_controlled_bevs": 1111,
+  "background_vehicles": 8653,
+  "llm_vehicles": 0,
+  "counts_by_role_and_powertrain": {
+    "COMMUTER": {
+      "BEV": 954,
+      "OTHER_NEV": 482,
+      "CONVENTIONAL": 8128
+    },
+    "GIG_WORKER": {
+      "BEV": 157,
+      "OTHER_NEV": 19,
+      "CONVENTIONAL": 24
+    }
+  },
+  "operating_mobility_templates": 160,
+  "mobility_templates": "Prepared commuter schedules and operating tours in the source SUMO run",
+  "recharge_cycle": {
+    "frequency_source": "https://zenodo.org/records/13852045",
+    "frequency_data": "Fig1f-2.The number of charging events per day.csv",
+    "frequency_csv_sha256": "d4a81797618f7db0d51aeed5fffc5452c3d86a9592ac6ce1253ba119f80a09c7",
+    "reserve_source": "https://doi.org/10.1038/s44333-024-00023-3",
+    "operating_reserve_soc": 0.2,
+    "phase_assignment": "Shuffled equally spaced midpoints within each role, fixed across matched runs and resets",
+    "seed": 42,
+    "kwh_per_100km": 16.46518987341772,
+    "roles": {
+      "COMMUTER": {
+        "vehicles": 954,
+        "observed_median_sessions_per_vehicle_day": 0.4666666666666667,
+        "initial_soc_q25_q50_q75": [
+          0.23356279646545436,
+          0.27241027418867736,
+          0.3409034430229026
+        ]
+      },
+      "GIG_WORKER": {
+        "vehicles": 157,
+        "observed_median_sessions_per_vehicle_day": 1.1,
+        "initial_soc_q25_q50_q75": [
+          0.2298366435930138,
+          0.2701645666483957,
+          0.35133513608221323
+        ]
+      }
+    }
+  },
+  "input_files": {
+    "net_file": {
+      "path": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\soc\\integrated_foundation\\worktree\\inputs\\net_file\\37nodes.net.xml",
+      "sha256": "8c0fbec8aecc53a1d042ca5c0627e8c8e95a9897e1e50187a255c28df33a03c7"
+    },
+    "taz_file": {
+      "path": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\soc\\integrated_foundation\\worktree\\inputs\\taz_file\\37nodes.taz.xml",
+      "sha256": "5210e6987a6a2e42e861dbf52f9df273626a504f14b6686f3557db009d5e3beb"
+    },
+    "type_file": {
+      "path": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\soc\\integrated_foundation\\worktree\\inputs\\type_file\\37nodes_taz_type.txt",
+      "sha256": "889adc841be8ad5c027b7bc791cdf96ddc41af56b5f77bd7f5875e818ae52b04"
+    },
+    "station_file": {
+      "path": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\soc\\integrated_foundation\\worktree\\inputs\\station_file\\37nodes.cs.price.xml",
+      "sha256": "f5668d9f5508f7666d995d215d3486ba9ce21b4bcd0e3dcad22338c05a885a61"
+    },
+    "grid_file": {
+      "path": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\soc\\integrated_foundation\\worktree\\inputs\\grid_file\\37nodes.grid.xml",
+      "sha256": "185b017920bffd554e9035c7f6df6e6214f20c0010a03b995adefc0304001291"
+    },
+    "agents_file": {
+      "path": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\fleet_2025\\inputs\\37nodes_agents.json",
+      "sha256": "97ca228469f592c009c3515ba8f8408f614bbdcb1ee6f038e1c9ced17edf2934"
+    },
+    "npcs_file": {
+      "path": "D:\\dual-system1120\\dualfuxian\\dualsystem-\u5b9e\u9a8c\\diagnostics\\37nodes_seed42\\fleet_2025\\inputs\\37nodes_npcs.json",
+      "sha256": "1ec090b70279f1821cd7fd7691b4ea1cbcb3d313d819eebbc5cdb3725ca33210"
+    }
+  },
+  "planned_road_legs_by_hour": [
+    28,
+    15,
+    12,
+    18,
+    27,
+    38,
+    38,
+    4884,
+    4768,
+    58,
+    55,
+    35,
+    55,
+    54,
+    54,
+    50,
+    2400,
+    4773,
+    2518,
+    29,
+    23,
+    30,
+    33,
+    9
+  ],
+  "peak_hour": 7,
+  "road_capacity_status": "pending peak-window SUMO validation"
+}

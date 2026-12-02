@@ -1,0 +1,21 @@
+{
+  "sizes": [
+    64,
+    160,
+    320,
+    640,
+    1024
+  ],
+  "seed": 42,
+  "physical_fleet": {
+    "ev": 1111,
+    "road_only": 8653
+  },
+  "day": "00:00–24:00, 1-second SUMO, 1440 one-minute grid solves and learning at day end",
+  "design": "Fixed physical fleet, demand, physical constraints, inference server and model. The cohort selector takes nested prefixes of the same eight-strata ordering. Each nonselected EV keeps the rule policy. One run per scale; no between-seed intervals.",
+  "archived_full_320": "D:\\dual-system1120\\table5_320_candidate01\\runs\\seed42\\attempt_1\\results\\20261124_232332_438609\\run_manifest.json",
+  "reference_sha256": "de8df4967f8a40f10fe96e0b031ac126eacbb8bcb3fa4fe26fa52dbe72f4c8e6",
+  "timing": "Report measured manifest wall_s with world setup plus the full simulation controller. Also report controller_wall_s for comparability to Table 5. Warm local model server. All decision and reflection calls in the timed simulations are live.",
+  "behaviour": "At every positive N compare selected EVs' full-day hourly charging energy and private-car charging starts against the Figure 5 observation curves with the same 24 one-hour bins using MAE of percentage shares. Preserve Figure 5 stratification for the energy curve, and report private start counts and fleet-size limits. Both reference curves are calibration/plausibility references.",
+  "baselines": "N=0 all-rule physical floor is measured. Existing 320-vehicle seed-42 event-LLM full-day observations can be used without new event-LLM or Pure-LLM full-day runs. Keep projections explicitly separate from measurements."
+}

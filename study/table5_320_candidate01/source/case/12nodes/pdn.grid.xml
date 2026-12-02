@@ -1,0 +1,38 @@
+<!-- 修改点 1: 将基准功率 Sb 调整为 2.5MVA，这是一个中型社区的合理容量 -->
+<grid Sb="1.0MVA" Ub="10.0kV">
+<bus ID="b0" Lat="-163.719013" Lon="80.556175" V="1.05">
+<Pd const="0.0MW" />
+<Qd const="0.0Mvar" />
+</bus>
+<bus ID="b1" Lat="-44.028832" Lon="81.116731" MinV="0.95" MaxV="1.05">
+        <!-- 修改点 3: 基础负荷改为 0.8MW (占 2.5MVA 的 32%) -->
+        <Pd const="0.3MW" />
+        <!-- 功率因数 0.95, Q 约为 0.26 -->
+        <Qd const="0.15Mvar" />
+</bus>
+<bus ID="b2" Lat="103.479234" Lon="80.639935" MinV="0.95" MaxV="1.05">
+        <!-- 修改点 4: 基础负荷改为 0.4MW -->
+        <Pd const="0.2MW" />
+        <Qd const="0.1Mvar" />
+    </bus>
+
+    <!-- 线路参数保持不变，对于配电网是合理的 -->
+    <line ID="l1" From="b0" To="b1" R="1.00000ohm" X="1.50000ohm" MaxIkA="inf" />
+    <line ID="l2" From="b1" To="b2" R="0.80000ohm" X="1.20000ohm" MaxIkA="inf" />
+
+    <!-- 发电机 -->
+    <!-- g0: 代表外部大电网，容量无限大(100MW对于此系统足够)，成本低 -->
+    <gen ID="g0" Bus="b0" Lat="0" Lon="0">
+        <Pmin const="0.0MW" />
+        <Pmax const="100.0MW" />
+        <Qmin const="-100.0Mvar" />
+        <Qmax const="100.0Mvar" />
+        <CostA const="0.1$/MWh2" /> <!-- 成本系数调低 -->
+        <CostB const="50.0$/MWh" />
+        <CostC const="0.0$" />
+    </gen>
+
+    <!-- 修改点 5: 移除了 b1 上的 g1 发电机 -->
+    <!-- 这是一个纯负荷网络，没有分布式电源，这样充电负荷才能直接拉低电压 -->
+    
+</grid>

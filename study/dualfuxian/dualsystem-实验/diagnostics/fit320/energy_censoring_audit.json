@@ -1,0 +1,300 @@
+{
+  "scope": "Same 320 assigned EVs and one complete simulated day per policy. Compare Wu et al. Table 9. Bounds enumerate physically plausible bins for each ongoing session already delivering at midnight, holding all completed sessions as observed. These are bounds on the statistic for this day.",
+  "cohort_sha256": "28517714d25bf6167824faa140eebc7f0c3d3155f0ec963dab53211f2097da34",
+  "assigned_operating_vehicles": 157,
+  "max_operating_battery_kwh": 74.86464968152866,
+  "observed_counts": [
+    35243,
+    1416372,
+    3896355,
+    1707807,
+    1173346,
+    1185219
+  ],
+  "policies": {
+    "full": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\v7\\work_energy_by_access\\attempt_1\\results\\20261124_000622_380053\\run_manifest.json",
+      "energy_counts": [
+        1,
+        12,
+        28,
+        5,
+        0,
+        0
+      ],
+      "completed_energy_mae_pp": 10.774603105636553,
+      "energy_censoring": {
+        "completed_sessions_in_reference_screen": 46,
+        "ongoing_with_positive_power": 1,
+        "ongoing_before_first_power": 1,
+        "completed_plus_ongoing_mae_pp": {
+          "lower": 10.851692220653511,
+          "upper": 10.851692220653511
+        }
+      },
+      "completed_headroom_kwh_max": 51.27105092356687,
+      "completed_headroom_exceeds_threshold": {
+        "40": 7,
+        "60": 0,
+        "90": 0
+      },
+      "completed_max_meter_balance_error_kwh": 0.008129617834395475,
+      "completed_below_40_with_headroom": [
+        {
+          "ID": "agent_fleet_GIG_WORKER_00032",
+          "Time": "01:53",
+          "Station_ID": "CS8",
+          "Energy_kWh": "39.18",
+          "Entry_SoC": "0.4155",
+          "Exit_SoC": "0.9549",
+          "Decision_Source": "SYS1_REFLEX",
+          "Requested_Target_SoC": "0.9549",
+          "battery_headroom_kwh": 42.45834060509554
+        },
+        {
+          "ID": "agent_fleet_GIG_WORKER_00078",
+          "Time": "11:00",
+          "Station_ID": "CS7",
+          "Energy_kWh": "16.76",
+          "Entry_SoC": "0.2922",
+          "Exit_SoC": "0.5392",
+          "Decision_Source": "SYS2_COGNITION",
+          "Requested_Target_SoC": "0.9919",
+          "battery_headroom_kwh": 48.0039427388535
+        }
+      ],
+      "headroom_only_bound_for_completed_sessions": {
+        "all_bands_mae_lower_pp": 9.325327743317697,
+        "below_60_kwh_mae_lower_pp": 4.493493801942897
+      }
+    },
+    "rule": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\baseline\\rule\\attempt_1\\results\\20261124_001514_518565\\run_manifest.json",
+      "energy_counts": [
+        0,
+        9,
+        30,
+        6,
+        0,
+        0
+      ],
+      "completed_energy_mae_pp": 10.078131854568277,
+      "energy_censoring": {
+        "completed_sessions_in_reference_screen": 45,
+        "ongoing_with_positive_power": 2,
+        "ongoing_before_first_power": 0,
+        "completed_plus_ongoing_mae_pp": {
+          "lower": 10.142472362497484,
+          "upper": 10.267257150076547
+        }
+      },
+      "completed_headroom_kwh_max": 51.27105092356687,
+      "completed_headroom_exceeds_threshold": {
+        "40": 7,
+        "60": 0,
+        "90": 0
+      },
+      "completed_max_meter_balance_error_kwh": 0.007765923566878996,
+      "completed_below_40_with_headroom": [
+        {
+          "ID": "agent_fleet_GIG_WORKER_00032",
+          "Time": "01:53",
+          "Station_ID": "CS8",
+          "Energy_kWh": "39.18",
+          "Entry_SoC": "0.4155",
+          "Exit_SoC": "0.9549",
+          "Decision_Source": "SYS1_REFLEX",
+          "Requested_Target_SoC": "0.9549",
+          "battery_headroom_kwh": 42.45834060509554
+        }
+      ],
+      "headroom_only_bound_for_completed_sessions": {
+        "all_bands_mae_lower_pp": 9.212606326248457,
+        "below_60_kwh_mae_lower_pp": 4.324411676339036
+      }
+    },
+    "mnl": {
+      "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\baseline\\mnl\\attempt_1\\results\\20261124_001730_431442\\run_manifest.json",
+      "energy_counts": [
+        0,
+        3,
+        12,
+        8,
+        1,
+        0
+      ],
+      "completed_energy_mae_pp": 7.935137686733711,
+      "energy_censoring": {
+        "completed_sessions_in_reference_screen": 24,
+        "ongoing_with_positive_power": 10,
+        "ongoing_before_first_power": 0,
+        "completed_plus_ongoing_mae_pp": {
+          "lower": 7.370572077635359,
+          "upper": 9.569124614838286
+        }
+      },
+      "completed_headroom_kwh_max": 66.78504681528662,
+      "completed_headroom_exceeds_threshold": {
+        "40": 10,
+        "60": 1,
+        "90": 0
+      },
+      "completed_max_meter_balance_error_kwh": 0.0069147133757851975,
+      "completed_below_40_with_headroom": [
+        {
+          "ID": "agent_fleet_GIG_WORKER_00037",
+          "Time": "23:27",
+          "Station_ID": "CS10",
+          "Energy_kWh": "39.24",
+          "Entry_SoC": "0.3805",
+          "Exit_SoC": "0.9654",
+          "Decision_Source": "SYS1_REFLEX",
+          "Requested_Target_SoC": "0.9654",
+          "battery_headroom_kwh": 41.556020541401274
+        }
+      ],
+      "headroom_only_bound_for_completed_sessions": {
+        "all_bands_mae_lower_pp": 6.962075345609211
+      }
+    }
+  },
+  "context_replay": {
+    "manifest": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\dctx\\context_replay\\results\\20261124_010028_827995\\run_manifest.json",
+    "contexts": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\dctx\\contexts.json",
+    "reused_replies": 102,
+    "identical_physical_csvs": [
+      "activity_outcomes.csv",
+      "agent_evolution.csv",
+      "agent_loads.csv",
+      "agent_trajectories.csv",
+      "charging_events.csv",
+      "charging_sessions.csv",
+      "episode_logs.csv",
+      "grid_bus_intervals.csv",
+      "grid_intervals.csv",
+      "grid_stats.csv",
+      "network_traffic.csv",
+      "raw_memories.csv",
+      "station_stats.csv",
+      "trips.csv"
+    ]
+  },
+  "headroom_bound_scope": "The set of completed arrivals and batteries is held fixed. Their exits can be set freely within battery capacity, with no time or price limits.",
+  "decision_probe": {
+    "artifact": "D:\\dual-system1120\\dualfuxian\\dualsystem-实验\\diagnostics\\fit320\\tariff_direction_probe.json",
+    "contexts": 25,
+    "actions": {
+      "original": {
+        "UNPLUG_AND_LEAVE": 23,
+        "CONTINUE_CHARGING": 2
+      },
+      "repeat_original": {
+        "UNPLUG_AND_LEAVE": 23,
+        "CONTINUE_CHARGING": 2
+      },
+      "explicit_direction": {
+        "UNPLUG_AND_LEAVE": 22,
+        "CONTINUE_CHARGING": 3
+      }
+    },
+    "11_00_reduced_tariff_case": [
+      {
+        "variant": "original",
+        "decision": "UNPLUG_AND_LEAVE"
+      },
+      {
+        "variant": "repeat_original",
+        "decision": "UNPLUG_AND_LEAVE"
+      },
+      {
+        "variant": "explicit_direction",
+        "decision": "UNPLUG_AND_LEAVE"
+      }
+    ]
+  },
+  "charge_target_projection_only": {
+    "method": "Project revised targets only for sessions that reached their previous target. Retain measured departures for interrupted sessions. Set the target level using the published mean and choose the response by the sum of energy and duration share errors on published bins.",
+    "calibration_sessions": 46,
+    "projected_energy_counts": [
+      1,
+      14,
+      25,
+      6,
+      0,
+      0
+    ],
+    "projected_all_energy_mae_pp": 10.049965424477135,
+    "projected_supported_energy_mae_pp": 6.017635249995053,
+    "projected_duration_counts": [
+      2,
+      35,
+      9,
+      0
+    ],
+    "projected_duration_mae_pp": 2.627736701690962,
+    "projected_mean_exit_soc": 0.9269999994227615
+  },
+  "duration_censoring_sensitivity": {
+    "scope": "Keep completed sessions and allow every session already delivering at midnight to finish at any time at or after its observed elapsed duration; exclude durations over 120 min as in the reference.",
+    "policies": {
+      "full": {
+        "completed_duration_counts_plus_screened": [
+          1,
+          38,
+          7,
+          0
+        ],
+        "ongoing_elapsed_min": [
+          2.0
+        ],
+        "completed_duration_mae": 2.0151583651370233,
+        "possible_duration_mae": [
+          0.8434038168792402,
+          2.2618435331912963
+        ]
+      },
+      "rule": {
+        "completed_duration_counts_plus_screened": [
+          0,
+          38,
+          7,
+          0
+        ],
+        "ongoing_elapsed_min": [
+          2.0,
+          2.0
+        ],
+        "completed_duration_mae": 3.238990893317379,
+        "possible_duration_mae": [
+          0.8434038168792402,
+          3.6802832495033524
+        ]
+      },
+      "mnl": {
+        "completed_duration_counts_plus_screened": [
+          0,
+          16,
+          8,
+          0
+        ],
+        "ongoing_elapsed_min": [
+          25.0,
+          91.0,
+          1.0,
+          56.0,
+          52.0,
+          35.0,
+          58.0,
+          2.0,
+          102.0,
+          37.0
+        ],
+        "completed_duration_mae": 11.806480663043617,
+        "possible_duration_mae": [
+          6.250925107488062,
+          24.878376087880216
+        ]
+      }
+    }
+  }
+}

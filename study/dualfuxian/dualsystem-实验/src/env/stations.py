@@ -604,13 +604,15 @@ class SCS(BaseStation):
 # ==========================================
 
 class CSManager:
-    def __init__(self, station_file: str = "case/12nodes.cs.price.xml", *, physical_protocol: bool = False):
+    def __init__(self, station_file: str | None = None, *, physical_protocol: bool = False):
         """
         充电站管理器
         :param station_file: 由脚本生成的包含所有站点和科研级电价的单一 XML 文件
         """
         self.stations: Dict[str, BaseStation] = {}
         self.physical_protocol = physical_protocol
+        if station_file is None:
+            station_file = CONFIG.paths.station_file
         print(f"🔌 [Env] 正在加载充电站数据: {station_file} ...")
         self._load_stations(station_file)
         self.fast_stations = tuple(s for s in self.stations.values() if s.station_type == "FCS")

@@ -65,7 +65,7 @@ For main dual-system runs choose seeds 42, 123, 456, 789 or 1024. The event-trig
 
 ### Matched probes, ablations, adaptation and appendix runs
 
-These historical drivers cross-check original absolute Windows paths. To use them unchanged, restore the original layout on a **fresh Windows installation or an empty D: drive workspace**. Keep the checkout at a different location, such as `D:\dual_github`. The restore tool accepts an empty destination or its own previously marked destination. A complete restore adds about 47.44 GB of raw files plus the source tree. For offline inspection use `--archive NAME.zip` one or more times.
+These historical drivers cross-check original absolute Windows paths. The release includes the 37-node Nanjing inputs. When calling a frozen simulator’s `scripts/run_local.py` directly, pass `--case nanjing`. To use them unchanged, restore the original layout on a **fresh Windows installation or an empty D: drive workspace**. Keep the checkout at a different location, such as `D:\dual_github`. The restore tool accepts an empty destination or its own previously marked destination. A complete restore adds about 47.44 GB of raw files plus the source tree. For offline inspection use `--archive NAME.zip` one or more times.
 
 ```powershell
 $runtimeWork = (Join-Path (Get-Location).Path "../dual-experiment-runtime")

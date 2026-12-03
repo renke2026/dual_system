@@ -37,7 +37,9 @@ SUITES = {
 }
 
 
-def build_plan(path, agents, suite, seeds, only, controller_options, share_day_one=False, *, case="12nodes"):
+def build_plan(path, agents, suite, seeds, only, controller_options, share_day_one=False, *, case="nanjing"):
+    if case != "nanjing":
+        raise ValueError("The released study includes the Nanjing case")
     arms = tuple(only or SUITES[suite])
     if not set(arms) <= set(SUITES[suite]):
         raise ValueError(f"Use stages from the {suite} suite")
@@ -46,22 +48,19 @@ def build_plan(path, agents, suite, seeds, only, controller_options, share_day_o
             raise ValueError("A shared day one needs the Full Model in the learned suite")
         arms = ("full", *(arm for arm in arms if arm != "full"))
     cohort = json.loads(agents.read_text(encoding="utf-8-sig"))
-    if case == "12nodes" and len(cohort) != 16:
-        raise ValueError("The published 12-node tables have 16 LLM agents")
-    if case == "nanjing" and (len(cohort) < 16 or not {"net_file", "npcs_file"} <= controller_options.keys()):
+    if len(cohort) < 16 or not {"net_file", "npcs_file"} <= controller_options.keys():
         raise ValueError("The Nanjing experiment requires its road graph, background demand and at least 16 controlled EVs")
     jobs = []
     for seed in seeds:
         for arm in arms:
             job = dict(name=f"{arm}_{suite}_{seed}", seed=seed, case=case,
-                       days=1 if suite == "day" else 2, start_hour=0 if case == "nanjing" else 6, end_hour=24,
+                       days=1 if suite == "day" else 2, start_hour=0, end_hour=24,
                        scs_power_kw=7, agents_file=str(agents.resolve()), memory=True,
                        baseline_mode="full", compact_replies=False, paper_event_gate=True,
                        seed_local_inference=True, no_negative_bias=False, fixed_personality=False,
                        no_distillation=False)
-            if case == "nanjing":
-                job.update(input_set="foundation", traffic_engine="sumo", day_boundary="reset",
-                           sumo_background_routing="static", policy_vehicles=16, policy_cohort_seed=42)
+            job.update(input_set="foundation", traffic_engine="sumo", day_boundary="reset",
+                       sumo_background_routing="static", policy_vehicles=16, policy_cohort_seed=42)
             job.update(controller_options)
             job.update(ARMS[arm][1])
             if share_day_one and arm in ("fixed", "no_reflection"):
@@ -556,7 +555,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_subparsers(dest="command", required=True)
     plan = modes.add_parser("plan")
-    plan.add_argument("--case", choices=("12nodes", "nanjing"), default="12nodes")
+    plan.add_argument("--case", choices=("nanjing",), default="nanjing")
     plan.add_argument("--agents-file", type=Path, required=True)
     plan.add_argument("--net-file", type=Path)
     plan.add_argument("--npcs-file", type=Path)

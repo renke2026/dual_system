@@ -141,8 +141,6 @@ def configure_runtime(config):
         os.environ.setdefault(name, value)
     local = config.local_llm
     precision = os.environ.get('DUALSYS_QWEN_PRECISION')
-    if precision is None and config.paths.case_name == '12nodes' and config.runtime_profile == 'fast':
-        precision = 'Q4_K_M'
     if precision is not None:
         local.precision = precision
     if local.precision not in ('Q8_0', 'Q4_K_M'):

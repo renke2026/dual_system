@@ -16,15 +16,8 @@ Agent 认知、记忆系统、LLM 调用、数据生成、绘图……所有可�
 -------------------------------------------------------------------------------
 使用方法
 -------------------------------------------------------------------------------
-1. 直接改这个文件的默认值。
-2. 数据准备与仿真已分离为两个入口：
-       python generate.py                # 生成数据 (定价/Agent/NPC)
-       python generate.py --case 12nodes # 切路网生成
-       python generate.py --npcs 250     # 指定 NPC 数量
-       python run.py                     # 用现有数据跑仿真 + 绘图
-       python run.py --case 12nodes      # 切路网仿真
-       python run.py --days 5            # 覆盖仿真天数
-       python run.py --skip-plot         # 只仿真不绘图
+1. 本目录的数据准备脚本默认使用南京 37 节点场景。
+2. 从公开仓库根目录运行 reproduce.py 或 tools/simulate.py，可复算论文结果或回放仿真。
 3. 敏感信息 (API Key) 支持环境变量覆盖：
        $env:DEEPSEEK_API_KEY="..."   (Windows PowerShell)
        $env:GOOGLE_API_KEY="..."
@@ -61,8 +54,6 @@ CASE_DIR = PROJECT_ROOT / "case"
 #   每个案例显式列出其 9 个配套文件，PathConfig 据此生成全部路径。
 #   新增案例只需在此加一个 dict。
 #   - "nanjing": case/nanjing_nodes/37nodes.*
-#   - "12nodes": 命名不统一 —— 路网用 12nodes.* 前缀，但电网叫 pdn.grid.xml、
-#                TAZ 标注叫 taz_type.txt、Agent/NPC 叫 agents.json / npcs.json。
 # ============================================================
 CASE_REGISTRY = {
     "nanjing": {
@@ -76,19 +67,8 @@ CASE_REGISTRY = {
         "agents_file": CASE_DIR / "nanjing_nodes" / "37nodes_agents.json",
         "npcs_file": CASE_DIR / "nanjing_nodes" / "37nodes_npcs.json",
     },
-    "12nodes": {
-        "net_file": CASE_DIR / "12nodes" / "12nodes.net.xml",
-        "taz_file": CASE_DIR / "12nodes" / "12nodes.taz.xml",
-        "type_file": CASE_DIR / "12nodes" / "taz_type.txt",
-        "station_file": CASE_DIR / "12nodes" / "12nodes.cs.price.xml",
-        "grid_file": CASE_DIR / "12nodes" / "pdn.grid.xml",
-        "fcs_file": CASE_DIR / "12nodes" / "12nodes.fcs.xml",
-        "scs_file": CASE_DIR / "12nodes" / "12nodes.scs.xml",
-        "agents_file": CASE_DIR / "12nodes" / "agents.json",
-        "npcs_file": CASE_DIR / "12nodes" / "npcs.json",
-    },
 }
-DEFAULT_CASE = "12nodes"  # 默认路网案例 (不带 --case 时生效；改这里即改默认)
+DEFAULT_CASE = "nanjing"
 
 
 # ============================================================
@@ -97,9 +77,7 @@ DEFAULT_CASE = "12nodes"  # 默认路网案例 (不带 --case 时生效；改这
 # ============================================================
 @dataclass
 class PathConfig:
-    # --- 路网案例选择 (唯一需要改的开关) ---
-    #   "12nodes" -> case/12nodes.*        (默认)
-    #   "nanjing" -> case/nanjing_nodes/37nodes.*
+    # --- 南京路网案例 (case/nanjing_nodes/37nodes.*) ---
     case_name: str = DEFAULT_CASE
     input_set: str = "foundation"
 
@@ -226,7 +204,7 @@ class VehicleConfig:
 @dataclass
 class StationConfig:
     fcs_max_power_kw: float = 120.0    # 快充桩硬件功率
-    scs_max_power_kw: float = 7.0      # 12nodes，论文表 3 每个慢充槽位的额定功率
+    scs_max_power_kw: float = 7.0      # 每个慢充槽位的额定功率
     default_slots: int = 10            # XML 未指定 slots 时的默认桩数
     wait_time_factor: float = 30.0     # 预估等待 = (排队数/桩数) * 此系数 (分钟)
     fcs_full_soc: float = 0.95         # FCS 充满判定阈值 (达到即自动拔枪)
